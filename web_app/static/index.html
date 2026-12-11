@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>BHI Engine · Benchmark Health Index — 每日工程监测平台</title>
+<meta name="description" content="Benchmark Health Index (BHI) — 每日自动扒取、CRITIC 客观赋权、跨期演化与算法鲁棒性的评测集健康度工程监测平台。">
+
+<!-- Fonts (non-blocking, graceful fallback to system stack) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"></noscript>
+
+<!--
+  Asset base. The platform may be served either at "/" (server returns index.html)
+  or under "/static/". A <base> of the current document directory resolves both,
+  and inline styles fall back to the sibling stylesheet if needed.
+-->
+<script>
+(function () {
+  try {
+    var path = location.pathname.replace(/[^\/]*$/, '');   // directory of the document
+    var base = document.createElement('base');
+    base.href = path || '/';
+    (document.head || document.documentElement).appendChild(base);
+  } catch (e) { /* noop */ }
+})();
+</script>
+
+<!-- Local design system is authoritative — the page never depends on a CDN. -->
+<link rel="stylesheet" href="/static/styles.css?v=readonly-panel-1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M8 22V13m5 9V9m5 13v-6m5 6V11' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="app-shell">
+
+  <!-- ===================================================== TOP NAV ===== -->
+  <header class="topnav" role="banner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 19V11m5 8V5m5 14v-7m5 7V8" stroke-linecap="round"/></svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title"><span class="accent">BHI Engine</span> <span style="color:var(--text-3);font-weight:600">·</span> Benchmark Health Index</div>
+        <div class="brand-sub">
+          每日工程监测平台
+          <span class="paper-badge" title="Algorithm introduced in the NeurIPS 2026 paper">NeurIPS 2026 Paper</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-divider" aria-hidden="true"></div>
+
+    <!-- snapshot switcher -->
+    <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+      <label for="snapshotSelect" class="sr-only">全局快照切换</label>
+      <div style="position:relative;display:flex;align-items:center">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"
+             style="position:absolute;left:10px;color:var(--text-3);pointer-events:none"><path d="M12 3v18M3 12h18" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+        <select id="snapshotSelect" class="select snapshot-select" title="切换全局生效的快照">
+          <option value="recent_main" selected>最新主榜 · 近半年影响力</option>
+          <option value="june_historical">2026 年 6 月历史快照</option>
+          <option value="april_baseline">2026 年 4 月基线快照</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="nav-divider" aria-hidden="true"></div>
+
+    <!-- module tabs -->
+    <nav class="nav-tabs" role="tablist" aria-label="功能模块">
+      <button class="nav-tab" role="tab" id="tab-btn-overview" aria-selected="true" aria-controls="view-overview" data-view="overview" title="BHI 健康度总榜">
+        <span class="tab-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><path d="M8 21h8m-4-4v4M7 4h10v5a5 5 0 0 1-10 0V4Z" stroke-linejoin="round"/><path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3" stroke-linecap="round"/></svg></span><span class="tab-lbl">BHI 实时总榜</span><span class="kbd tab-key">1</span>
+      </button>
+      <button class="nav-tab" role="tab" id="tab-btn-temporal" aria-selected="false" aria-controls="view-temporal" data-view="temporal" title="跨期演化与快照对比">
+        <span class="tab-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><path d="M3 3v18h18M7 14l4-5 3 3 5-8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tab-lbl">跨期演化</span><span class="kbd tab-key">2</span>
+      </button>
+      <button class="nav-tab" role="tab" id="tab-btn-sandbox" aria-selected="false" aria-controls="view-sandbox" data-view="sandbox" title="参数灵敏度沙盒与自定义评测">
+        <span class="tab-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3" stroke-linejoin="round"/></svg></span><span class="tab-lbl">参数沙盒</span><span class="kbd tab-key">3</span>
+      </button>
+      <button class="nav-tab" role="tab" id="tab-btn-research" aria-selected="false" aria-controls="view-research" data-view="research" title="算法鲁棒性与论文实验">
+        <span class="tab-emoji" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><circle cx="10" cy="14" r="5"/><path d="m13.5 10.5 5-5M17 3l4 4" stroke-linecap="round"/></svg></span><span class="tab-lbl">论文实验</span><span class="kbd tab-key">4</span>
+      </button>
+      <button class="nav-tab" role="tab" id="tab-btn-methodology" aria-selected="false" aria-controls="view-methodology" data-view="methodology" title="从原始分数到健康指数的计算公式">
+        <span class="tab-lbl">计算方法</span><span class="kbd tab-key">5</span>
+      </button>
+    </nav>
+
+    <div class="nav-spacer"></div>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="btnTheme" title="切换深色 / 浅色主题" aria-label="切换主题">
+        <svg viewBox="0 0 24 24" aria-hidden="true" id="themeIcon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================== MAIN ========= -->
+  <main class="page" id="main">
+
+    <!-- =========================================== VIEW 1 : OVERVIEW === -->
+    <section class="view is-active" id="view-overview" role="tabpanel" aria-labelledby="tab-btn-overview">
+
+      <div class="view-head">
+        <div class="view-title">
+          <div class="view-eyebrow"><span class="bar"></span> Leaderboard &amp; Overview · <span id="overviewRankingMode">最新主榜 · 近半年影响力</span></div>
+          <h1>BHI 健康度总榜</h1>
+          <p>CRITIC 客观赋权 · 能力区分度 / 抗饱和 / 生态影响力三维合成 · 全量 <span id="ovHeadCount" class="mono">185</span> 个评测集监测</p>
+        </div>
+        <div class="view-tools">
+          <a class="btn" href="?view=methodology#calc-bhi" data-methodology="calc-bhi">查看计算公式</a>
+          <button class="btn" id="btnExportLeaderboard" title="导出当前筛选后的排行榜 CSV">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            导出 CSV
+          </button>
+          <button class="btn" id="btnRefreshOverview" title="重新拉取全部数据">
+            <svg viewBox="0 0 24 24" aria-hidden="true" id="refreshIcon"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            刷新数据
+          </button>
+        </div>
+      </div>
+
+      <!-- ---- leaderboard table ---- -->
+      <div class="card table-card mb-16" id="formalRanking">
+        <div class="card-head">
+          <div class="card-head-l">
+            <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg></div>
+            <div class="card-titles">
+              <div class="card-title"><span id="lbHeading">最新主榜 · 近半年影响力</span> <span class="badge badge-indigo" id="lbTotalBadge">185</span></div>
+              <div class="card-sub">实时搜索 · 7 大领域 · 4 级健康梯队 · 多列排序 · 点击任意行打开深度诊断抽屉</div>
+            </div>
+          </div>
+          <div class="card-tools">
+            <span class="badge" id="lbDataScope" aria-live="polite"></span>
+            <span class="badge" id="lbCompareBadge" title="排名变化对比的基准快照">Δ vs June Historical</span>
+            <button type="button" class="btn btn-sm" id="btnTuneMinModels">调整入榜门槛</button>
+          </div>
+        </div>
+
+        <div class="table-toolbar">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+            <input class="input" id="searchInput" type="search" placeholder="搜索 Benchmark 名称…（⌘K / Ctrl+K）" autocomplete="off" aria-label="搜索 Benchmark">
+          </div>
+          <select class="select" id="categoryFilter" aria-label="按领域筛选">
+            <option value="">全部领域 (7)</option>
+          </select>
+          <div class="filter-group" id="tierFilter" role="group" aria-label="按健康等级筛选">
+            <button class="chip is-active" data-tier="">全部</button>
+            <button class="chip" data-tier="Excellent">Excellent</button>
+            <button class="chip" data-tier="Healthy">Healthy</button>
+            <button class="chip" data-tier="Moderate">Moderate</button>
+            <button class="chip" data-tier="Saturated">Saturated</button>
+          </div>
+          <select class="select" id="pageSizeSelect" aria-label="每页条数" style="min-width:104px">
+            <option value="25">25 / 页</option>
+            <option value="50" selected>50 / 页</option>
+            <option value="100">100 / 页</option>
+            <option value="0">全部显示</option>
+          </select>
+        </div>
+
+        <div class="table-scroll" id="lbScroll">
+          <table class="tbl" id="leaderboardTable" aria-describedby="recentRankingNote">
+            <thead>
+              <tr>
+                <th class="col-rank no-sort" title="BHI 排名">Rank</th>
+                <th data-sort="rank_delta" style="width:78px" title="较上期排名变化">Δ Rank</th>
+                <th data-sort="benchmark" title="Benchmark 名称">Benchmark</th>
+                <th data-sort="bhi" title="BHI 总分">健康指数</th>
+                <th data-sort="s_disc" title="能力区分度（展开显示 稳健分差 / 有效区分率）">能力区分度</th>
+                <th data-sort="s_sat" title="抗饱和度（展开显示 静态 / 动态）">抗饱和度</th>
+                <th data-sort="s_imp" title="用于 BHI：最新榜的影响力只按厂商技术报告统计，独立榜单仍可用于区分度和抗饱和度">生态影响力</th>
+                <th data-sort="coverage_rate" title="新快照显示家族去重模型数 / 快照模型总数；旧快照按原口径">模型覆盖</th>
+                <th class="no-sort" style="width:96px"></th>
+              </tr>
+            </thead>
+            <tbody id="lbBody"></tbody>
+          </table>
+          <div id="lbEmpty" class="empty" hidden>
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+            <b>没有匹配的 Benchmark</b>
+            <span>请调整搜索关键词、领域或健康等级筛选条件。</span>
+          </div>
+        </div>
+
+        <div class="pager">
+          <div class="pager-info" id="lbPagerInfo">—</div>
+          <div class="pager-ctrl" id="lbPager"></div>
+        </div>
+
+        <p id="recentRankingNote" class="potential-note" style="padding:0 16px" hidden></p>
+
+        <!-- ===== Benchmark outcome pools: watchlist / excluded / newly discovered ===== -->
+        <div class="collapse" id="exclusionCollapse">
+          <button class="collapse-head" type="button" aria-expanded="false" aria-controls="exclusionBody">
+            <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+            <span><b style="color:var(--text)">实时发掘观察池</b> · Discovery Pool &amp; Inclusion Ledger</span>
+            <span class="badge badge-emerald" id="poolNewBadge">NEW 0</span>
+            <span class="badge badge-cyan" id="poolWatchBadge">观察 0</span>
+            <span class="badge badge-amber" id="poolExcludedBadge">排除 0</span>
+            <span class="grow"></span>
+            <span style="font-size:11px;font-weight:500;color:var(--text-4)">每日扒取自动发现新模型 / 新 Benchmark</span>
+          </button>
+          <div class="collapse-body" id="exclusionBody">
+            <div class="pool-tabs" id="poolTabs" role="tablist" aria-label="观察池分类">
+              <button class="pool-tab is-active" data-pool="new" role="tab" aria-selected="true"><span class="pool-ico">✦</span>新发现 Benchmark <span class="cnt" id="poolCntNew">0</span></button>
+              <button class="pool-tab" data-pool="watch" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6"/></svg>潜力观察池 <span class="cnt" id="poolCntWatch">0</span></button>
+              <button class="pool-tab" data-pool="excluded" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m6 18 12-12" stroke-linecap="round"/></svg>未达标 / 排除池 <span class="cnt" id="poolCntExcluded">0</span></button>
+            </div>
+            <div class="pool-hint" id="poolHint"></div>
+            <div class="table-scroll" style="max-height:380px">
+              <table class="tbl" style="min-width:860px">
+                <thead id="poolThead"></thead>
+                <tbody id="exclusionBodyRows"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- KPI rows ---- -->
+      <div class="kpi-grid" id="kpiGrid">
+        <div class="kpi" style="--kpi-glow:rgba(99,102,241,.24)">
+          <div class="kpi-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>当前生效快照 · 模型总数</div>
+          <div class="kpi-value"><span id="kpiModels">—</span><span class="unit">models</span></div>
+          <div class="kpi-foot"><span class="badge badge-indigo" id="kpiSnapLabel">—</span></div>
+          <div class="kpi-note" id="kpiSnapDate">snapshot_date: —</div>
+        </div>
+
+        <div class="kpi" style="--kpi-glow:rgba(34,211,238,.2)">
+          <div class="kpi-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 16V9m4 7V6m4 10v-4" stroke-linecap="round"/></svg>入榜健康评测集</div>
+          <div class="kpi-value"><span id="kpiRanked">—</span><span class="frac">/ <span id="kpiRaw">—</span></span></div>
+          <div class="kpi-foot"><span id="kpiExcluded" class="mono">—</span><span style="color:var(--text-4)">因 N&lt;3 被过滤</span></div>
+          <div class="kbars" id="kpiCoverBar"></div>
+        </div>
+
+        <div class="kpi" style="--kpi-glow:rgba(168,85,247,.2)">
+          <div class="kpi-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 7h10M5 21h14" stroke-linecap="round"/><circle cx="12" cy="7" r="2"/><circle cx="12" cy="17" r="2"/></svg>CRITIC 客观赋权配比</div>
+          <div class="wbars" id="kpiWeights">
+            <div class="wbar"><span class="wlabel"><i style="background:#6366f1"></i>能力区分度</span><span class="wtrack"><i class="wfill" style="width:0;background:linear-gradient(90deg,#6366f1,#818cf8)"></i></span><span class="wval">—</span></div>
+            <div class="wbar"><span class="wlabel"><i style="background:#22d3ee"></i>抗饱和度</span><span class="wtrack"><i class="wfill" style="width:0;background:linear-gradient(90deg,#06b6d4,#22d3ee)"></i></span><span class="wval">—</span></div>
+            <div class="wbar"><span class="wlabel"><i style="background:#10b981"></i>生态影响力</span><span class="wtrack"><i class="wfill" style="width:0;background:linear-gradient(90deg,#059669,#34d399)"></i></span><span class="wval">—</span></div>
+          </div>
+          <div class="kpi-foot"><span style="color:var(--text-4)">能力区分度 内部 · </span><span class="mono" id="kpiDiscInner">—</span></div>
+        </div>
+
+        <div class="kpi" style="--kpi-glow:rgba(245,158,11,.18)">
+          <div class="kpi-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M7 12h10M10 18h4" stroke-linecap="round"/></svg>健康度梯队分布</div>
+          <div class="tier-strip" id="kpiTiers"></div>
+          <div class="kpi-foot" id="kpiTierFoot"></div>
+        </div>
+
+        <div class="kpi" style="--kpi-glow:rgba(16,185,129,.2)">
+          <div class="kpi-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 4.5 3L12 4l4.5 7L21 8l-1.6 10.5H4.6L3 8Z" stroke-linejoin="round"/></svg>榜首 Benchmark</div>
+          <div class="champ" id="kpiChampion">
+            <div class="champ-name"><span class="champ-crown"><svg viewBox="0 0 24 24"><path d="m3 8 4.5 3L12 4l4.5 7L21 8l-1.6 10.5H4.6L3 8Z" stroke-linejoin="round"/></svg></span><span>—</span></div>
+            <div class="champ-score">BHI <b>—</b></div>
+          </div>
+          <div class="kpi-foot" id="kpiChampFoot"></div>
+        </div>
+      </div>
+
+      <!-- ---- charts row ---- -->
+      <div class="grid grid-3-2 mb-16">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="2.4"/><circle cx="12" cy="9" r="2.4"/><circle cx="18" cy="14" r="2.4"/><circle cx="17" cy="6" r="1.6"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">BHI 多维生态气泡散点图 <span class="badge badge-cyan">Click ⇢ Deep Dive</span></div>
+                <div class="card-sub">横轴：能力区分度 · 纵轴：抗饱和度 · 气泡面积：生态影响力 · 颜色 = 健康等级</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="scatterColorBy" role="group" aria-label="气泡着色方式">
+                <button class="mini-tab is-active" data-mode="tier" aria-pressed="true">健康等级</button>
+                <button class="mini-tab" data-mode="category" aria-pressed="false">领域分类</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-xl" id="chartScatter" role="img" aria-label="能力区分度 vs 抗饱和度 气泡散点图"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l6 3" stroke-linecap="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">CRITIC 客观权重 &amp; 能力区分度 内部配比</div>
+                <div class="card-sub">CRITIC 方差-冲突赋权 · 内环 = 稳健分差 / 有效区分率 动态配比</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-xl" id="chartWeights" role="img" aria-label="CRITIC 权重环形图"></div></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-16">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15h3v3H7zM12 10h3v8h-3zM17 6h3v12h-3z" stroke-linejoin="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">Top 15 · 三维贡献堆叠分解</div>
+                <div class="card-sub">BHI = w<sub>disc</sub>·能力区分度 + w<sub>sat</sub>·抗饱和度 + w<sub>imp</sub>·生态影响力</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartStack" role="img" aria-label="Top15 贡献堆叠条形图"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 7.5v9L12 21l7.5-4.5v-9L12 3Z"/><path d="M12 12 4.5 7.5M12 12l7.5-4.5M12 12v9" stroke-linejoin="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">领域健康度对比</div>
+                <div class="card-sub">7 大领域平均三维得分（雷达）· 悬停查看入榜数</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="catChartMode" role="group" aria-label="领域图表类型">
+                <button class="mini-tab is-active" data-mode="radar" aria-pressed="true">雷达</button>
+                <button class="mini-tab" data-mode="bar" aria-pressed="false">柱状</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartCategory" role="img" aria-label="领域健康度对比图"></div></div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="fgroup">
+          <span>BHI Engine v2.4.0</span><span class="fdot"></span>
+          <span id="footSnap">snapshot: —</span><span class="fdot"></span>
+          <span id="footLatency">API: —</span>
+        </div>
+        <div class="fgroup">
+          <span>CRITIC-inspired Objective Weighting</span><span class="fdot"></span>
+          <span>稳健分差 ⊗ 有效区分率 Capability Discrimination</span><span class="fdot"></span>
+          <span>NeurIPS 2026</span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- =========================================== VIEW 3 : TEMPORAL == -->
+    <section class="view" id="view-temporal" role="tabpanel" aria-labelledby="tab-btn-temporal">
+      <div class="view-head">
+        <div class="view-title">
+          <div class="view-eyebrow"><span class="bar"></span> Temporal Evolution · 跨期演化与快照对比</div>
+          <h1>跨期演化与快照对比</h1>
+          <p>任意两个快照之间的排名稳定性、CRITIC 权重漂移、最大黑马与饱和退化榜</p>
+        </div>
+        <div class="view-tools">
+          <div style="display:flex;align-items:center;gap:7px">
+            <span style="font-size:11px;color:var(--text-3);font-weight:600">Baseline</span>
+            <select class="select" id="baseSnap" aria-label="基准快照" style="min-width:190px"></select>
+          </div>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div style="display:flex;align-items:center;gap:7px">
+            <span style="font-size:11px;color:var(--text-3);font-weight:600">Target</span>
+            <select class="select" id="targetSnap" aria-label="目标快照" style="min-width:190px"></select>
+          </div>
+          <button class="btn btn-primary" id="btnCompareSnap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v18M16 3v18M3 8h5M16 8h5M3 16h5M16 16h5" stroke-linecap="round"/></svg>
+            对比
+          </button>
+        </div>
+      </div>
+
+      <div class="card mb-16">
+        <div style="padding:14px 16px">
+          <div class="stat-grid" id="temporalStats"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2-1 mb-16">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><circle cx="8" cy="15" r="1.8"/><circle cx="13" cy="10" r="1.8"/><circle cx="18" cy="7" r="1.8"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">跨期健康指数散点图</div>
+                <div class="card-sub">X = 基线 BHI · Y = 目标 BHI · 对角线上方 = 健康度提升</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartTemporalScatter" role="img" aria-label="跨期 BHI 散点图"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">CRITIC 权重漂移</div>
+                <div class="card-sub">Baseline vs Target 三维权重对比</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartWeightDrift" role="img" aria-label="CRITIC 权重漂移图"></div></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-16">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon" style="background:rgba(16,185,129,.12);border-color:rgba(16,185,129,.28);color:var(--emerald-2)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="card-titles">
+                <div class="card-title">最大黑马榜 · Top Upward Movers</div>
+                <div class="card-sub">BHI 提升幅度最大的 Benchmark</div>
+              </div>
+            </div>
+            <span class="badge badge-emerald">TOP 15</span>
+          </div>
+          <div class="mover-list" id="upMovers"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon" style="background:rgba(244,63,94,.12);border-color:rgba(244,63,94,.28);color:var(--rose-2)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 6 6 4-4 8 8M15 17h6v-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="card-titles">
+                <div class="card-title">饱和退化榜 · Top Downward Movers</div>
+                <div class="card-sub">BHI 下降 / 饱和加剧的 Benchmark</div>
+              </div>
+            </div>
+            <span class="badge badge-rose">TOP 15</span>
+          </div>
+          <div class="mover-list" id="downMovers"></div>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <div class="card-head">
+          <div class="card-head-l">
+            <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg></div>
+            <div class="card-titles">
+              <div class="card-title">Benchmark 级跨期变动明细</div>
+              <div class="card-sub">按目标快照排名从高到低排列；展示共同 Benchmark 的变化和资料来源</div>
+            </div>
+          </div>
+          <div class="card-tools">
+            <div class="search-wrap" style="max-width:240px"><input class="input" id="changeSearch" placeholder="过滤 Benchmark…" aria-label="过滤变动明细"></div>
+            <span class="badge" id="changeCountBadge">—</span>
+          </div>
+        </div>
+        <div class="table-scroll" style="max-height:460px">
+          <table class="tbl" style="min-width:920px">
+            <thead>
+              <tr>
+                <th class="no-sort">Benchmark</th>
+                <th class="no-sort">健康指数变化</th>
+                <th class="no-sort">基线 → 目标 BHI</th>
+                <th class="no-sort">Δ 能力区分度</th>
+                <th class="no-sort">Δ 抗饱和度</th>
+                <th class="no-sort">Δ 生态影响力</th>
+                <th class="no-sort">排名变化</th>
+                <th class="no-sort">状态</th>
+              </tr>
+            </thead>
+            <tbody id="changeBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================== VIEW 4 : SANDBOX ==== -->
+    <section class="view" id="view-sandbox" role="tabpanel" aria-labelledby="tab-btn-sandbox">
+      <div class="view-head">
+        <div class="view-title">
+          <div class="view-eyebrow"><span class="bar"></span> Interactive Sandbox · 参数灵敏度沙盒（离线预览）</div>
+          <h1>参数灵敏度沙盒</h1>
+          <p>调节 有效区分率 阈值 / 安全系数 / 静态-动态权重 / 最小模型数 / 赋权策略，在浏览器本地预览 BHI 变化并与当前榜单对比（离线示意，不写回服务端）</p>
+        </div>
+        <div class="view-tools">
+          <a class="btn" href="?view=methodology#calc-input" data-methodology="calc-input">参数怎么参与计算</a>
+          <button class="btn" id="btnResetParams">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            恢复默认
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-1-2 mb-16">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6" stroke-linecap="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">沙盒参数面板</div>
+                <div class="card-sub">离线示意预览 · 拖动滑块即时重算，不调用线上接口</div>
+              </div>
+            </div>
+          </div>
+          <div style="padding:16px;display:flex;flex-direction:column;gap:17px">
+            <div class="field">
+              <label class="field-label" for="pEdr">有效区分率 · 显著差异阈值 <span class="fv" id="vEdr">2.00</span></label>
+              <input type="range" id="pEdr" min="0.5" max="5" step="0.1" value="2">
+              <div class="field-hint">只有模型间的得分差超过此阈值，才计为有效区分。范围 <code>0.5 ~ 5.0</code></div>
+            </div>
+            <div class="field">
+              <label class="field-label" for="pSafety">无上界安全系数 Safety Factor <span class="fv" id="vSafety">1.25</span></label>
+              <input type="range" id="pSafety" min="1.05" max="2" step="0.01" value="1.25">
+              <div class="field-hint">抗饱和 headroom 外推的安全放大系数。范围 <code>1.05 ~ 2.00</code></div>
+            </div>
+            <div class="field">
+              <label class="field-label" for="pStatic">静态抗饱和权重 <span class="fv" id="vStatic">0.80</span></label>
+              <input type="range" id="pStatic" min="0" max="1" step="0.05" value="0.8">
+              <div class="field-hint">抗饱和度 = 静态权重 × 静态抗饱和 + 动态权重 × 动态抗饱和，动态权重自动为 <code id="vDynamic">0.20</code></div>
+            </div>
+            <div class="field">
+              <label class="field-label" for="pMinModels">最小有效模型数 min_models <span class="fv" id="vMinModels">3</span></label>
+              <input type="range" id="pMinModels" min="2" max="20" step="1" value="3">
+              <div class="field-hint">可在 <code>2 ~ 20</code> 之间调整。使用最新每日矩阵重新判断入榜资格并计算 BHI，不修改正式榜单。</div>
+            </div>
+            <div class="field">
+              <span class="field-label">赋权策略 weighting_mode</span>
+              <div class="seg-ctrl" id="weightModeCtrl" role="group" aria-label="赋权策略">
+                <button class="seg-opt" data-mode="critic" aria-pressed="true">CRITIC 客观赋权</button>
+                <button class="seg-opt" data-mode="equal" aria-pressed="false">Equal 等权</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:var(--grid-gap);min-width:0">
+          <div class="card">
+            <div class="card-head">
+              <div class="card-head-l">
+                <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 14l4-4 3 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="card-titles">
+                  <div class="card-title">重算一致性 · vs 默认基线</div>
+                  <div class="card-sub">Spearman ρ · Top-10 / Top-20 保持率</div>
+                </div>
+              </div>
+            </div>
+            <div style="padding:14px 16px"><div class="stat-grid" id="sandboxStats" style="grid-template-columns:repeat(4,1fr)"></div></div>
+          </div>
+
+          <div class="grid grid-2" style="gap:var(--grid-gap)">
+            <div class="card chart-card">
+              <div class="card-head">
+                <div class="card-head-l">
+                  <div class="card-titles"><div class="card-title">权重对比</div><div class="card-sub">Baseline vs Custom</div></div>
+                </div>
+              </div>
+              <div class="chart-body"><div class="chart chart-sm" id="chartSandboxWeights" role="img" aria-label="沙盒权重对比图"></div></div>
+            </div>
+            <div class="card chart-card">
+              <div class="card-head">
+                <div class="card-head-l">
+                  <div class="card-titles"><div class="card-title">健康指数差值分布</div><div class="card-sub">重算 − 基线 BHI 差值直方图</div></div>
+                </div>
+              </div>
+              <div class="chart-body"><div class="chart chart-sm" id="chartSandboxDrift" role="img" aria-label="健康指数差值分布图"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card table-card mb-16">
+        <div class="card-head">
+          <div class="card-head-l">
+            <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg></div>
+            <div class="card-titles">
+              <div class="card-title">沙盒重算排行榜</div>
+              <div class="card-sub">按重算后 BHI 从高到低排列；每个 Benchmark 一行，展开可查看各评分口径</div>
+            </div>
+          </div>
+          <span class="badge" id="sandboxTableBadge">—</span>
+        </div>
+        <div class="table-scroll" style="max-height:440px">
+          <table class="tbl" style="min-width:840px">
+            <thead>
+              <tr>
+                <th class="no-sort">新排名</th>
+                <th class="no-sort">基准排名</th>
+                <th class="no-sort">Benchmark</th>
+                <th class="no-sort">自定义 BHI</th>
+                <th class="no-sort">基线 BHI</th>
+                <th class="no-sort">健康指数变化</th>
+                <th class="no-sort">排名位移</th>
+                <th class="no-sort">状态</th>
+              </tr>
+            </thead>
+            <tbody id="sandboxTableBody"></tbody>
+          </table>
+          <div id="sandboxTableEmpty" class="empty" hidden>
+            <svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3" stroke-linecap="round"/></svg>
+            <b>尚未运行沙盒</b>
+            <span>拖动左侧参数即可在浏览器中查看离线示意预览；线上沙盒重算接口已下线。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="card-head-l">
+            <div class="card-head-icon" style="background:rgba(16,185,129,.12);border-color:rgba(16,185,129,.28);color:var(--emerald-2)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="card-titles">
+              <div class="card-title">全套 CSV 报告一键导出</div>
+              <div class="card-sub">当前快照的完整计算结果文件</div>
+            </div>
+          </div>
+        </div>
+        <div style="padding:14px 16px"><div class="dl-grid" id="downloadGrid"></div></div>
+      </div>
+    </section>
+
+    <!-- =========================================== VIEW 5 : RESEARCH ==== -->
+    <section class="view" id="view-research" role="tabpanel" aria-labelledby="tab-btn-research">
+      <div class="view-head">
+        <div class="view-title">
+          <div class="view-eyebrow"><span class="bar"></span> Robustness &amp; Paper Analytics · 算法鲁棒性与论文实验</div>
+          <h1>算法鲁棒性与论文实验</h1>
+          <p>高斯噪声衰减 · 模型丢弃稳定性 · 参数灵敏度曲线 · 指标正交性与组件消融 · 冷启动公平性</p>
+        </div>
+        <div class="view-tools">
+          <span class="badge badge-violet">NeurIPS 2026 · Experiments</span>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-16">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18c3 0 3-9 6-9s3 10 6 10 3-11 6-11" stroke-linecap="round"/><path d="M2 6h20" stroke-dasharray="3 3" opacity=".35"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">高斯噪声鲁棒性衰减</div>
+                <div class="card-sub">CRITIC 客观赋权 vs 等权 · σ ∈ [0.01, 0.20]</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="noiseMetric" role="group" aria-label="噪声实验指标">
+                <button class="mini-tab is-active" data-metric="rho_mean" aria-pressed="true">Spearman ρ</button>
+                <button class="mini-tab" data-metric="top10_overlap_mean" aria-pressed="false">Top-10 保持</button>
+                <button class="mini-tab" data-metric="tau_mean" aria-pressed="false">Kendall τ</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartNoise" role="img" aria-label="高斯噪声鲁棒性曲线"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="15" r="2.5" stroke-dasharray="3 2"/><path d="M4 20h16" stroke-linecap="round" opacity=".4"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">模型随机丢弃稳定性</div>
+                <div class="card-sub">Model Dropout Ratio 5% → 60% · CRITIC vs Equal</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="dropoutMetric" role="group" aria-label="丢弃实验指标">
+                <button class="mini-tab is-active" data-metric="spearman_mean" aria-pressed="true">Spearman ρ</button>
+                <button class="mini-tab" data-metric="same_tier_retention" aria-pressed="false">Top-10 保持</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartDropout" role="img" aria-label="模型丢弃稳定性曲线"></div></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-16">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0" stroke-linecap="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">参数灵敏度曲线</div>
+                <div class="card-sub">有效区分率 阈值 / 动态窗口 / 静态与动态权重 / Safety Factor</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="sensParam" role="group" aria-label="灵敏度参数">
+                <button class="mini-tab is-active" data-param="edr" aria-pressed="true">有效区分率 阈值</button>
+                <button class="mini-tab" data-param="window" aria-pressed="false">动态窗口</button>
+                <button class="mini-tab" data-param="sd" aria-pressed="false">静态权重</button>
+                <button class="mini-tab" data-param="sf" aria-pressed="false">Safety Factor</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartSensitivity" role="img" aria-label="参数灵敏度曲线"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 14-14M12 5c0 6-6 2-6 9M19 5c-3 3-5 8-6 14" stroke-linecap="round"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">组件消融实验 · Leave-One-Out Ablation</div>
+                <div class="card-sub">移除 能力区分度 / 抗饱和度 / 生态影响力 后的排名剧烈偏移</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartAblation" role="img" aria-label="组件消融实验图"></div></div>
+        </div>
+      </div>
+
+      <div class="grid grid-3-2">
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+              <div class="card-titles">
+                <div class="card-title">三维指标正交性 · 相关系数矩阵</div>
+                <div class="card-sub">Pearson / Spearman — 值越低代表指标越正交、冗余越小</div>
+              </div>
+            </div>
+            <div class="card-tools">
+              <div class="mini-tabs" id="corrMode" role="group" aria-label="相关系数类型">
+                <button class="mini-tab is-active" data-mode="pearson" aria-pressed="true">Pearson</button>
+                <button class="mini-tab" data-mode="spearman" aria-pressed="false">Spearman</button>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartCorr" role="img" aria-label="指标相关系数矩阵"></div></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-head">
+            <div class="card-head-l">
+              <div class="card-head-icon" style="background:rgba(168,85,247,.12);border-color:rgba(168,85,247,.28);color:#c084fc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6" stroke-linecap="round"/></svg>
+              </div>
+              <div class="card-titles">
+                <div class="card-title">冷启动公平性</div>
+                <div class="card-sub">基准年龄分组 BHI 中位数 + 95% IQR（新基准不吃亏？）</div>
+              </div>
+            </div>
+          </div>
+          <div class="chart-body"><div class="chart chart-lg" id="chartColdStart" role="img" aria-label="冷启动公平性图"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view method-view" id="view-methodology" role="tabpanel" aria-labelledby="tab-btn-methodology">
+      <div class="view-head">
+        <div class="view-title">
+          <div class="view-eyebrow"><span class="bar"></span> BHI · 计算口径</div>
+          <h1>健康指数怎么算</h1>
+          <p>从一条原始成绩到正式榜单。下列公式采用当前默认参数；在参数沙盒更改设置，只影响重算结果。</p>
+        </div>
+        <div class="view-tools"><button type="button" class="btn btn-sm" data-methodology-dialog aria-haspopup="dialog">方法说明</button></div>
+      </div>
+      <nav class="method-toc" aria-label="计算公式目录">
+        <a href="?view=methodology#calc-input" data-methodology="calc-input">01 分数处理</a>
+        <a href="?view=methodology#calc-disc" data-methodology="calc-disc">02 能力区分度</a>
+        <a href="?view=methodology#calc-lobo" data-methodology="calc-lobo">03 模型能力权重</a>
+        <a href="?view=methodology#calc-sat" data-methodology="calc-sat">04 抗饱和度</a>
+        <a href="?view=methodology#calc-impact" data-methodology="calc-impact">05 生态影响力</a>
+        <a href="?view=methodology#calc-bhi" data-methodology="calc-bhi">06 健康指数</a>
+        <a href="?view=methodology#calc-compare" data-methodology="calc-compare">07 跨期与沙盒对比</a>
+      </nav>
+      <div class="method-stack">
+        <article class="card method-card" id="calc-input" tabindex="-1">
+          <h2>01 · 分数处理与入榜</h2>
+          <p>每一行是一种评分口径。不同版本、子集、工具或量纲不直接混算；未匹配到原始证据的成绩不进入实测榜。缺失成绩不当作零分。设原值为 <var>x</var>，该行原值最大值为 <var>M</var>，安全系数 <var>k</var> 默认 1.25。</p>
+          <ul class="method-rules">
+            <li><span>百分制、越高越好</span><code>标准分 = x</code></li>
+            <li><span>0–1 比例、越高越好</span><code>标准分 = 100 × x</code></li>
+            <li><span>0–1 比例、越低越好</span><code>标准分 = 100 × (1 − x)</code></li>
+            <li><span>标记为越低越好，且 M ≤ 100</span><code>标准分 = 100 − x</code></li>
+            <li><span>标记为越低越好，且 M &gt; 100</span><code>标准分 = 100 × (1 − x / (M × k))</code></li>
+            <li><span>无上界、越高越好（如 Elo）</span><code>标准分 = 100 × x / (M × k)</code></li>
+          </ul>
+          <p class="method-note">自定义输入未标明量纲时，代码以 <code>0 &lt; M ≤ 1.05</code> 识别比例。兼容矩阵中的 <code>a/b</code> 格式：区分度用前值，抗饱和度用后值；它不是一道除法。标记 <code>[T]</code> 的单值不用于区分度。</p>
+          <p class="formula">入榜条件：区分度有效模型数 ≥ 3，抗饱和有效模型数 ≥ 3，且有有效成绩的模型数 ≥ 3</p>
+          <p class="formula">榜单模型覆盖率 = 区分度有效模型数 ÷ 快照模型总数</p>
+          <p class="method-note">如果快照没有单独保存区分度模型数，榜单使用有效成绩模型数。两种人数通常相同，但在含 <code>[T]</code> 等标记的历史或自定义矩阵里可能不同。</p>
+        </article>
+        <article class="card method-card" id="calc-disc" tabindex="-1">
+          <h2>02 · 能力区分度</h2>
+          <p>看一个评测能不能将模型拉开。稳健分差看中间 80% 的得分跨度；有效区分率看模型配对中有多少能拉开足够大的差距。</p>
+          <p class="formula">稳健分差 = (第 90 百分位得分 − 第 10 百分位得分) ÷ 100</p>
+          <p class="formula">有效区分率 = 满足 |两模型标准分之差| &gt; δ 的配对数 ÷ [n × (n − 1) / 2]</p>
+          <p><var>n</var> 是有效模型数；<var>δ</var> 默认是标准分上的 2 分，恰好相差 2 分不计入。没有可比较的配对时，有效区分率记 0。</p>
+          <p class="formula">分项归一值 z = (分项值 − 同期最小值) ÷ (同期最大值 − 同期最小值 + ε)</p>
+          <p class="formula">分项权重 α = 该分项 z 的标准差 ÷ 两个分项 z 的标准差之和</p>
+          <p class="formula">能力区分度 = α<sub>稳健分差</sub> × z<sub>稳健分差</sub> + α<sub>有效区分率</sub> × z<sub>有效区分率</sub></p>
+          <p class="method-note">同期范围指达到区分度模型数门槛的评分行；两项无法按标准差赋权时各占 50%。<var>ε</var> = 10<sup>−9</sup>，用于避免分母为零。</p>
+        </article>
+        <article class="card method-card" id="calc-lobo" tabindex="-1">
+          <h2>03 · 模型能力权重（LOBO）</h2>
+          <p>计算某评分行时，先从能力池中排除当前行，再看模型在其余评分行上的配对胜率：得分更高得 1 胜，平局记 0.5 胜；只比较双方都有成绩的行。</p>
+          <p class="formula">模型能力权重 = (累计胜数 ÷ 比较机会数) × [ln(1 + 参评行数) ÷ ln(N)]<sup>1/4</sup></p>
+          <p class="method-note"><var>N</var> 是达到抗饱和模型数门槛的评分行总数，含被排除的当前行，不是模型数。参评行数不含当前行；没有比较机会的模型权重记 0。这套留一行规则用于静态抗饱和；新实测快照的生态影响力改为留出整个家族，参见第 05 节。</p>
+        </article>
+        <article class="card method-card" id="calc-sat" tabindex="-1">
+          <h2>04 · 抗饱和度</h2>
+          <p>静态项衡量强模型离做满还有多远；动态项看较新的模型是否让得分持续上升。</p>
+          <p class="formula">静态抗饱和 = 1 − Σ[本行模型能力权重 × 标准分 / 100] ÷ (Σ 本行模型能力权重 + ε)</p>
+          <p>静态项的两个求和都只包含<strong>本行有抗饱和得分的模型</strong>，不把未评模型放进分母。</p>
+          <p class="formula">每日斜率 β = Σ[(发布日期天数 − 平均天数) × 得分比例] ÷ Σ[(发布日期天数 − 平均天数)²]</p>
+          <p class="formula">动态抗饱和 = max(0, 1 − [有日期模型的平均得分比例 + 30 × β])</p>
+          <p class="formula">抗饱和度 = 0.8 × 静态抗饱和 + 0.2 × 动态抗饱和</p>
+          <p class="method-note">得分比例 = 标准分 ÷ 100。日期是模型发布日期，不是爬虫采集日期。新版中，日期样本不足、没有不同的发布日期，或斜率 β 为负时，动态项使用静态项。历史快照保留当时的算法；0.8 / 0.2 可在沙盒调整。</p>
+        </article>
+        <article class="card method-card" id="calc-impact" tabindex="-1">
+          <h2>05 · 生态影响力</h2>
+          <p>最新实测榜只统计厂商官方技术报告和模型卡：把同一评测各口径中被报告过的模型合起来去重。估计模型能力时，拿掉这一评测，只用其他合格的厂商报告成绩；分母是整份快照的能力权重之和。区分度和抗饱和度仍可使用独立榜单的实测成绩。覆盖列分别显示厂商报告和独立榜单；同一个模型可以出现在两类来源里。旧快照保留存档算法和来源。</p>
+          <p class="formula">家族加权覆盖率 = Σ 家族去重后有有效成绩的模型能力权重 ÷ Σ 快照所有模型能力权重</p>
+          <p class="formula">生态影响力 = √(加权覆盖率)</p>
+          <p class="method-note">所有模型能力权重之和为 0 时，加权覆盖率记 0。例如，若加权覆盖率是 36%，生态影响力就是 0.60；这不表示 60% 的模型参加过该评测。</p>
+        </article>
+        <article class="card method-card" id="calc-bhi" tabindex="-1">
+          <h2>06 · CRITIC 赋权与健康指数</h2>
+          <p>每个快照只算一组 CRITIC 权重。同一快照里的所有评分口径共用它。计算时用<strong>合并展示前所有入榜评分行</strong>，不是只用主榜上显示的主口径。</p>
+          <ul>
+            <li><strong>看能不能拉开差距：</strong>某分项在各评分行之间的标准差越大，越能区分不同评测。</li>
+            <li><strong>看信息是否重复：</strong>它与其他分项越倾向同升同降，Pearson 相关系数 <var>r</var> 越高，<code>1 − r</code> 就越小。</li>
+          </ul>
+          <p class="formula">分项信息量 C<sub>j</sub> = 标准差<sub>j</sub> × Σ<sub>k</sub>(1 − Pearson 相关系数<sub>j,k</sub>)</p>
+          <p class="formula">分项权重 w<sub>j</sub> = C<sub>j</sub> ÷ Σ<sub>k</sub>C<sub>k</sub></p>
+          <p class="formula">BHI = w<sub>区分</sub> × 能力区分度 + w<sub>抗饱和</sub> × 抗饱和度 + w<sub>影响</sub> × 生态影响力</p>
+          <p class="method-note">例如，若三项权重约为 35.51%、46.90%、17.59%，某口径的分项得分依次为 0.60、0.40、0.20，那么 BHI ≈ 0.60 × 0.3551 + 0.40 × 0.4690 + 0.20 × 0.1759 = 0.436。这里是示例，最新权重以总榜为准。</p>
+          <p class="method-note"><strong>不要混淆三组权重：</strong>这里的 CRITIC 权重用于合成三个分项；第 02 节的稳健分差与有效区分率只按标准差占比赋权；第 04 节的静态 80%／动态 20% 是默认参数，不是 CRITIC 算出来的。</p>
+          <p class="formula">详情百分位 = 同快照中该指标严格低于本行的有效评分行数 ÷ 该指标有效评分行总数 × 100%</p>
+          <p class="formula">健康等级：优秀 ≥ 0.50；健康 0.40–&lt;0.50；中等 0.30–&lt;0.40；饱和 &lt; 0.30</p>
+          <p class="method-note">合计信息量为零或无效时退回等权；沙盒也可以主动选等权，各项权重均为 1/3。页面若把多个评分口径合并展示，显示的是代表口径的 BHI，不是给多个口径取平均。不同快照的入榜数据和权重可能改变。</p>
+        </article>
+        <article class="card method-card" id="calc-compare" tabindex="-1">
+          <h2>07 · 跨期与沙盒对比</h2>
+          <p class="formula">名次变化 = 基准名次 − 目标名次；正数表示名次上升</p>
+          <p class="formula">健康指数变化 = 目标 BHI − 基准 BHI；分项变化同理</p>
+          <p class="formula">权重变动幅度 = ½ × Σ |目标权重 − 基准权重|</p>
+          <p class="formula">Spearman ρ = Pearson(共同项目的基准相对名次, 共同项目的目标相对名次)</p>
+          <p class="formula">Kendall τ<sub>b</sub> = (同序对 C − 逆序对 D) ÷ √[(C + D + T<sub>基准</sub>) × (C + D + T<sub>目标</sub>)]</p>
+          <p><var>T</var> 只数在一边并列、另一边不并列的配对。共同项目不足 3 个时不展示这两项相关系数。</p>
+          <p class="formula">Top‑10 重合数 = |基准前十名单 ∩ 目标前十名单|</p>
+          <p class="method-note">跨期若来源范围、主口径或协议不同，保留名次但不计算相应 BHI 和分项差值。沙盒用同一套公式重算，可单独改阈值、安全系数、配比或最小模型数，不写入正式榜单。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="methodologyDialog" class="method-dialog" aria-labelledby="methodologyDialogTitle">
+  <header class="method-dialog-head">
+    <div><h2 id="methodologyDialogTitle">这张榜怎么看？</h2><p>为什么有多个分数，为什么总榜只显示一个。</p></div>
+    <form method="dialog"><button type="submit" class="icon-btn" aria-label="关闭方法说明" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></form>
+  </header>
+  <div id="methodologyDialogBody" class="method-dialog-body" tabindex="0" aria-label="方法说明正文"></div>
+</dialog>
+
+<!-- ===================================================== DRAWER ======== -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-titles">
+      <div class="drawer-eyebrow">
+        <span id="ddRankTag">RANK —</span>
+        <span style="opacity:.4">/</span>
+        <span>BENCHMARK DEEP-DIVE</span>
+        <span style="opacity:.4">/</span>
+        <span id="ddSnapTag">—</span>
+      </div>
+      <h2 class="drawer-title" id="drawerTitle">—</h2>
+      <div class="drawer-tags" id="drawerTags"></div>
+    </div>
+    <button class="icon-btn drawer-close" id="btnCloseDrawer" aria-label="关闭深度诊断抽屉">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="drawerBody">
+    <div class="dd-hero" id="ddHero"></div>
+
+    <div class="dd-grid-2">
+      <div class="dd-section">
+        <div class="dd-section-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 7.5v9L12 21l7.5-4.5v-9L12 3Z"/><path d="M12 12 4.5 7.5M12 12l7.5-4.5M12 12v9" stroke-linejoin="round"/></svg>六维能力雷达 · 全库百分位<span class="grow"></span><span class="badge" style="font-size:9px">0-100</span></div>
+        <div class="dd-section-body"><div class="chart" id="ddRadar" style="height:270px"></div></div>
+      </div>
+      <div class="dd-section">
+        <div class="dd-section-head"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="2.5"/><path d="M4 20c0-3 2-4.5 4-4.5s4 1.5 4 4.5" stroke-linecap="round"/><path d="M3 3v18h18" opacity=".35"/></svg>模型得分 vs 发布时间 · 饱和趋势<span class="grow"></span><span class="badge badge-amber" style="font-size:9px" id="ddRegTag">—</span></div>
+        <div class="dd-section-body"><div class="chart" id="ddScatter" style="height:270px"></div></div>
+      </div>
+    </div>
+
+    <div class="dd-section">
+      <div class="dd-section-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-6 4 12 3-6h4" stroke-linecap="round" stroke-linejoin="round"/></svg>跨快照历史轨迹 · April → June → Latest Daily<span class="grow"></span><span class="badge badge-indigo" style="font-size:9px">BHI &amp; 三维度</span></div>
+      <div class="dd-section-body"><div class="chart" id="ddHistory" style="height:250px"></div></div>
+    </div>
+
+    <div class="diag" id="ddDiagnosis">
+      <div class="diag-top">
+        <div class="diag-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div style="flex:1;min-width:0">
+          <div class="diag-status" id="ddDiagStatus">智能健康度诊断</div>
+          <div class="diag-headline" id="ddDiagHeadline">—</div>
+        </div>
+      </div>
+      <div>
+        <div class="diag-sublabel" style="margin-bottom:6px">关键发现 · Findings</div>
+        <ul class="diag-list" id="ddFindings"></ul>
+      </div>
+      <div>
+        <div class="diag-sublabel" style="margin-bottom:6px">改进建议 · Recommendations</div>
+        <ul class="diag-list rec" id="ddRecommendations"></ul>
+      </div>
+    </div>
+
+    <div class="dd-section">
+      <div class="dd-section-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 4.5 3L12 4l4.5 7L21 8l-1.6 10.5H4.6L3 8Z" stroke-linejoin="round"/></svg>该 Benchmark 得分 Top 模型<span class="grow"></span><span class="badge badge-emerald" style="font-size:9px" id="ddModelCount">—</span></div>
+      <div class="dd-section-body"><div class="top-models" id="ddTopModels"></div></div>
+    </div>
+  </div>
+</aside>
+
+<!-- toasts + veil -->
+<div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+<div class="loading-veil" id="loadingVeil" aria-hidden="true">
+  <div class="veil-inner"><div class="spinner"></div><span id="veilText">Loading…</span></div>
+</div>
+
+<!-- ===================================================== CLAY SCRIPTS == -->
+<script src="/static/vendor/echarts.min.js" defer></script>
+<script src="/static/app.js?v=public-rankings-1" defer></script>
+</body>
+</html>

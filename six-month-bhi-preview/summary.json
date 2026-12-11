@@ -1,0 +1,25 @@
+{
+  "snapshot": "run-job-20261210T060353-33453",
+  "current_weights": {
+    "s_disc": 0.30245066306804136,
+    "s_sat": 0.32549293456952033,
+    "s_imp": 0.37205640236243825
+  },
+  "trial_weights": {
+    "S_Disc": 0.3574103782649819,
+    "S_Sat": 0.37419231329467983,
+    "S_Imp": 0.2683973084403382
+  },
+  "report_cells": 2533,
+  "primary_cells": 314,
+  "accepted_primary_sources": 22,
+  "current_main_rows": 207,
+  "trial_main_rows": 113,
+  "rank_changed": 113,
+  "window_start": "2026-06-10",
+  "window_end": "2026-12-10",
+  "window_reports": 22,
+  "unknown_date_reports": 5,
+  "outside_window_reports": 12,
+  "cumulative_primary_cells": 726
+}

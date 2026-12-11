@@ -136,9 +136,9 @@ class MasterDataPreprocessor:
         bench_names = pd.Index(bench_df[first_col].astype(str).str.strip(), name='Benchmark')
         raw_scores = bench_df[model_cols].reset_index(drop=True)
 
-        disc_numeric = raw_scores.apply(lambda col: col.map(self._clean_disc_cell))
-        sat_numeric = raw_scores.apply(lambda col: col.map(self._clean_sat_cell))
-        availability = raw_scores.apply(lambda col: col.map(self._is_evaluated_cell)).astype(bool)
+        disc_numeric = self._map_cells(raw_scores, self._clean_disc_cell, np.nan)
+        sat_numeric = self._map_cells(raw_scores, self._clean_sat_cell, np.nan)
+        availability = self._map_cells(raw_scores, self._is_evaluated_cell, False).astype(bool)
 
         disc_numeric.index = bench_names
         sat_numeric.index = bench_names
@@ -156,6 +156,29 @@ class MasterDataPreprocessor:
             sat_scores=sat_scores,
             availability=availability
         )
+
+    @staticmethod
+    def _map_cells(raw_scores, cell_fn, missing_value):
+        """Apply a pure per-cell cleaner once per distinct raw value.
+
+        The published matrices are sparse (well under 1% filled) and the raw
+        strings repeat heavily, so evaluating ``cell_fn`` on the distinct values
+        only and broadcasting the result gives identical output to
+        ``raw_scores.apply(lambda col: col.map(cell_fn))`` at a fraction of the
+        cost.  Missing cells (``NaN``/``None``) map to ``missing_value``.
+        """
+        values = raw_scores.to_numpy(dtype=object)
+        flat = values.ravel()
+        mask = pd.isna(flat)
+        result = np.empty(flat.shape, dtype=object)
+        result[mask] = missing_value
+        present = flat[~mask]
+        if present.size:
+            uniques, inverse = np.unique(present.astype(str), return_inverse=True)
+            mapped = np.array([cell_fn(value) for value in uniques], dtype=object)
+            result[~mask] = mapped[inverse]
+        frame = pd.DataFrame(result.reshape(values.shape), index=raw_scores.index, columns=raw_scores.columns)
+        return frame if missing_value is False else frame.astype(float)
 
     def _split_columns(self, columns):
         columns = list(columns)
