@@ -36,6 +36,21 @@ _MODEL_HEADERS = {"", "model", "models", "model name"}
 _SCORE_HEADERS = {"score", "score (%)", "accuracy", "accuracy (%)", "result", "%"}
 _SKIP_LABELS = {"", "–", "—", "-", "vendor", "release date", "model", "models", "metric", "benchmark", "average", "overall", "avg", "parameters", "context length", "tokens", "date"}
 _RATE = re.compile(r"(\d+(?:\.\d+)?|\.\d+)\s*(%)?(?:\s*[*†‡]+)?\Z")
+_ASTRA_63_PATH = '/index/introducing-gpt-6-3-astra'
+_SCORE_WITH_COST = re.compile(r'(\d+(?:\.\d+)?\s*%?)\s+(?:\$\d+(?:\.\d{2})?|[–—-])')
+# The subtitles describe task domains, not changes in evaluation protocol.
+_ASTRA_63_INDEX = 'AA Intelligence Index v5.0.2 General capabilities'
+_ASTRA_63_ROWS = {
+    'Vals Index v2.3 Professional work': 'Vals Index v2.3',
+    _ASTRA_63_INDEX: 'AA Intelligence Index v5.0.2',
+    'Terminal-Bench 4.1 Agentic coding': 'Terminal-Bench 4.1',
+    'FrontierCode-AA 2.0 Agentic coding': 'FrontierCode-AA 2.0',
+    'Vals Code Migration v1.1 Agentic coding': 'Vals Code Migration v1.1',
+    'Terminal-Bench-Science 0.1 Scientific research': 'Terminal-Bench-Science 0.1',
+    'Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks': 'Harvey Legal Agent Benchmark-AA v1.1',
+    'Julius DeepFinance Deal analysis': 'Julius DeepFinance',
+    'Data Science (internal) Business data analysis': 'Data Science (internal)',
+}
 _MODEL_FAMILIES = (
     (r"GPT|o[134]", "OpenAI"), (r"Claude|Opus|Sonnet|Haiku|Fable|Mythos", "Anthropic"),
     (r"Gemini|Gemma", "Google"), (r"Qwen", "Alibaba"), (r"Kimi|K[123]\b", "Moonshot"),
@@ -170,6 +185,7 @@ class _HTMLTables(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.keep_header_sup = keep_header_sup
         self.tables: list[list[list[str]]] = []
+        self.table_ids: list[str | None] = []
         self.depth = 0
         self.row: list[tuple[str, int, int]] | None = None
         self.cell: list[str] | None = None
@@ -187,6 +203,7 @@ class _HTMLTables(HTMLParser):
             self.depth += 1
             if self.depth == 1:
                 self.rows: list[list[tuple[str, int, int]]] = []
+                self.table_id = dict(attrs).get('id')
         if self.depth != 1:
             return
         if tag == "tr":
@@ -223,6 +240,7 @@ class _HTMLTables(HTMLParser):
             elif tag == "table":
                 self.handle_endtag("tr")
                 self.tables.append(self._expand(self.rows))
+                self.table_ids.append(self.table_id)
         if tag == "table" and self.depth:
             self.depth -= 1
 
@@ -317,6 +335,12 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
         tables = []
     parser.feed(content)
     parser.close()
+    report_url = urlsplit(source['url'])
+    astra_cost_tables = set()
+    if (source['vendor'] == 'OpenAI' and report_url.hostname == 'openai.com'
+            and report_url.path.rstrip('/') == _ASTRA_63_PATH):
+        astra_cost_tables = {len(tables) + i for i, table_id in enumerate(parser.table_ids, 1)
+                            if table_id == 'benchmark-scores'}
     tables.extend(parser.tables)
     models = {_key(k): v for k, v in source.get("models", {}).items()}
     dynamic = source.get("dynamic", False)
@@ -345,6 +369,16 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
             return
         elo_label = _ELO.sub('', raw_bench)
         unit = score_units.get(bench_key) or ('elo' if elo_label != raw_bench and _key(elo_label) not in _SKIP_LABELS else None)
+        astra_label = _ASTRA_63_ROWS.get(raw_bench) if table in astra_cost_tables else None
+        if astra_label:
+            if not (score_with_cost := _SCORE_WITH_COST.fullmatch(raw)):
+                return
+            raw_override = raw
+            raw = score_with_cost[1].strip()
+            if raw_bench == _ASTRA_63_INDEX:
+                unit = 'unbounded_index'
+            elif not raw.endswith('%'):
+                return
         unbounded = unit in {'elo', 'unbounded_index'}
         implicit_bare = {bench_key} if dynamic and not _AMBIGUOUS_SCALE.search(raw_bench) and _BARE_BENCHMARK.search(raw_bench) else set()
         condition = None
@@ -360,7 +394,7 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
         if value is None:
             return
         alias = aliases.get(bench_key) if not (condition or row_context) else None
-        prefix = alias or display_labels.get(bench_key, raw_bench)
+        prefix = alias or astra_label or display_labels.get(bench_key, raw_bench)
         # Region columns in this report are suite aggregates, not datasets.
         if source['vendor'] == 'Mistral' and bench_key in {'european', 'east asian', 'middle eastern'}:
             prefix = f'Mistral Multilingual Evals ({raw_bench})'

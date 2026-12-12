@@ -38,6 +38,7 @@ PRIMARY_MODELS = {
     'latest_openai_gpt-6-astra': ['GPT-6 Astra'],
     'latest_openai_introducing-gpt-6-1-sol': ['GPT-6.1 Sol'],
     'latest_openai_introducing-gpt-6-2-astra-sol': ['GPT-6.2 Astra', 'GPT-6.2 Sol'],
+    'latest_openai_introducing-gpt-6-3-astra': ['GPT-6.3 Astra', 'gpt-6.3-astra'],
     'latest_openai_introducing-gpt-6-sol-and-luna': ['GPT-6 Sol', 'GPT-6 Luna'],
     'meta_llama_4_base_card': ['Llama-4-Maverick-17B-128E-Base', 'Llama-4-Scout-17B-Base'],
     'meta_llama_4_instruct_card': ['Llama-4-Maverick-17B-128E', 'Llama-4-Scout-17B'],

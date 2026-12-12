@@ -509,6 +509,54 @@
     }
   },
   {
+    "names": ["Vals Index v2.3"],
+    "description": "Vals AI 的专业工作综合指数，按美国 GDP 中相关行业的占比加权汇总金融、编程、法律和税务分项。v2.3 包含 Code Migration v1.1 等分项；它不是单一题库，不把各分项题数相加作为指数的总题量，也不与 v2.2 直接比较。",
+    "source_url": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+    "names": ["AA Intelligence Index v5.0.2 (no limited) (Unbounded Index)", "AA Intelligence Index v5.0.2"],
+    "description": "Artificial Analysis 的综合能力指数，汇总 9 项评测，覆盖知识工作、编程、科学和通用知识。这里展示的是指数分，不是答题正确率；9 是组成评测数，不是题量。",
+    "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+  },
+  {
+    "names": ["Harvey Legal Agent Benchmark-AA v1.1", "Harvey LAB-AA v1.1"],
+    "description": "Artificial Analysis 与 Harvey 合作的长程法律智能体评测。模型需依据案件材料完成法律交付件；评分逐项对照任务细则和来源文档，存在实质性幻觉的任务不得分。v1.1 与 v1.0 不直接比较。",
+    "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+    "task_count": {
+      "value": 120,
+      "unit": "tasks",
+      "scope": "Artificial Analysis 公布的 v1.1 数据集含 120 项不公开任务，覆盖 24 个法律执业领域；这是数据集规模，不代表 OpenAI 报告逐模型的实跑题数。",
+      "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa"
+    }
+  },
+  {
+    "names": ["Julius DeepFinance"],
+    "description": "Julius Research 的长程金融智能体评测，覆盖私募股权和投行的端到端交易分析。任务配有数据室材料，由专家编写的评分细则衡量交付结果、证据使用和分析判断。",
+    "source_url": "https://www.juliusresearch.ai/",
+    "task_count": {
+      "value": 21,
+      "unit": "tasks",
+      "scope": "Julius Research 论文描述的 DeepFinance 基准包含 21 项端到端任务；不代表 OpenAI 报告逐模型的实跑题数。",
+      "source_url": "https://arxiv.org/abs/2611.10926"
+    }
+  },
+  {
+    "names": ["Vals Code Migration v1.1"],
+    "description": "Vals AI 的代码迁移评测，要求用另一种语言重写现有程序并保持其行为。v1.1 使用 Pi 智能体框架和修订的隐藏行为测试，包含命令行程序跨语言迁移和 COBOL 到 Java 两类任务。",
+    "source_url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+    "task_count": {
+      "value": 130,
+      "unit": "tasks",
+      "scope": "官网 v1.1 方法说明列出 120 个命令行程序的仓库—目标语言组合与 10 个 COBOL 到 Java 的仓库任务；不是隐藏测试用例数。",
+      "source_url": "https://www.vals.ai/benchmarks/code-migration-v1-1"
+    }
+  },
+  {
+    "names": ["Data Science (internal)"],
+    "description": "OpenAI 在 GPT‑6.3 Astra 公开发布页中列出的自有数据科学评测，官方报告将其归类为业务数据分析。该页面公开了模型的汇总成绩和成本，但没有说明题目数量或给出对应题集；这里仅引用公开报告。",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
     "names": [
       "C-Eval (EM) (5-shot)"
     ],

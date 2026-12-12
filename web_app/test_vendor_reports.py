@@ -159,6 +159,59 @@ class RowMarkerTests(unittest.TestCase):
                 for sid in ("acme", "zeta")]
         self.assertEqual(keys, [f"ToolBench{REPORT}acme]", f"ToolBench{REPORT}zeta]"])
 
+class AstraScoreAndCostTests(unittest.TestCase):
+    source = source('latest_openai_introducing-gpt-6-3-astra', fmt='html', dynamic=True,
+                    vendor='OpenAI', url='https://openai.com/index/introducing-gpt-6-3-astra/')
+
+    def test_score_and_cost_do_not_change_units_or_provenance(self):
+        table = html_table(
+            ['Benchmark', 'GPT-6.3 Astra', 'Claude Fable 5.2'],
+            ['Terminal-Bench 4.1<br><small>Agentic coding</small>', '<strong>67.3%</strong><br><em>$4.40</em>', '65.8% $49.98'],
+            ['AA Intelligence Index v5.0.2<br><small>General capabilities</small>', '64.0 $6.13', '64.8 $26.54'],
+            ['Terminal-Bench-Science 0.1<br><small>Scientific research</small>', '78.9% $10.28', '74.6% —'],
+            ['Julius DeepFinance<br><small>Deal analysis</small>', '$5.99', '—'],
+            ['Vals Index v2.3<br><small>Professional work</small>', '71.7 $15.94', '70.4% $17.93 90%'],
+        ).replace('<table>', '<table id="benchmark-scores">', 1)
+        records = vendor_reports.parse_report(table, self.source)
+        self.assertEqual(len(records), 6)
+        terminal, _, index, _, _, missing_cost = records
+        self.assertTrue(terminal['benchmark'].startswith('Terminal-Bench 4.1 [Vendor report:'))
+        self.assertEqual((terminal['score'], terminal['score_unit'], terminal['raw_score'], terminal['locator']),
+                         (67.3, 'percent', '67.3% $4.40', 'table=1;row=2;column=2'))
+        self.assertEqual((index['score'], index['score_unit']), (64.0, 'unbounded_index'))
+        self.assertEqual(missing_cost['score'], 74.6)
+        matrix, _ = vendor_reports.merge_into_matrix(
+            frame({'Vendor': {}, 'Release Date': {}}, models=['gpt-6.3-astra']), records, strict_protocols=True)
+        values = {name.split(' (no limited)')[0].split(REPORT)[0]: score
+                  for name, score in zip(matrix['Benchmark'], matrix['gpt-6.3-astra']) if score}
+        self.assertEqual(values, {'Terminal-Bench 4.1': '0.673', 'AA Intelligence Index v5.0.2': '64',
+                                  'Terminal-Bench-Science 0.1': '0.789'})
+        self.assertEqual(vendor_reports.parse_report(table, dict(self.source, url='https://openai.com/index/other/')), [])
+        self.assertEqual(vendor_reports.parse_report(table.replace('benchmark-scores', 'other'), self.source), [])
+
+    def test_recent_main_impact_credits_astra_not_comparison_models(self):
+        from scripts.primary_report_impact_preview import primary_scores
+        from scripts.recent_report_impact_preview import recent
+
+        spec = self.source
+        models = ('GPT-6.3 Astra', 'gpt-6.3-astra', 'Claude Fable 5.2')
+        row = 'Terminal-Bench 4.1'
+        evidence = {'sources': [spec], 'rows': {row: [
+            {'source_id': spec['id'], 'source_url': spec['url'], 'locator': 'table=1;row=2;column=2',
+             'status': 'accepted', 'matrix_model': m, 'publisher': 'OpenAI',
+             'vendor': 'Claude' if m.startswith('Claude') else 'OpenAI'} for m in models
+        ]}}
+        origins = primary_scores(evidence, {(row, m) for m in models})
+        self.assertEqual([r['matrix_model'] for r in origins], list(models[:2]))
+        rss = ('<rss><channel><item><link>' + spec['url'] + '</link>'
+               '<pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate></item></channel></rss>')
+        with patch('scripts.recent_report_impact_preview._fetch_text', return_value=rss):
+            selected, audit = recent(origins, '2026-12-12')
+        self.assertEqual(len(selected), 2)
+        self.assertEqual(audit['window_reports'], 1)
+        self.assertTrue(all(r['report_date'] == '2026-12-11' for r in selected))
+
+
 class UnknownLabelTests(unittest.TestCase):
     def _scores(self, *rows: list[str], models: dict | None = None) -> dict:
         report = html_table(["Eval", "Acme One", "Acme Two"], *rows)
