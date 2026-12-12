@@ -13,6 +13,7 @@ import pandas as pd
 
 from . import catalog, vendor_reports
 from .live_boards import ModelResolver
+from .official_vals import BOARD_ID as VALS_BOARD_ID
 
 SOURCE_ID = 'official_benchmark_boards'
 SOURCES = (
@@ -24,6 +25,7 @@ SOURCES = (
     ('official_secondary_boards', 'fetch_secondary_boards'),
     ('official_independent_orgs', 'fetch_independent_orgs'),
     ('official_china_eval', 'fetch_china_eval'),
+    ('official_vals', 'fetch_vals'),
 )
 
 
@@ -123,17 +125,30 @@ def apply(frame, boards, *, evidence_cells=None):
     columns = list(frame.columns[1:split])
     metadata = set(frame.columns) - set(columns)
     resolver = ModelResolver(columns)
+    # For Vals, only equate spelling (case, spaces and hyphens). Generic
+    # aliases can collapse distinct published entries (e.g. Inkling Small).
+    exact_columns = {}
+    for column in columns:
+        exact_columns.setdefault(vendor_reports._model_identity(column), []).append(column)
     installed, origins_by_row, model_specs, summaries = {}, {}, {}, []
     for board in _expand_protocols(boards):
         name = board.get('benchmark')
         scores, conflicts, priorities, origins = {}, set(), {}, {}
+        ambiguous_models = set()
         for obs in board.get('scores', []) if name else []:
             raw = str(obs.get('model') or '').strip()
             if not raw or len(raw) > 150:
                 continue
             base_model, labelled_effort, _ = vendor_reports._model_effort(raw)
             canonical = resolver.canonical(base_model)
-            model = resolver.resolve(base_model) or base_model
+            if board['id'] == VALS_BOARD_ID:
+                matches = exact_columns.get(vendor_reports._model_identity(base_model), ())
+                if len(matches) > 1:
+                    ambiguous_models.add(base_model)
+                    continue  # ambiguous matrix identity; keep out of the score panel
+                model = matches[0] if matches else base_model
+            else:
+                model = resolver.resolve(base_model) or base_model
             if obs.get('entry_type'):
                 # Official agent submissions are not interchangeable with
                 # base model scores in a model-level BHI matrix.
@@ -168,6 +183,8 @@ def apply(frame, boards, *, evidence_cells=None):
         summary = {k: board[k] for k in ('id', 'name', 'url', 'data_url', 'error', 'metric', 'benchmark', 'release', 'details', 'benchmark_metadata', 'display_label') if k in board}
         summary.update(status=status, records=len(board.get('scores', [])), valid_models=len(scores),
                        conflicting_models=len(conflicts))
+        if ambiguous_models:
+            summary['details'] = '模型列身份存在歧义，暂不参与计分：' + '、'.join(sorted(ambiguous_models))
         entries = [obs for obs in board.get('scores', []) if obs.get('entry_type')]
         if entries:
             summary['coverage_note'] = '官方公布的是代理或运行配置，未混入基础模型榜单。'

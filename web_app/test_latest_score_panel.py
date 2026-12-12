@@ -16,14 +16,16 @@ class LatestScorePanelTests(unittest.TestCase):
         self.assertEqual(select_score(rows, {('new','b'):d2})[-1], 'conflicting_score_date_unknown')
         self.assertEqual(select_score(rows, {('new','b'):d2, ('old','a'):d2})[-1], 'conflicting_latest_scores')
 
-    def test_latest_generation_keeps_all_variants_per_scoring_row(self):
-        cols = ['Benchmark','GPT-5.6 Sol','GPT-6.2 Sol','GPT-6.2 Luna','Unrecognized 2','GitHub']
-        input_frame = pd.DataFrame([['A','.91','.73','.67','.50',''],['B','.55','','','.40','']],columns=cols)
-        frame, audit = build_panel(input_frame,{}, {})
-        self.assertEqual(frame.iloc[0,1:5].tolist(),['','.73','.67','.50'])
-        self.assertEqual(frame.iloc[1,1:5].tolist(),['.55','','','.40'])
-        self.assertEqual([(r['model'], r['status']) for r in audit], [('GPT-5.6 Sol','older_generation')])
-        self.assertEqual(input_frame.iloc[0,1], '.91')
+    def test_two_observed_generations_keep_all_variants_per_scoring_row(self):
+        cols = ['Benchmark', 'GPT-5.6 Sol', 'GPT-6.2 Sol', 'GPT-6.2 Luna', 'GPT-6.3 Astra', 'Unrecognized 2', 'GitHub']
+        input_frame = pd.DataFrame([['A', '.91', '.73', '.67', '.78', '.50', ''],
+                                    ['B', '.55', '', '', '.60', '.40', '']], columns=cols)
+        frame, audit = build_panel(input_frame, {}, {})
+        self.assertEqual(frame.iloc[0, 1:6].tolist(), ['', '.73', '.67', '.78', '.50'])
+        self.assertEqual(frame.iloc[1, 1:6].tolist(), ['.55', '', '', '.60', '.40'])
+        self.assertEqual([(r['model'], r['status'], r['selected_generations']) for r in audit],
+                         [('GPT-5.6 Sol', 'older_generation', ['6.3', '6.2'])])
+        self.assertEqual(input_frame.iloc[0, 1], '.91')
 
     def test_unrelated_lines_not_superseded_by_similar_numbers(self):
         self.assertIsNone(model_generation('gpt-oss-120b'))

@@ -54,14 +54,24 @@ def select_score(records, date_by_source):
     return min(current, key=lambda r: (r['source_id'],r['locator'])), newest, 'latest_report'
 
 
-def build_panel(frame, evidence, date_by_source):
-    """Select report scores within archived rows, then keep the newest observed generation per row."""
+GENERATIONS_PER_SERIES = 2
+
+
+def _version_label(version):
+    while len(version) > 1 and version[-1] == 0:
+        version = version[:-1]
+    return '.'.join(map(str, version))
+
+
+def build_panel(frame, evidence, date_by_source, *, official_only_rows=()):
+    """Select scores, then keep the newest observed generations per series and row."""
+    official_only_rows = frozenset(official_only_rows)
     result = frame.copy().set_index('Benchmark', drop=False)
     cols = list(frame.columns[1:frame.columns.get_loc('GitHub')])
     identities = {m: model_generation(m) for m in cols}
     audit = []
     for name, records in evidence.get('rows', {}).items():
-        if name not in result.index:
+        if name not in result.index or name in official_only_rows:
             continue
         by_model = defaultdict(list)
         for r in records:
@@ -83,16 +93,18 @@ def build_panel(frame, evidence, date_by_source):
                               report_date=stamp.isoformat() if stamp else '',source_url=chosen.get('source_url') if chosen else '',
                               locator=chosen.get('locator') if chosen else ''))
     for name in result.index:
-        if name in {'Vendor','Release Date'}:
+        if name in {'Vendor', 'Release Date'}:
             continue
-        found = [(m, identities[m]) for m in cols if identities[m] and str(result.at[name,m]).strip() not in {'','nan'}]
-        latest = {}
-        for _, (family,version) in found:
-            latest[family] = max(latest.get(family,version),version)
-        for model,(family,version) in found:
-            if version < latest[family]:
-                old = result.at[name,model]
-                result.at[name,model] = ''
-                audit.append(dict(benchmark=name,model=model,status='older_generation',old_value=old,new_value='',
-                                  series=family,selected_generation='.'.join(map(str,latest[family][:2]))))
+        found = [(m, identities[m]) for m in cols if identities[m] and str(result.at[name, m]).strip() not in {'', 'nan'}]
+        observed = defaultdict(set)
+        for _, (family, version) in found:
+            observed[family].add(version)
+        kept = {family: sorted(versions, reverse=True)[:GENERATIONS_PER_SERIES]
+                for family, versions in observed.items()}
+        for model, (family, version) in found:
+            if version not in kept[family]:
+                old = result.at[name, model]
+                result.at[name, model] = ''
+                audit.append(dict(benchmark=name, model=model, status='older_generation', old_value=old, new_value='',
+                                  series=family, selected_generations=[_version_label(g) for g in kept[family]]))
     return result.reset_index(drop=True), audit

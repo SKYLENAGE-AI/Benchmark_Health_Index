@@ -1553,7 +1553,10 @@
           ? '<span class="tag warn" title="/api/recent-main 未发布：当前显示的是仓库内固定导出的静态文件，不会随每日扒取更新。">静态回退 · 非实时</span> '
           : '<span class="tag info" title="来自当前已发布代的 recent_main.json">实时发布</span> ';
         var generation = publication.snapshot ? '<span class="mono" style="color:var(--text-4)">代次 ' + esc(publication.snapshot) + '</span> · ' : '';
-        note.innerHTML = sourceTag + generation + esc('报告窗口：' + publication.window_start + ' 至 ' + publication.window_end + ' · ' + publication.window_reports + ' 个已核实来源（' + (publication.rolling ? '每日滚动' : '旧版固定快照') + '）。半年窗口只限制生态影响力，且只统计厂商报告中的主测模型。区分度和抗饱和度：同一测法里同一模型取日期可核实的最新报告；同系列只保留本行有成绩的最新一代，同代变体保留。样本不足或影响力为 0 不列入主榜。') +
+        var generationRule = publication.generations_per_series === 2
+          ? '同系列保留本口径有有效成绩的最近两代，同代变体保留。'
+          : '代际规则以该快照的计算口径为准。';
+        note.innerHTML = sourceTag + generation + esc('报告窗口：' + publication.window_start + ' 至 ' + publication.window_end + ' · ' + publication.window_reports + ' 个已核实来源（' + (publication.rolling ? '每日滚动' : '旧版固定快照') + '）。半年窗口只限制生态影响力，且只统计厂商报告中的主测模型。区分度和抗饱和度：同一测法里同一模型按可核验的最新成绩计算；' + generationRule + '样本不足或影响力为 0 不列入主榜。') +
           ' <span class="tag" title="n 为参与区分度/抗饱和度计分的模型数">n≤4 的行标为小样本，其分数对单个模型非常敏感。</span>';
       } else {
         note.textContent = '';

@@ -2,7 +2,7 @@
 import re
 from urllib.parse import urlsplit
 
-from . import benchmark_groups
+from . import benchmark_groups, catalog
 
 _CHINESE = re.compile(r'[\u3400-\u9fff]')
 _NO_FIXED_SIZE = {
@@ -53,7 +53,8 @@ def build_queue(names, previous_names, *, fact_lookup, project_lookup, evidence,
     ranked = set(ranked_names)
     sources = _source_index(evidence)
     pending = []
-    counts = {'new_families': 0, 'new_strategies': 0, 'missing_description': 0, 'missing_task_count': 0}
+    counts = {'new_families': 0, 'new_strategies': 0, 'missing_description': 0,
+              'missing_task_count': 0, 'missing_category': 0, 'ranked_uncategorized': 0}
     all_names = list(dict.fromkeys(names))
     for name in all_names:
         family = benchmark_groups.family_label(name)
@@ -67,6 +68,11 @@ def build_queue(names, previous_names, *, fact_lookup, project_lookup, evidence,
         if label.casefold() not in _NO_FIXED_SIZE and (not fact_count or fact_count.get('unit') in _SIZE_ONLY):
             missing.append('task_count')
             counts['missing_task_count'] += 1
+        category = catalog.infer_category(name)
+        if category == catalog.UNCATEGORIZED_CATEGORY:
+            missing.append('category')
+            counts['missing_category'] += 1
+            counts['ranked_uncategorized'] += int(name in ranked)
         if not missing:
             continue
         reason = ('family' if benchmark_groups.family_key(name) not in previous_families else 'strategy') \
@@ -83,10 +89,11 @@ def build_queue(names, previous_names, *, fact_lookup, project_lookup, evidence,
             if len(refs) == 3:
                 break
         pending.append(dict(benchmark=name, display_name=label, family=family, is_ranked=name in ranked,
-                            missing=missing, new=reason, project_url=project_url, report_sources=refs))
+                            category=category, missing=missing, new=reason, project_url=project_url, report_sources=refs))
         if reason:
             counts['new_families' if reason == 'family' else 'new_strategies'] += 1
-    pending.sort(key=lambda r: ({'family': 0, 'strategy': 1, None: 2}[r['new']],
+    pending.sort(key=lambda r: (not (r['is_ranked'] and 'category' in r['missing']),
+                                {'family': 0, 'strategy': 1, None: 2}[r['new']],
                                'description' not in r['missing'], not r['is_ranked'],
                                not (r['project_url'] or r['report_sources']), r['display_name'].casefold(), r['benchmark']))
     counts['new_families'] = len({r['family'].casefold() for r in pending if r['new'] == 'family'})

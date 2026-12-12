@@ -125,6 +125,12 @@ def _descriptor_cached(name: str) -> dict | None:
                 'methodology_url': ('https://cognition.com/frontiercode' if frontier_official else
                                     'https://artificialanalysis.ai/methodology/coding-agents-benchmarking#evaluated-tasks'),
                 'merge_rule': 'frontiercode_same_tasks', 'normalized_label': label}
+    if label.casefold() == 'vals index v2.3' and ROW_MARKER not in name:
+        return {'id': _benchmark_identity(label)[0], 'label': 'Vals Index v2.3',
+                'metric': 'vals_ai_official_index', 'title': 'Vals AI 官方榜 · v2.3 综合准确率',
+                'description': '使用 Vals AI 发表的同版综合分；厂商报告另列，不混合成绩。',
+                'priority': -1, 'methodology_url': 'https://www.vals.ai/benchmarks/vals_index',
+                'merge_rule': 'registered_family', 'normalized_label': label}
     if match := re.fullmatch(r"agents?'?s? last exam(?:\s+v?(\d+(?:\.\d+)*))?(?:\s*\(([^)]+)\))?", label, re.I):
         version, condition = match.groups()
         version_label = f"v{version}" if version else "版本未标注"

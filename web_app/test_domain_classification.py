@@ -199,6 +199,11 @@ class UncategorizedFallbackTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(catalog.infer_category(name), UNCATEGORIZED)
 
+    def test_deepfinance_uses_reviewed_finance_category(self):
+        for name in ('Julius DeepFinance', 'Julius DeepFinance [Vendor report: openai_astra]'):
+            self.assertEqual(catalog.infer_category(name), 'Domain & Vertical')
+        self.assertEqual(catalog.infer_category('Unrelated DeepFinance'), UNCATEGORIZED)
+
     def test_unknown_bucket_is_a_real_taxonomy_member(self):
         self.assertIn(UNCATEGORIZED, catalog.CATEGORY_ORDER)
         self.assertIn(UNCATEGORIZED, catalog.CATEGORY_DESCRIPTIONS)

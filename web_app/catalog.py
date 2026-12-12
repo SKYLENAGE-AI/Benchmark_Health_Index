@@ -999,6 +999,9 @@ def infer_category(benchmark_name: str) -> str:
     if task_category:
         return task_category
     normalized = normalize_benchmark_label(name)
+    # Julius Research's DeepFinance measures private-equity and investment-banking tasks.
+    if normalized.casefold() == 'julius deepfinance':
+        return 'Domain & Vertical'
     tokens = _category_tokens(normalized)
     if not tokens:
         return UNCATEGORIZED_CATEGORY

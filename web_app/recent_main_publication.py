@@ -10,7 +10,8 @@ from scripts.recent_report_impact_preview import recent
 from src.bhi_indicators import compute_indicators
 from src.preprocessor import MasterDataPreprocessor
 from . import benchmark_family_coverage as coverage, benchmark_groups as groups, bhi_service as b
-from .latest_score_panel import build_panel
+from .latest_score_panel import build_panel, GENERATIONS_PER_SERIES
+from .official_vals import BENCHMARK as VALS_INDEX, BOARD_ID as VALS_BOARD_ID, PROTOCOL as VALS_PROTOCOL
 
 ARTIFACT = 'recent_main.json'
 
@@ -34,7 +35,14 @@ def build(*, generation, snapshot_date, stage, evidence, ledger):
     display = coverage.coverage_for_master(master, minimum, group_key=groups.family_key)
     source_stats = coverage.summarize_sources(ledger)
     matrix = pd.read_csv(path, keep_default_na=False, dtype=str)
-    panel, changes = build_panel(matrix, evidence, all_dates)
+    # Apply the same generation filter to the verified Vals board, but never
+    # replace cells in its separate official row with a vendor report score.
+    vals_models = {cell['model_column'] for cell in ledger['cells']
+                   if cell.get('row') == VALS_INDEX and cell.get('observed')
+                   and cell.get('source_kind') == 'official_board'
+                   and cell.get('source_id') == VALS_BOARD_ID and cell.get('protocol') == VALS_PROTOCOL}
+    panel, changes = build_panel(matrix, evidence, all_dates,
+                                 official_only_rows={VALS_INDEX} if len(vals_models) >= minimum else ())
     score_path = stage / 'recent_score_panel.csv'
     panel.to_csv(score_path, index=False)
     recent_master = MasterDataPreprocessor(dates_config).load_and_process_master(score_path)
@@ -73,7 +81,8 @@ def build(*, generation, snapshot_date, stage, evidence, ledger):
                      'score_sample_models':int(r.N_Models)})
     if not items:
         raise ValueError('Recent report main board has no eligible benchmark')
-    return {'snapshot':generation, 'rolling':True, 'frontier_score_panel':True, 'items':items,
+    return {'snapshot':generation, 'rolling':True, 'frontier_score_panel':True,
+             'generations_per_series':GENERATIONS_PER_SERIES, 'items':items,
             'trial_weights':scored['weights'].to_dict(), 's_disc_internal_weights':scored['internal_weights'],
             'trial_main_rows':len(items), 'score_panel_audit':pd.Series([r['status'] for r in changes]).value_counts().to_dict(),
             'score_panel_changes':changes, 'date_audit':date_audit['reports'],

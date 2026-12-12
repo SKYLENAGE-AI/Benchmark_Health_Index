@@ -2129,10 +2129,16 @@ def run_daily_scrape(trigger: str = "manual", logger: JobLogger | None = None,
             except (OSError, sqlite3.Error) as exc:
                 logger.warn("publication", f"快照已发布，数据库索引写入失败：{exc}")
             try:
-                metadata = bhi_service.get_metadata_queue(limit=1)['summary']
+                queue = bhi_service.get_metadata_queue(limit=10)
+                metadata = queue['summary']
                 logger.info('benchmark_metadata', f"资料补录：{metadata['new_families']} 个新 Benchmark 家族、"
                             f"{metadata['new_strategies']} 个新增评分口径存在资料缺项；"
-                            f"共 {metadata['pending']} 个口径待查（扒取流水线 → 资料补录清单）", **metadata)
+                            f"共 {metadata['pending']} 个口径待查，{metadata['missing_category']} 个未分类"
+                            f"（其中 {metadata['ranked_uncategorized']} 个已入榜）", **metadata)
+                if metadata['ranked_uncategorized']:
+                    items = [item for item in queue['items'] if item['is_ranked'] and 'category' in item['missing']]
+                    logger.warn('benchmark_metadata', '已入榜但未分类，需核对官方来源后补录：'
+                                + '、'.join(item['display_name'] for item in items), items=items)
             except Exception as exc:  # A read-only metadata report must not invalidate a published ranking.
                 logger.warn('benchmark_metadata', f'榜单已发布，但资料清单读取失败：{exc}')
             top = run.get("top_benchmark")

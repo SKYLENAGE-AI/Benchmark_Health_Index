@@ -237,6 +237,7 @@ _PROJECTS = {
     'Vals Finance Agent v2': 'https://www.vals.ai/benchmarks/fabv2',
     'Finance Agent v2': 'https://www.vals.ai/benchmarks/fabv2',
     'Vals Index v2.2': 'https://www.vals.ai/benchmarks/vals_index',
+    'Vals Index v2.3': 'https://www.vals.ai/benchmarks/vals_index',
     'LifeVal': 'https://openai.com/index/lifeval/',
     'MMCU': 'https://github.com/Felixgithub2017/MMCU',
     'AceBench': 'https://arxiv.org/abs/2501.12851',
