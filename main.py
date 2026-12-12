@@ -18,6 +18,7 @@ from sklearn.linear_model import LinearRegression
 
 from src.preprocessor import MasterDataPreprocessor
 from src.capability import calculate_lobo_capabilities
+from src import bhi_indicators
 from src.robustness_test import RobustnessTester
 from src.robustness_test_equal import RobustnessTesterEqual
 from src.noise_test import NoiseTester
@@ -153,52 +154,64 @@ def run_standard_pipeline(
     snapshot_date=None,
     save_metadata=False,
     command=None,
+    *,
+    config=None,
+    edr_threshold=None,
+    weight_static=None,
+    weight_dynamic=None,
+    min_model_count=None,
+    weighting_mode='critic',
+    write_outputs=True,
+    report_only_cells=None,
 ):
+    """Run the published BHI pipeline.
+
+    The default arguments reproduce the published research run byte for byte.
+    The keyword-only overrides exist for the web parameter sandbox, which drives
+    this *same* code path with temporary output directories, so that a custom
+    parameter set is scored by exactly the algorithm used for the published
+    rankings.  Passing ``write_outputs=False`` computes the indicators without
+    touching the filesystem (no capability CSVs, no result CSVs, no metadata).
+
+    All indicator math lives in :mod:`src.bhi_indicators`, shared with the
+    sandbox service.
+    """
+
+    config = CONFIG if config is None else config
+    edr_threshold = config['edr_threshold'] if edr_threshold is None else edr_threshold
+    min_model_count = config['min_model_count'] if min_model_count is None else min_model_count
+    weight_static = WEIGHT_STATIC if weight_static is None else weight_static
+    weight_dynamic = WEIGHT_DYNAMIC if weight_dynamic is None else weight_dynamic
 
     print("The standard BHI calculation process is being initiated...")
     input_path = Path(input_path)
-    output_dir = Path(output_dir)
-    capability_dir = output_dir / 'capabilities'
-    capability_dir.mkdir(parents=True, exist_ok=True)
+    output_dir = Path(output_dir) if output_dir is not None else None
+    capability_dir = output_dir / 'capabilities' if output_dir is not None else None
+    if write_outputs and capability_dir is not None:
+        capability_dir.mkdir(parents=True, exist_ok=True)
     
-    pre = MasterDataPreprocessor(CONFIG)
+    pre = MasterDataPreprocessor(config)
     master = pre.load_and_process_master(input_path)
-    min_count = CONFIG['min_model_count']
+    min_count = min_model_count
 
     disc_valid_counts = master.disc_scores.notna().sum(axis=1)
     sat_valid_counts = master.sat_scores.notna().sum(axis=1)
     impact_evaluated_counts = master.availability.sum(axis=1)
 
     # --- 1. Discrimination ---
-    df_disc_norm = master.disc_scores.loc[disc_valid_counts >= min_count]
-    
-    disc_list = []
-    for b_name, row in df_disc_norm.iterrows():
-        v = row.dropna().values
-        n = len(v)
-        
-        # RCV (Robust CV)
-        rcv = (np.percentile(v, 90) - np.percentile(v, 10)) / 100.0
-        # EDR 
-        diffs = np.abs(v[:, None] - v)
-        edr = (np.sum(diffs > CONFIG['edr_threshold'])/2) / (n*(n-1)/2) if n > 1 else 0
-        
-        disc_list.append({'Benchmark': b_name, 'N_Models': n, 'Robust_CV': rcv, 'EDR': edr})
-
-    df_disc = pd.DataFrame(disc_list).set_index('Benchmark')
-
-    m_n = (df_disc[['Robust_CV', 'EDR']] - df_disc[['Robust_CV', 'EDR']].min()) / (df_disc[['Robust_CV', 'EDR']].max() - df_disc[['Robust_CV', 'EDR']].min() + 1e-9)
-    w_d = m_n.std() / m_n.std().sum()
-
-    # S_Disc
-    df_disc['S_Disc'] = (m_n['Robust_CV'] * w_d['Robust_CV'] + m_n['EDR'] * w_d['EDR'])
-
-    df_disc = df_disc.sort_values(by='S_Disc', ascending=False)
-    df_disc.to_csv(output_dir / 'capability_discrimination_final.csv')
+    df_disc = bhi_indicators.discrimination_scores(
+        master.disc_scores,
+        min_count=min_count,
+        edr_threshold=edr_threshold,
+    )
+    w_d = df_disc.attrs.get('internal_weights', {'robust_cv': 0.5, 'edr': 0.5})
+    if write_outputs:
+        df_disc.to_csv(output_dir / 'capability_discrimination_final.csv')
 
 
     # --- 2. LOBO & Saturation & Impact ---
-    df_sat_norm = master.sat_scores.loc[sat_valid_counts >= min_count]
+    sat_positions = np.flatnonzero(sat_valid_counts.to_numpy() >= min_count)
+    df_sat_norm = master.sat_scores.iloc[sat_positions]
     bench_data = df_sat_norm.reset_index()
     model_dates = master.model_dates.reindex(master.model_columns)
     n_total = len(bench_data)
@@ -207,8 +220,9 @@ def run_standard_pipeline(
     for i in range(n_total):
         b_name = bench_data.loc[i, 'Benchmark']
         caps = calculate_lobo_capabilities(bench_data, i, n_total)
-        safe_name = get_clean_name(b_name)
-        caps.to_csv(capability_dir / f'capability_minus_{safe_name}.csv')
+        if write_outputs:
+            safe_name = get_clean_name(b_name)
+            caps.to_csv(capability_dir / f'capability_minus_{safe_name}.csv')
         
         scores = bench_data.iloc[i, 1:]
         valid = scores.dropna()
@@ -221,11 +235,15 @@ def run_standard_pipeline(
         v_reg = pd.DataFrame({'d': (model_dates - model_dates.min()).dt.days, 's': scores}).dropna()
         if len(v_reg) >= 2:
             reg = LinearRegression().fit(v_reg[['d']], v_reg['s']/100.0)
-            s_dyn = max(0, 1 - (v_reg['s'].mean()/100.0 + reg.coef_[0]*30))
+            slope = reg.coef_[0]
+            if config.get('negative_slope_static') and (slope < 0 or v_reg['d'].nunique() < 2):
+                s_dyn = s_static
+            else:
+                s_dyn = min(1.0, max(0.0, 1 - (v_reg['s'].mean()/100.0 + slope*30)))
         else:
             s_dyn = s_static
         
-        s_sat_final = WEIGHT_STATIC * s_static + WEIGHT_DYNAMIC * s_dyn
+        s_sat_final = weight_static * s_static + weight_dynamic * s_dyn
         sat_res.append({
             'Benchmark': b_name, 
             'S_Static': s_static, 
@@ -234,9 +252,14 @@ def run_standard_pipeline(
         })
         
         # --- Impact ---
+        # Positional access: benchmark labels may repeat in the published
+        # matrix, so the availability row is taken by row index, not label.
         cap = caps['Capability_Score'].reindex(master.model_columns).fillna(0.0)
         denominator = cap.sum()
-        evaluated = master.availability.loc[b_name].reindex(master.model_columns).fillna(False)
+        evaluated = pd.Series(
+            master.availability.iloc[sat_positions[i]].reindex(master.model_columns).fillna(False).to_numpy(),
+            index=master.model_columns,
+        )
         evaluated_models = evaluated[evaluated].index
         numerator = cap.loc[evaluated_models].sum()
         s_imp_raw = numerator / denominator if denominator > 0 else 0.0
@@ -253,51 +276,50 @@ def run_standard_pipeline(
 
     df_sat = pd.DataFrame(sat_res).set_index('Benchmark')
     df_sat = df_sat.sort_values(by='S_Sat', ascending=False)
-    df_sat.to_csv(output_dir / 'anti_saturation_results.csv')
+    if write_outputs:
+        df_sat.to_csv(output_dir / 'anti_saturation_results.csv')
 
     df_imp = pd.DataFrame(imp_res).set_index('Benchmark')
+    if config.get('impact_scope'):
+        from web_app.benchmark_family_coverage import FAMILY_SCOPES, REPORT_IMPACT_VERSION, apply_impact
+
+        if config['impact_scope'] not in FAMILY_SCOPES:
+            raise ValueError('Unsupported impact scope')
+        if config['impact_scope'] == REPORT_IMPACT_VERSION and not report_only_cells:
+            raise ValueError('Technical-report impact requires verified report provenance')
+        df_imp = apply_impact(master, df_imp, sat_positions, min_count, report_only_cells=report_only_cells)
     df_imp = df_imp.sort_values(by='S_Imp', ascending=False)
-    df_imp.to_csv(output_dir / 'impact_results.csv')
+    IMPACT_COLUMNS = ['N_Models_With_Score', 'Total_Models', 'Numerator_Cap',
+                      'Denominator_Cap', 'S_Imp_Raw']
+    if write_outputs:
+        df_imp.to_csv(output_dir / 'impact_results.csv')
 
 
 # --- 3. BHI aggregation ---
     final = df_disc[['S_Disc']].merge(df_sat[['S_Sat']], left_index=True, right_index=True) \
                                .merge(df_imp[['S_Imp']], left_index=True, right_index=True)
 
-    inclusion_report = pd.DataFrame({
-        'Benchmark': master.benchmark_names,
-        'Disc_Valid_Count': disc_valid_counts.reindex(master.benchmark_names).astype(int).values,
-        'Sat_Valid_Count': sat_valid_counts.reindex(master.benchmark_names).astype(int).values,
-        'Impact_Evaluated_Count': impact_evaluated_counts.reindex(master.benchmark_names).astype(int).values,
-    })
-    inclusion_report['Disc_Eligible'] = inclusion_report['Disc_Valid_Count'] >= min_count
-    inclusion_report['Sat_Eligible'] = inclusion_report['Sat_Valid_Count'] >= min_count
-    inclusion_report['Impact_Eligible'] = inclusion_report['Impact_Evaluated_Count'] >= min_count
-    inclusion_report['Included_In_Final'] = inclusion_report['Benchmark'].isin(final.index)
-    inclusion_report['Exclusion_Reason'] = inclusion_report.apply(
-        lambda row: 'Included' if row['Included_In_Final'] else '; '.join([
-            reason for reason, excluded in [
-                ('S_Disc valid score count < 3', not row['Disc_Eligible']),
-                ('S_Sat valid score count < 3', not row['Sat_Eligible']),
-                ('Impact evaluated model count < 3', not row['Impact_Eligible'])
-            ] if excluded
-        ]),
-        axis=1
+    inclusion_report = bhi_indicators.inclusion_report(
+        master.benchmark_names,
+        disc_valid_counts,
+        sat_valid_counts,
+        impact_evaluated_counts,
+        final.index,
+        min_count=min_count,
     )
-    inclusion_report.to_csv(output_dir / 'benchmark_inclusion_report.csv', index=False)
+    if write_outputs:
+        inclusion_report.to_csv(output_dir / 'benchmark_inclusion_report.csv', index=False)
     
-    std = final.std()
-    
-    correlation_matrix = final.corr()
-    conflict = (1 - correlation_matrix).sum()
-    
-    c_metric = std * conflict
-    
-    ws = c_metric / c_metric.sum()
-    
-    print("\n" + "="*55)
-    print("CRITIC OBJECTIVE WEIGHTS (Data-Driven Strategy)")
-    print("-" * 55)
+    if weighting_mode == 'equal':
+        ws = pd.Series({'S_Disc': 1 / 3, 'S_Sat': 1 / 3, 'S_Imp': 1 / 3})
+        print("\n" + "="*55)
+        print("EQUAL OBJECTIVE WEIGHTS (Sandbox Strategy)")
+        print("-" * 55)
+    else:
+        ws = bhi_indicators.critic_weights(final)
+        print("\n" + "="*55)
+        print("CRITIC OBJECTIVE WEIGHTS (Data-Driven Strategy)")
+        print("-" * 55)
     print(f"Capability Discrimination (S_Disc) : {ws['S_Disc']:.2%}")
     print(f"Anti-Saturation (S_Sat)           : {ws['S_Sat']:.2%}")
     print(f"Impact (S_Imp)                    : {ws['S_Imp']:.2%}")
@@ -308,15 +330,16 @@ def run_standard_pipeline(
                     final['S_Imp'] * ws['S_Imp'])
     
     final_sorted = final.sort_values(by=['BHI', 'S_Imp'], ascending=False)
-    final_sorted.to_csv(output_dir / 'final_bhi_rankings.csv')
+    if write_outputs:
+        final_sorted.to_csv(output_dir / 'final_bhi_rankings.csv')
     
     print("--- TOP 10 BHI RANKING (CRITIC Weighting) ---")
     print(final_sorted.head(10))
 
     summary = {
         's_disc_internal_weights': {
-            'robust_cv': float(w_d['Robust_CV']),
-            'edr': float(w_d['EDR']),
+            'robust_cv': float(w_d['robust_cv']),
+            'edr': float(w_d['edr']),
         },
         'critic_weights': {
             's_disc': float(ws['S_Disc']),
@@ -336,7 +359,7 @@ def run_standard_pipeline(
         ),
     }
 
-    if save_metadata:
+    if save_metadata and write_outputs:
         valid_dates = master.model_dates.dropna()
         parsed_date_count = int(master.model_dates.notna().sum())
         metadata = {
@@ -375,9 +398,9 @@ def run_standard_pipeline(
             ),
             's_disc_internal_weights': summary['s_disc_internal_weights'],
             'critic_weights': summary['critic_weights'],
-            'configuration': CONFIG,
-            'weight_static': WEIGHT_STATIC,
-            'weight_dynamic': WEIGHT_DYNAMIC,
+            'configuration': config,
+            'weight_static': weight_static,
+            'weight_dynamic': weight_dynamic,
             'random_seed': None,
             'python_version': platform.python_version(),
             'package_versions': _get_package_versions(),
@@ -389,6 +412,15 @@ def run_standard_pipeline(
 
         summary['metadata'] = metadata
 
+    # Rich result for in-process callers (web sandbox, parity tests).  The
+    # published CLI contract above is unchanged: these frames are not serialised
+    # into run_metadata.json.
+    indicator_view = df_disc[['N_Models', 'Robust_CV', 'EDR']].join(
+        df_sat[['S_Static', 'S_Dynamic']], how='left') \
+        .join(df_imp[IMPACT_COLUMNS], how='left') \
+        .join(final, how='left')
+    summary['indicators'] = indicator_view.loc[final_sorted.index].reset_index()
+    summary['inclusion'] = inclusion_report
     return summary
 
 

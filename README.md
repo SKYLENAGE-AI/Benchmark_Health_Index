@@ -76,6 +76,28 @@ Use a new or empty output directory for each execution.
 
 The `--snapshot-date` argument records the evaluation snapshot date for provenance purposes and does not change the BHI equations.
 
+## Benchmark Grouping and Scoring
+
+See [the BHI methodology guide](docs/METHODOLOGY.md) for name normalization, family grouping, primary-strategy selection, scoring formulas, and limitations.
+
+## Daily Web Crawler: Vendor Benchmark Reports
+
+The daily Web job reads benchmark tables from the first-party release reports and model cards listed in [the source registry](web_app/vendor_report_sources.py). The dashboard relies on the daily scheduler to refresh the snapshot. For local bootstrapping, run:
+
+```bash
+python -m web_app.server --init
+```
+
+Every daily run first checks OpenAI's release feed, the Anthropic and Google DeepMind sitemaps, and the official Hugging Face organizations for recent models such as Qwen, Kimi, GLM and DeepSeek. The crawler tries the newest matching releases without requiring a version change in the registry. Inaccessible publications and publications without machine-readable scores are reported separately; previously verified reports stay available from cache. Crawler status, task logs, and raw operational diagnostics are available only from the server, not from the public HTTP API.
+
+The crawler accepts structured HTML and Markdown tables with identifiable model columns or rows, plus selected OpenAI charts that publish literal aggregate score data with explicit percentage units. It does not infer scores from pixels or PDF-only reports. Unmarked numbers are accepted only for configured or recognized percentage-like metrics. Explicit `(Elo)` values and individually configured unbounded indexes retain their raw scale; an `Index` name alone does not specify a score unit. Qwen’s official article API is discovered alongside Hugging Face model cards. For Qwen4-Max, the published Work360 overall scores are ingested from prose with a source locator; the separate raster-only comparison figure is flagged rather than treated as a structured score table.
+
+The dashboard groups benchmark families into one visible entry and lists their scoring strategies and sources in the detail drawer. New snapshots are grouped automatically using normalized names and recognized scoring/protocol qualifiers (e.g. Pass@1, EM, few-shot, and tool use). Unknown qualifiers, versions and subsets are not guessed; deliberate exceptions are explicit. Run `python -m web_app.audit_benchmark_groups` to inspect the groups and potential spelling aliases that still need review. The row displays the declared primary strategy's BHI, not an average or a maximum over strategies. The independent official board collector runs as part of the daily refresh and reports source health and rank eligibility; agent-only submissions are not treated as base-model scores.
+
+Daily vendor observations are kept separate unless an adapter or a reviewed entry in [the verified report protocol registry](web_app/verified_report_protocols.json) identifies a shared scoring protocol. A name or metric-unit match is not sufficient. The registry matches the exact publication URL, raw table row and disclosed conditions, and links the methodology proof. Confirmed matches recompute a single score row with the union of observed models. For a model with different reported scores under the same verified settings, use the highest reported score and keep every value and source in the evidence; do not choose a maximum across different or unresolved settings. Version, subset, harness, tools, score scale, and disclosed scoring conditions remain part of the scoring identity. Reasoning effort is provenance, not a benchmark identity or a separate model. The ranking uses the highest reported fixed effort per model and benchmark, not the highest score. Lower-effort observations remain visible as evidence. Equal scores at the selected effort count once; conflicting scores at that effort are retained as evidence and excluded rather than averaged. Observed rows do not overwrite raw historical/demo rows or get synthetic fills. Different official-board or report protocols remain separate scoring rows; only the visible family groups them. Where a report covers the same identity as a legacy/demo row, the old row cannot replace the report's observations. Source rows are retained in the raw matrix. The observed daily ranking excludes any cell without matching observed evidence. Legacy/demo cells remain in the working matrix for audit, not in the published ranking input. An immutable generation archives the exact ranking input, score ledger, results, and hashes; the latest pointer changes only after coverage and default-sandbox parity checks complete. Historical research snapshots remain available as separate results and do not borrow newer model scores. The retired `Terminal-Bench-V3` and `Terminal-Bench-Hard` proxies are removed from new daily inputs: a different version's scores are never used to manufacture official outcomes. Verified report rows keep their original version and protocol. Vendor rows go through the same BHI eligibility checks as other rows (including the minimum of three valid model observations).
+
+For auditing, `/api/download/csv?snapshot=latest_daily&file=vendor_report_evidence.json` returns the report URL, table/row/column locator, model and benchmark labels, original score text, and cache status. Conflicting scores for the same row and model are retained as evidence but excluded from the matrix. Benchmark detail responses also expose the relevant observations in `vendor_report_evidence`.
+
 ## Output Files
 
 The main pipeline produces the following files:
@@ -137,6 +159,29 @@ be checked with:
 ```bash
 python scripts/verify_manifest.py
 ```
+
+The web platform test suite uses package-relative imports, so run it from the
+repository root with the top-level directory as the package root:
+
+```bash
+python -m unittest discover -s . -t . -p "test_*.py"
+```
+
+(`-s web_app` alone fails with `attempted relative import` errors.)
+
+## Running the Web Platform
+
+```bash
+uvicorn web_app.server:app --host 127.0.0.1 --port 8000
+```
+
+The HTTP API is read-only: `/api/*` accepts only `GET`, and requests cannot
+trigger scraping, change the schedule, upload CSVs, or run custom calculations.
+Data is published by the daily scheduler. Set `BHI_DISABLE_SCHEDULER=1` for a
+secondary replica so that only one process runs the daily job.
+
+Read-only is not authentication. If the dashboard is exposed beyond localhost,
+use an authenticated reverse proxy and prevent direct access to the backend.
 
 ## Repository Structure
 

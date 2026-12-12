@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "dated-pages-added",
+  "snapshot_date": "2026-06-30",
+  "input_sha256": "1afac9d0a0b31262c208547bf85f3d9767c5900a31ca49c9fe7aeda0d415d2ac",
+  "output_directory": "dated-pages-added",
+  "run_timestamp_utc": "2026-12-10T06:35:33.141345+00:00",
+  "total_model_count": 67,
+  "parsed_model_date_count": 0,
+  "blank_model_date_count": 67,
+  "unparseable_nonempty_model_date_count": 0,
+  "earliest_valid_model_release_date": null,
+  "latest_valid_model_release_date": null,
+  "raw_benchmark_count": 408,
+  "disc_eligible_count": 280,
+  "sat_eligible_count": 280,
+  "impact_diagnostic_eligible_count": 280,
+  "final_included_benchmark_count": 280,
+  "final_excluded_benchmark_count": 128,
+  "s_disc_internal_weights": {
+    "robust_cv": 0.38601309112501075,
+    "edr": 0.6139869088749893
+  },
+  "critic_weights": {
+    "s_disc": 0.4360434694802291,
+    "s_sat": 0.43888767072462304,
+    "s_imp": 0.1250688597951478
+  },
+  "configuration": {
+    "min_model_count": 3,
+    "cut_off_column": "GitHub",
+    "safety_factor": 1.25,
+    "edr_threshold": 2.0,
+    "tags": {
+      "lib_0_1": "(Lower-Better)(0-1)",
+      "lib_standard": "(Lower-Better)",
+      "unbounded_hib": "(no limited)"
+    }
+  },
+  "weight_static": 0.8,
+  "weight_dynamic": 0.2,
+  "random_seed": null,
+  "python_version": "3.11.6",
+  "package_versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "git_commit": null,
+  "engine_commit": "567f9ae5194e4d0d942c9138ccddfd0ba04a0f59",
+  "snapshot_date_is_cutoff_not_attestation": true
+}

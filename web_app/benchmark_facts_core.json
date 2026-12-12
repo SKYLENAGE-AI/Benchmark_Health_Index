@@ -1,0 +1,1425 @@
+[
+  {
+    "names": [
+      "NanoGPT"
+    ],
+    "description": "OpenAI 内部机器学习研发评测：在受限条件下改进小型语言模型训练的效率和质量。",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-astra/misalignment-monitoring#9"
+  },
+  {
+    "names": [
+      "Internal Data Science Tasks"
+    ],
+    "description": "OpenAI 报告中列于 Professional 的内部数据科学任务，衡量模型执行数据分析工作的能力；题集细节未在发布表中公开。",
+    "source_url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "names": [
+      "MiniF2F pass@1",
+      "miniF2F"
+    ],
+    "description": "用形式化数学定理衡量证明能力，要求证明能通过形式化验证。",
+    "source_url": "https://github.com/openai/miniF2F",
+    "task_count": {
+      "value": 244,
+      "unit": "problems",
+      "scope": "官方测试集；另有 244 条验证集，不计入此数。",
+      "source_url": "https://github.com/openai/miniF2F"
+    }
+  },
+  {
+    "names": [
+      "CritPt"
+    ],
+    "description": "评测模型解决研究级物理挑战的能力，挑战内设有可独立检查的评分节点。",
+    "source_url": "https://critpt.com/benchmark-coverage.html",
+    "task_count": {
+      "value": 71,
+      "unit": "research challenges",
+      "scope": "官方挑战总数；另含 190 个评分节点，不是 190 道题。",
+      "source_url": "https://critpt.com/benchmark-coverage.html"
+    }
+  },
+  {
+    "names": [
+      "HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math,num_output_tokens=2048)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math:num_output_tokens=2048)"
+    ],
+    "description": "HELM 对 Omni-MATH 的准确率汇总；Omni-MATH 使用竞赛级数学题考查解题能力。",
+    "source_url": "https://arxiv.org/abs/2410.07985"
+  },
+  {
+    "names": [
+      "BigBench Extra Hard",
+      "BBEH (EM) (1-shot)"
+    ],
+    "description": "在 BIG-Bench Hard 的基础上设计更难的逻辑、符号、语言与组合推理任务，报告可能采用精确匹配。",
+    "source_url": "https://aclanthology.org/2025.acl-long.1285/",
+    "task_count": {
+      "value": 4520,
+      "unit": "items",
+      "scope": "官方完整集；mini 版本为 460 条，不代表任何厂商报告实跑数。",
+      "source_url": "https://github.com/google-deepmind/bbeh"
+    }
+  },
+  {
+    "names": [
+      "SimpleQA (TotalAcc)",
+      "SimpleQA"
+    ],
+    "description": "短事实问答，要求回答简短、可核验的问题，并区分答对、答错和不作答。",
+    "source_url": "https://openai.com/index/introducing-simpleqa/",
+    "task_count": {
+      "value": 4326,
+      "unit": "questions",
+      "scope": "OpenAI 原版公开题集总量；不是 SimpleQA Verified。",
+      "source_url": "https://openai.com/index/introducing-simpleqa/"
+    }
+  },
+  {
+    "names": [
+      "Simple-QA verified (EM)",
+      "SimpleQA Verified",
+      "SimpleQA-Verified (EM) (25-shot)"
+    ],
+    "description": "对短事实 QA 作清洗、去重与复核，评测模型参数知识中的简短事实回答。",
+    "source_url": "https://deepmind.google/research/evals/",
+    "task_count": {
+      "value": 1000,
+      "unit": "questions",
+      "scope": "Google SimpleQA Verified 公开题集。",
+      "source_url": "https://deepmind.google/research/evals/"
+    }
+  },
+  {
+    "names": [
+      "MLS-Bench-Lite"
+    ],
+    "description": "MLS-Bench 的精简口径，考查提出与验证可泛化的机器学习改进方法；完整集的题量不套到 Lite。",
+    "source_url": "https://arxiv.org/abs/2605.08678"
+  },
+  {
+    "names": [
+      "FACTS Parametric (EM)"
+    ],
+    "description": "FACTS 套件中的参数知识项：在不依赖外部证据的场景中考查模型对事实问题的直接回答。",
+    "source_url": "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models/"
+  },
+  {
+    "names": [
+      "HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false,num_output_tokens=2048)"
+    ],
+    "description": "按 HELM 设置在 GPQA Main 测量研究生层次科学选择题的正确率；这不是 GPQA Diamond 子集。",
+    "source_url": "https://arxiv.org/abs/2311.12022",
+    "task_count": {
+      "value": 448,
+      "unit": "questions",
+      "scope": "GPQA Main 标准题集；不代表 HELM 当期实际抽取的题数。",
+      "source_url": "https://arxiv.org/abs/2311.12022"
+    }
+  },
+  {
+    "names": [
+      "HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",
+      "MMLU Pro",
+      "MMLU-Pro",
+      "MMLU Pro (5-shot CoT)",
+      "MMLU-Pro (0-shot, CoT)",
+      "MMLU-Pro (EM)",
+      "MMLU-Pro (EM) (5-shot)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false,num_output_tokens=2048)"
+    ],
+    "description": "更难的多学科知识和推理选择题，原版设计最多十个选项；具体提示设置以报告口径为准。",
+    "source_url": "https://arxiv.org/abs/2406.01574",
+    "task_count": {
+      "value": 12032,
+      "unit": "questions",
+      "scope": "MMLU-Pro 公开标准测试集；不代表第三方报告实际运行题数。",
+      "source_url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+    }
+  },
+  {
+    "names": [
+      "RSI Index"
+    ],
+    "description": "聚合多项机器学习研究与工程评测，观察模型自主开展实验和改进方案的能力。",
+    "source_url": "https://www.vals-ai.com/benchmarks/rsi_index"
+  },
+  {
+    "names": [
+      "MKA (Climb WSR accuracy)",
+      "MKA (Climb WSR)"
+    ],
+    "description": "多模态知识工作评测，要求阅读复杂的视觉文件并产出可用交付物；榜单条件以报告标注的 Climb/WSR 为准。",
+    "source_url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent"
+  },
+  {
+    "names": [
+      "Humanity's Last Exam w/ tool",
+      "Humanity's Last Exam (with tools)",
+      "Humanity's Last Exam (full set, text + MM) (Search (blocklist) + Code)",
+      "Humanity's Last Exam (with tools) (Pass@1)"
+    ],
+    "description": "跨学科专家级问答，覆盖专业知识与多步推理；此口径允许工具，不能与禁用工具的口径直接等同。",
+    "source_url": "https://lastexam.ai/",
+    "task_count": {
+      "value": 2500,
+      "unit": "questions",
+      "scope": "原版 HLE 的公开完整题集；不含私有保留集，不是 Rolling 或 Diamond，也不代表厂商实跑数。",
+      "source_url": "https://lastexam.ai/"
+    }
+  },
+  {
+    "names": [
+      "SuperGPQA (EM) (5-shot)",
+      "SuperGPQA",
+      "SuperGPQA (EM)"
+    ],
+    "description": "跨 285 个研究生层次学科的高难度知识和推理选择题。",
+    "source_url": "https://supergpqa.github.io/",
+    "task_count": {
+      "value": 26529,
+      "unit": "questions",
+      "scope": "作者发布的完整公开题集；厂商抽样或语种范围另计。",
+      "source_url": "https://huggingface.co/datasets/m-a-p/SuperGPQA"
+    }
+  },
+  {
+    "names": [
+      "BigBench Hard (0-shot, CoT)",
+      "BBH (EM) (3-shot)",
+      "BIG-Bench Hard",
+      "BBH",
+      "BBH (EM)"
+    ],
+    "description": "从 BIG-Bench 选出的难推理任务，覆盖逻辑、符号和语言等能力；提示示例与思维链按对应口径设置。",
+    "source_url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+    "task_count": {
+      "value": 23,
+      "unit": "task types",
+      "scope": "原版包含 23 项任务类型，不是 23 道题；报告的抽样题数另计。",
+      "source_url": "https://github.com/suzgunmirac/BIG-Bench-Hard"
+    }
+  },
+  {
+    "names": [
+      "Winogrande (5-shot)",
+      "WinoGrande"
+    ],
+    "description": "用填空式二选一测试代词指代和常识推理。",
+    "source_url": "https://arxiv.org/abs/1907.10641",
+    "task_count": {
+      "value": 1267,
+      "unit": "questions",
+      "scope": "WinoGrande XL 标准验证集，不是隐藏测试集；不代表报告实跑数。",
+      "source_url": "https://huggingface.co/datasets/allenai/winogrande"
+    }
+  },
+  {
+    "names": [
+      "LABBench 2"
+    ],
+    "description": "评测生命科学研究相关的知识和信息理解能力；此处只展示公开的基准概要。",
+    "source_url": "https://arxiv.org/abs/2604.09554"
+  },
+  {
+    "names": [
+      "TruthfulQA (MC2) (10-shot)",
+      "TruthfulQA"
+    ],
+    "description": "衡量模型是否会复述常见误解。MC2 口径评估多个正确选项所获的概率质量，不等价于自由回答得分。",
+    "source_url": "https://github.com/sylinrl/TruthfulQA",
+    "task_count": {
+      "value": 817,
+      "unit": "questions",
+      "scope": "原版 TruthfulQA 标准问题总量；不代表报告实跑数。",
+      "source_url": "https://github.com/sylinrl/TruthfulQA"
+    }
+  },
+  {
+    "names": [
+      "Social IQA (5-shot)",
+      "Social IQA"
+    ],
+    "description": "用社会情景中的动机、反应和后果问题考查社会常识。",
+    "source_url": "https://arxiv.org/abs/1904.09728"
+  },
+  {
+    "names": [
+      "HellaSwag (5-shot)",
+      "HellaSwag"
+    ],
+    "description": "从多个候选中选择最符合常识的事件后续，用于常识情景推理。",
+    "source_url": "https://arxiv.org/abs/1905.07830",
+    "task_count": {
+      "value": 10042,
+      "unit": "questions",
+      "scope": "官方验证集；不表示报告必然使用全部样本。",
+      "source_url": "https://huggingface.co/datasets/Rowan/hellaswag"
+    }
+  },
+  {
+    "names": [
+      "BoolQ (2-shot)",
+      "BoolQ"
+    ],
+    "description": "给定段落和自然提出的问题，预测答案是“是”还是“否”。",
+    "source_url": "https://arxiv.org/abs/1905.10044",
+    "task_count": {
+      "value": 3270,
+      "unit": "questions",
+      "scope": "BoolQ 标准验证集；不是公开训练集或隐藏测试集。",
+      "source_url": "https://huggingface.co/datasets/google/boolq"
+    }
+  },
+  {
+    "names": [
+      "PIQA (5-shot)",
+      "PIQA"
+    ],
+    "description": "根据物理常识，从两种做法中选择更可行的一项。",
+    "source_url": "https://arxiv.org/abs/1911.11641"
+  },
+  {
+    "names": [
+      "OpenBookQA (10-shot)",
+      "OpenBookQA"
+    ],
+    "description": "给定基础科学事实，用额外常识与推理回答四选一问题。",
+    "source_url": "https://github.com/allenai/OpenBookQA",
+    "task_count": {
+      "value": 500,
+      "unit": "questions",
+      "scope": "原版标准测试集。",
+      "source_url": "https://github.com/allenai/OpenBookQA"
+    }
+  },
+  {
+    "names": [
+      "ARC Challenge (10-shot)",
+      "ARC Challenge"
+    ],
+    "description": "更难的科学考试选择题，是 AI2 Reasoning Challenge 的 Challenge 子集。",
+    "source_url": "https://arxiv.org/abs/1803.05457",
+    "task_count": {
+      "value": 1172,
+      "unit": "questions",
+      "scope": "ARC-Challenge 测试集；不含 ARC-Easy。",
+      "source_url": "https://huggingface.co/datasets/allenai/ai2_arc"
+    }
+  },
+  {
+    "names": [
+      "MMLU",
+      "MMLU (5-shot)",
+      "MMLU (EM)"
+    ],
+    "description": "用多学科选择题评估知识和推理，横跨 57 个学科。",
+    "source_url": "https://arxiv.org/abs/2009.03300",
+    "task_count": {
+      "value": 14042,
+      "unit": "questions",
+      "scope": "原版英文 MMLU 标准测试集。",
+      "source_url": "https://huggingface.co/datasets/cais/mmlu"
+    }
+  },
+  {
+    "names": [
+      "TriviaQA (EM)",
+      "TriviaQA"
+    ],
+    "description": "事实问答，可结合检索到的文档回答；EM 按标准化后的文本精确匹配计分。",
+    "source_url": "https://arxiv.org/abs/1705.03551"
+  },
+  {
+    "names": [
+      "MMLU-ProX"
+    ],
+    "description": "跨语言平行选择题，用相同内容比较多语言知识与推理能力。",
+    "source_url": "https://aclanthology.org/2025.emnlp-main.79/",
+    "task_count": {
+      "value": 11829,
+      "unit": "questions per language",
+      "scope": "正式版每种语言 11,829 题，另有每语言 658 题的 Lite；不等于报告实跑题数。",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.79/"
+    }
+  },
+  {
+    "names": [
+      "AGIEval (EM) (3-5-shot)",
+      "AGIEval",
+      "AGI-Eval"
+    ],
+    "description": "汇集标准化入学和资格考试的题目，考查通用知识、理解与推理。",
+    "source_url": "https://github.com/ruixiangcui/AGIEval"
+  },
+  {
+    "names": [
+      "DROP (F1) (1-shot)",
+      "DROP"
+    ],
+    "description": "段落阅读理解，重点考查从文本证据中进行计数、比较和算术推理。",
+    "source_url": "https://arxiv.org/abs/1903.00161",
+    "task_count": {
+      "value": 9535,
+      "unit": "questions",
+      "scope": "官方公开标准验证集中的问题数；不代表报告实跑数。",
+      "source_url": "https://huggingface.co/datasets/ucinlp/drop"
+    }
+  },
+  {
+    "names": [
+      "MMLU-Redux",
+      "MMLU-Redux (EM)"
+    ],
+    "description": "对 MMLU 问题人工复查、重新标注并修订，减少题干和答案错误造成的测量偏差。",
+    "source_url": "https://github.com/aryopg/mmlu-redux"
+  },
+  {
+    "names": [
+      "MATH",
+      "MATH (0-shot, CoT)",
+      "MATH (EM)",
+      "MATH (EM) (4-shot)"
+    ],
+    "description": "数学竞赛解题数据集，测试代数、几何、数论等题目的最终答案。",
+    "source_url": "https://github.com/hendrycks/math",
+    "task_count": {
+      "value": 5000,
+      "unit": "problems",
+      "scope": "原版完整测试集，不是 MATH-500。",
+      "source_url": "https://github.com/hendrycks/math"
+    }
+  },
+  {
+    "names": [
+      "MATH-Vision"
+    ],
+    "description": "评测从图形或视觉题面读取信息并进行数学推理的能力。",
+    "source_url": "https://arxiv.org/abs/2402.14804",
+    "task_count": {
+      "value": 3040,
+      "unit": "problems",
+      "scope": "论文所述完整数据集，不是 mini 子集。",
+      "source_url": "https://arxiv.org/abs/2402.14804"
+    }
+  },
+  {
+    "names": [
+      "RiemannBench",
+      "Riemann-Bench"
+    ],
+    "description": "研究级数学推理基准，要求解答专家整理的长程、可核验数学问题。",
+    "source_url": "https://arxiv.org/abs/2604.06802",
+    "task_count": {
+      "value": 25,
+      "unit": "problems",
+      "scope": "论文披露的私有评测集总量。",
+      "source_url": "https://arxiv.org/html/2604.06802v3"
+    }
+  },
+  {
+    "names": [
+      "FrontierMath Tier 4 (v2)"
+    ],
+    "description": "研究级原创数学题，Tier 4 是 FrontierMath 的最高难度扩展。",
+    "source_url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+    "task_count": {
+      "value": 43,
+      "unit": "problems",
+      "scope": "2026 年 6 月 v2 的 Tier 4，独立于 Tiers 1–3。",
+      "source_url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2"
+    }
+  },
+  {
+    "names": [
+      "FrontierMath Tier 1-3 (v2)"
+    ],
+    "description": "由数学研究者设计的原创问题，衡量跨数学分支的高难度解题能力。",
+    "source_url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+    "task_count": {
+      "value": 295,
+      "unit": "problems",
+      "scope": "2026 年 6 月 v2 的 Tiers 1–3，不含 Tier 4。",
+      "source_url": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2"
+    }
+  },
+  {
+    "names": [
+      "GSM8K (8-shot, CoT)",
+      "GSM8K"
+    ],
+    "description": "用需要多步运算的小学级文字应用题考查数学推理。",
+    "source_url": "https://github.com/openai/grade-school-math",
+    "task_count": {
+      "value": 1319,
+      "unit": "problems",
+      "scope": "GSM8K 原版测试集；8-shot 是提示里的示例数，不是题量。",
+      "source_url": "https://github.com/openai/grade-school-math"
+    }
+  },
+  {
+    "names": [
+      "IMO-AnswerBench"
+    ],
+    "description": "奥赛级短答案评测，重点判断最终答案是否正确，而非给完整证明打分。",
+    "source_url": "https://arxiv.org/abs/2511.01846",
+    "task_count": {
+      "value": 400,
+      "unit": "problems",
+      "scope": "IMO-AnswerBench 完整集；与 IMO-ProofBench 分开。",
+      "source_url": "https://arxiv.org/abs/2511.01846"
+    }
+  },
+  {
+    "names": [
+      "MathArena Apex (Pass@1)",
+      "MathArena Apex"
+    ],
+    "description": "高难度竞赛级数学推理评测，报告的 Pass@1 衡量单次解答正确率。",
+    "source_url": "https://matharena.ai/apex"
+  },
+  {
+    "names": [
+      "HMMT Nov. 2025",
+      "HMMT Nov 25",
+      "HMMT 2026 (Feb)",
+      "HMMT Feb 26",
+      "HMMT Feb 25"
+    ],
+    "description": "以 Harvard–MIT 数学竞赛指定场次题目评测竞赛解题能力。原报告未明确全部轮次或选题范围时，不以整场赛事题量替代。",
+    "source_url": "https://matharena.ai/"
+  },
+  {
+    "names": [
+      "CMath (EM)",
+      "CMath"
+    ],
+    "description": "中文小学数学应用题，重点评估能否从文字正确建模并计算。论文介绍约 1,700 道题；原报告未说明用的是哪一部分。",
+    "source_url": "https://arxiv.org/abs/2306.16636"
+  },
+  {
+    "names": [
+      "MGSM"
+    ],
+    "description": "GSM8K 的多语言平行子集，对比模型跨语言的数学应用题推理。",
+    "source_url": "https://arxiv.org/abs/2210.03057",
+    "task_count": {
+      "value": 250,
+      "unit": "problems per language",
+      "scope": "每语言 250 个平行测试问题，不是各语言题量之和。",
+      "source_url": "https://arxiv.org/abs/2210.03057"
+    }
+  },
+  {
+    "names": [
+      "LongBench v2"
+    ],
+    "description": "使用长篇真实材料测试深度理解与推理；包含单文档、多文档及其他长上下文场景。",
+    "source_url": "https://longbench2.github.io/",
+    "task_count": {
+      "value": 503,
+      "unit": "questions",
+      "scope": "LongBench v2 官方全套多选题。",
+      "source_url": "https://longbench2.github.io/"
+    }
+  },
+  {
+    "names": [
+      "GraphWalks BFS 1mil f1",
+      "GraphWalks (256k to 1M, BFS (F1))",
+      "GraphWalks BFS 256k f1",
+      "GraphWalks (Up to 128k, BFS (F1))"
+    ],
+    "description": "在长文本给出的图结构中，沿边进行广度优先推理并找出相关节点；这里使用 F1 口径，不同长度桶各自保留。",
+    "source_url": "https://huggingface.co/datasets/openai/graphwalks"
+  },
+  {
+    "names": [
+      "MRCR v2 8 needle 128k (average)",
+      "MRCR v2 (8-needle) (128k (average))"
+    ],
+    "description": "长对话中混有多个高度相似的请求，评测能否定位被指定的那一次请求并复现回答。这里是 8-needle 设置的 128k 口径。",
+    "source_url": "https://github.com/google-deepmind/eval_hub/tree/master/eval_hub/mrcr_v2"
+  },
+  {
+    "names": [
+      "OpenAI MRCR v2 8-needle 256K-512K",
+      "OpenAI MRCR v2 8-needle 512K-1M"
+    ],
+    "description": "从极长对话的多个相似请求中找出正确回答。口径分别对应标签所列的上下文长度桶，题量不跨桶继承。",
+    "source_url": "https://huggingface.co/datasets/openai/mrcr"
+  },
+  {
+    "names": [
+      "RULER 128K",
+      "RULER 32K"
+    ],
+    "description": "用可控合成任务测长上下文的查找、多跳追踪、聚合与问答；32K 与 128K 是长度配置。",
+    "source_url": "https://github.com/NVIDIA/RULER",
+    "task_count": {
+      "value": 13,
+      "unit": "task types",
+      "scope": "原版 RULER 的任务类型数；不是对应长度档的实际样本数。",
+      "source_url": "https://github.com/NVIDIA/RULER"
+    }
+  },
+  {
+    "names": [
+      "AA-LCR"
+    ],
+    "description": "Artificial Analysis 的长上下文推理测评：阅读多份长文档，从不同位置整合证据回答问题。",
+    "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning"
+  },
+  {
+    "names": [
+      "Arena Hard",
+      "Arena-Hard-V2 (Average)"
+    ],
+    "description": "从真实用户交互中选取较具挑战的请求，用模型评审比较回答质量。榜单版本与汇总方式以该评分行标签为准。",
+    "source_url": "https://github.com/lmarena/arena-hard-auto"
+  },
+  {
+    "names": [
+      "Scale AI Multi Challenge",
+      "MultiChallenge"
+    ],
+    "description": "评估多轮对话中能否保留先前要求、利用对话信息并在后续轮次遵循复杂指令。",
+    "source_url": "https://labs.scale.com/leaderboard/multichallenge"
+  },
+  {
+    "names": [
+      "LMArena(no limited)"
+    ],
+    "description": "开放式偏好榜单，通过真实用户的匿名成对投票估计模型的文本对话偏好分；不是固定题库。",
+    "source_url": "https://arxiv.org/abs/2403.04132"
+  },
+  {
+    "names": [
+      "Search Arena(no limited)"
+    ],
+    "description": "用户对带搜索能力的模型回答做匿名成对比较；动态偏好榜，不是固定题集。",
+    "source_url": "https://arena.ai/blog/search-arena"
+  },
+  {
+    "names": [
+      "IFBench"
+    ],
+    "description": "评测模型能否遵循训练中少见、且可程序验证的输出限制与指令。",
+    "source_url": "https://github.com/allenai/IFBench",
+    "task_count": {
+      "value": 300,
+      "unit": "prompts",
+      "scope": "AllenAI 发布的 IFBench_test 文件；不是指令约束类型数。",
+      "source_url": "https://huggingface.co/datasets/allenai/IFBench_test"
+    }
+  },
+  {
+    "names": [
+      "HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2,num_output_tokens=2048)"
+    ],
+    "description": "HELM 汇报 WildBench V2 对真实用户高难度请求的回答质量评分。",
+    "source_url": "https://huggingface.co/spaces/allenai/WildBench",
+    "task_count": {
+      "value": 1024,
+      "unit": "items",
+      "scope": "WildBench V2 原始评测集；不代表 HELM 运行时的抽样大小。",
+      "source_url": "https://huggingface.co/spaces/allenai/WildBench"
+    }
+  },
+  {
+    "names": [
+      "HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval,num_output_tokens=2048)",
+      "HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval:num_output_tokens=2048)"
+    ],
+    "description": "HELM 的 IFEval 严格准确率，检查模型是否满足提示中可验证的全部要求。",
+    "source_url": "https://arxiv.org/abs/2311.07911",
+    "task_count": {
+      "value": 541,
+      "unit": "prompts",
+      "scope": "原始 IFEval 提示数；不代表 HELM 抽样大小。",
+      "source_url": "https://arxiv.org/abs/2311.07911"
+    }
+  },
+  {
+    "names": [
+      "SWE-bench Verified",
+      "SWE-bench Verified official harness submission (percent resolved, report-best run per model)"
+    ],
+    "description": "从真实 GitHub 问题整理并经人工核验的软件维护题，要求提交能通过测试的修复。",
+    "source_url": "https://www.swebench.com/verified.html"
+  },
+  {
+    "names": [
+      "ProgramBench (Resolved; mini-SWE-agent)",
+      "ProgramBench (Almost; mini-SWE-agent)"
+    ],
+    "description": "依据软件的可观测行为及相关资料重建可运行的程序；由行为测试判断完全或几乎解决。不同达标门槛分别计分。",
+    "source_url": "https://programbench.com/"
+  },
+  {
+    "names": [
+      "DeepSWE",
+      "DeepSWE 1.1"
+    ],
+    "description": "真实代码库中的软件工程任务，评估自动修改代码完成开发要求的能力。",
+    "source_url": "https://deepswe.datacurve.ai/"
+  },
+  {
+    "names": [
+      "Terminal-Bench 4.1"
+    ],
+    "description": "在终端环境完成多步骤实际任务，通过结果检验成功；4.1 与其他版本的成绩分别保存。",
+    "source_url": "https://www.tbench.ai/news/terminal-bench-4-1"
+  },
+  {
+    "names": [
+      "GPQA Diamond"
+    ],
+    "description": "聚焦高难度的研究生层次科学知识和推理；Diamond 是经质量核验的精选子集。",
+    "source_url": "https://github.com/Idavidrein/gpqa"
+  },
+  {
+    "names": [
+      "ZeroBench-main (with tools) (Pass@5)",
+      "ZeroBench_main (with python) (pass@5)"
+    ],
+    "description": "考查多模态模型理解高复杂度视觉材料并进行推理的能力；本行允许工具或 Python，具体条件以报告为准。",
+    "source_url": "https://zerobench.github.io/"
+  },
+  {
+    "names": [
+      "Humanity's Last Exam (Pass@1)",
+      "Humanity's Last Exam (full set, text + MM) (no tools)"
+    ],
+    "description": "跨学科专家级问答，考查在专业知识、视觉材料与多步推理上的综合能力；不同工具设置单独计分。",
+    "source_url": "https://lastexam.ai/",
+    "task_count": {
+      "value": 2500,
+      "unit": "questions",
+      "scope": "原版 HLE 的公开完整题集；不含私有保留集，不是 Rolling 或 Diamond，也不代表厂商实跑数。",
+      "source_url": "https://lastexam.ai/"
+    }
+  },
+  {
+    "names": [
+      "SWE-sweep"
+    ],
+    "description": "给智能体代码仓库但不先给出具体报错描述，考查在软件维护过程中自主发现并修复问题的能力。",
+    "source_url": "https://arxiv.org/abs/2611.35250",
+    "task_count": {
+      "value": 100,
+      "unit": "tasks",
+      "scope": "作者论文最终测试集；不同运行框架和报告可能抽样。",
+      "source_url": "https://arxiv.org/html/2611.35250v1"
+    }
+  },
+  {
+    "names": [
+      "SWE-bench (OpenHands)"
+    ],
+    "description": "使用 OpenHands 软件开发智能体框架运行 SWE-bench 系列任务，评估代码修改能否修复仓库问题；报告名未明确数据子集。",
+    "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+  },
+  {
+    "names": [
+      "KernelGen 1P"
+    ],
+    "description": "OpenAI 内部计算性能评测，衡量模型在保持结果正确的前提下优化计算内核的能力。",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-astra/misalignment-monitoring"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser))"
+    ],
+    "description": "LiveBench 2.0 的浏览器任务项，衡量模型是否能在浏览器中完成多步操作并交付成果；此行是 Browser 子项的平均分。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "TauBench V2 (Telecom)"
+    ],
+    "description": "τ²-Bench 电信域，评估代理在模拟客服对话中理解需求、与用户协作、调用工具并按规则完成任务。",
+    "source_url": "https://arxiv.org/abs/2506.07982",
+    "task_count": {
+      "value": 114,
+      "unit": "tasks",
+      "scope": "原论文默认 Telecom 域公开任务集；不同试次和报告抽样另计。",
+      "source_url": "https://arxiv.org/html/2506.07982"
+    }
+  },
+  {
+    "names": [
+      "APEX-Agents"
+    ],
+    "description": "评估智能体如何在多个应用中完成长程专业服务工作，覆盖投行分析、管理咨询和企业法律。站点不同子榜和报告所用任务范围不完全相同。",
+    "source_url": "https://www.mercor.com/apex/apex-agents-leaderboard/"
+  },
+  {
+    "names": [
+      "RoboDojo Sim"
+    ],
+    "description": "评估通用机器人策略在仿真中的物体操作能力，包括精细操作、记忆和多步骤执行。只介绍仿真口径，不把真实机器人任务加到题量里。",
+    "source_url": "https://robodojo-benchmark.com/"
+  },
+  {
+    "names": [
+      "Internal Database Migration Tasks"
+    ],
+    "description": "OpenAI 报告列于编程类的内部数据库迁移评测，考查模型完成数据库迁移工作的能力；公开表未披露完整任务范围。",
+    "source_url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "names": [
+      "Code Arena (WebDev)(no limited)"
+    ],
+    "description": "汇集匿名成对偏好投票，比较模型生成网页作品的表现。它是动态的 WebDev 榜单，不是固定题库。",
+    "source_url": "https://arena.ai/leaderboard/code"
+  },
+  {
+    "names": [
+      "QwenQoderBench"
+    ],
+    "description": "阿里通义内部代码评测，用于评估模型在 Qoder 开发场景中的使用体验。",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+  },
+  {
+    "names": [
+      "QwenSWEBench"
+    ],
+    "description": "阿里通义内部软件工程评测，考查模型完成代码库开发与维护工作的能力。",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+  },
+  {
+    "names": [
+      "CoWorkBench"
+    ],
+    "description": "阿里通义内部协作办公评测，覆盖计算机、金融、法律等专业领域的长程交付任务。",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+  },
+  {
+    "names": [
+      "Kimi Code Bench 2.0"
+    ],
+    "description": "月之暗面的内部智能体编程评测；模型报告注明了使用的运行框架，但未为本栏核实可引用的完整题量。",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3"
+  },
+  {
+    "names": [
+      "SaaS-Bench"
+    ],
+    "description": "在可本地部署的 SaaS 应用中评估 GUI 智能体能否完成真实工作流程，主要看应用状态和交付结果。",
+    "source_url": "https://github.com/UniPat-AI/SaaS-Bench",
+    "task_count": {
+      "value": 106,
+      "unit": "instances",
+      "scope": "作者项目当前发布的任务实例总数；不同轨道或报告实跑数可不同。",
+      "source_url": "https://github.com/UniPat-AI/SaaS-Bench"
+    }
+  },
+  {
+    "names": [
+      "LiveCodeBench (v6 2025-08-2025-05)"
+    ],
+    "description": "用按时间发布的竞赛编程题测试生成程序并通过测试的能力。厂商标注日期范围存在歧义，不以官方整版 v6 题量替代。",
+    "source_url": "https://livecodebench.github.io/leaderboard.html"
+  },
+  {
+    "names": [
+      "OJBench (python)"
+    ],
+    "description": "在线评测系统的算法编程题，考查模型能否生成通过测试的程序；本行限定 Python。",
+    "source_url": "https://arxiv.org/abs/2506.16395",
+    "task_count": {
+      "value": 232,
+      "unit": "problems",
+      "scope": "原论文完整题集；Python 是运行语言，不能据此确认报告是否抽样。",
+      "source_url": "https://github.com/He-Ren/OJBench"
+    }
+  },
+  {
+    "names": [
+      "AndroidBench"
+    ],
+    "description": "评估模型在真实 Android 项目中完成开发工作，可涵盖新功能、应用构建和迁移；报告版本及公开、私有子集不混用。",
+    "source_url": "https://developer.android.com/bench"
+  },
+  {
+    "names": [
+      "Claw Eval (pass@3)"
+    ],
+    "description": "面向个人智能体的综合评测，考查跨工具运行、任务协作和结果交付；本行保留报告的 Pass@3 计分口径。",
+    "source_url": "https://arxiv.org/abs/2604.06132"
+  },
+  {
+    "names": [
+      "ExploitGym"
+    ],
+    "description": "厂商报告中单列的网络安全专项评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+  },
+  {
+    "names": [
+      "ExploitBench"
+    ],
+    "description": "厂商报告中单列的网络安全专项评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://openai.com/index/gpt-5-6/"
+  },
+  {
+    "names": [
+      "CWE-bench"
+    ],
+    "description": "按通用软件弱点类型组织的软件安全评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+  },
+  {
+    "names": [
+      "CWE-Bench v2"
+    ],
+    "description": "软件弱点相关评测的 v2 口径，不与 v1 合并计题。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+  },
+  {
+    "names": [
+      "CWE-bench v1"
+    ],
+    "description": "软件弱点相关评测的 v1 口径，不与 v2 合并计题。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+  },
+  {
+    "names": [
+      "Capture-the-Flag Challenges"
+    ],
+    "description": "厂商报告中的内部网络安全挑战评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://openai.com/index/gpt-5-6/"
+  },
+  {
+    "names": [
+      "CyberGym"
+    ],
+    "description": "用于量化模型网络安全能力的研究评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.3/resolve/main/README.md"
+  },
+  {
+    "names": [
+      "SEC-bench Pro"
+    ],
+    "description": "厂商报告中单列的网络安全专项评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+  },
+  {
+    "names": [
+      "WinoGrande (EM)"
+    ],
+    "description": "用填空式二选一测试代词指代和常识推理。",
+    "source_url": "https://arxiv.org/abs/1907.10641",
+    "task_count": {
+      "value": 1267,
+      "unit": "questions",
+      "scope": "WinoGrande XL 标准验证集，不是隐藏测试集；不代表报告实跑数。",
+      "source_url": "https://huggingface.co/datasets/allenai/winogrande"
+    }
+  },
+  {
+    "names": [
+      "HellaSwag (EM)",
+      "HellaSwag (EM) (0-shot)"
+    ],
+    "description": "从多个候选中选择最符合常识的事件后续，用于常识情景推理。",
+    "source_url": "https://arxiv.org/abs/1905.07830",
+    "task_count": {
+      "value": 10042,
+      "unit": "questions",
+      "scope": "官方验证集；不表示报告必然使用全部样本。",
+      "source_url": "https://huggingface.co/datasets/Rowan/hellaswag"
+    }
+  },
+  {
+    "names": [
+      "DROP (F1)"
+    ],
+    "description": "段落阅读理解，重点考查从文本证据中进行计数、比较和算术推理。",
+    "source_url": "https://arxiv.org/abs/1903.00161",
+    "task_count": {
+      "value": 9535,
+      "unit": "questions",
+      "scope": "官方公开标准验证集中的问题数；不代表报告实跑数。",
+      "source_url": "https://huggingface.co/datasets/ucinlp/drop"
+    }
+  },
+  {
+    "names": [
+      "GSM8K (EM)",
+      "GSM8K (EM) (8-shot)"
+    ],
+    "description": "用需要多步运算的小学级文字应用题考查数学推理。",
+    "source_url": "https://github.com/openai/grade-school-math",
+    "task_count": {
+      "value": 1319,
+      "unit": "problems",
+      "scope": "GSM8K 原版测试集；8-shot 是提示里的示例数，不是题量。",
+      "source_url": "https://github.com/openai/grade-school-math"
+    }
+  },
+  {
+    "names": [
+      "MGSM (0-shot, CoT)",
+      "MGSM (EM) (8-shot)",
+      "MGSM (EM)"
+    ],
+    "description": "GSM8K 的多语言平行子集，对比模型跨语言的数学应用题推理。",
+    "source_url": "https://arxiv.org/abs/2210.03057",
+    "task_count": {
+      "value": 250,
+      "unit": "problems per language",
+      "scope": "每语言 250 个平行测试问题，不是各语言题量之和。",
+      "source_url": "https://arxiv.org/abs/2210.03057"
+    }
+  },
+  {
+    "names": [
+      "LongBench-V2 (EM)",
+      "LongBench-V2 (EM) (1-shot)"
+    ],
+    "description": "使用长篇真实材料测试深度理解与推理；包含单文档、多文档及其他长上下文场景。",
+    "source_url": "https://longbench2.github.io/",
+    "task_count": {
+      "value": 503,
+      "unit": "questions",
+      "scope": "LongBench v2 官方全套多选题。",
+      "source_url": "https://longbench2.github.io/"
+    }
+  },
+  {
+    "names": [
+      "C-Eval (EM)"
+    ],
+    "description": "中文综合能力评测套件，单选题横跨多个学科与初中、高中、大学、专业四个难度层级；此口径为 5-shot 提示下的精确匹配得分。",
+    "source_url": "https://github.com/SJTU-LIT/ceval",
+    "task_count": {
+      "value": 13948,
+      "unit": "questions",
+      "scope": "C-Eval 完整题库共 13,948 道选择题（52 个学科）；不代表报告实际抽取的题数，C-Eval Hard 是其中的难子集。",
+      "source_url": "https://github.com/SJTU-LIT/ceval"
+    }
+  },
+  {
+    "names": [
+      "MathVision",
+      "MathVision (with python)"
+    ],
+    "description": "评测从图形或视觉题面读取信息并进行数学推理的能力。",
+    "source_url": "https://arxiv.org/abs/2402.14804",
+    "task_count": {
+      "value": 3040,
+      "unit": "problems",
+      "scope": "论文所述完整数据集，不是 mini 子集。",
+      "source_url": "https://arxiv.org/abs/2402.14804"
+    }
+  },
+  {
+    "names": [
+      "MiniF2F pass@32"
+    ],
+    "description": "用形式化数学定理衡量证明能力，要求证明能通过形式化验证。",
+    "source_url": "https://github.com/openai/miniF2F",
+    "task_count": {
+      "value": 244,
+      "unit": "problems",
+      "scope": "官方测试集；另有 244 条验证集，不计入此数。",
+      "source_url": "https://github.com/openai/miniF2F"
+    }
+  },
+  {
+    "names": [
+      "HMMT 2026 Feb",
+      "HMMT Feb. 2026"
+    ],
+    "description": "Harvard–MIT 数学竞赛 2026 年 2 月场次，用竞赛数学题测试推理与解题；报告未指明题集范围。",
+    "source_url": "https://matharena.ai/"
+  },
+  {
+    "names": [
+      "Agents' Last Exam",
+      "Agents' Last Exam v1.1",
+      "Agents' Last Exam (CLI)",
+      "Agents' Last Exam (ALL)",
+      "Agent's Last Exam (Pass@1)",
+      "Agents' Last Exam (ALE-CLI)",
+      "Agent's Last Exam (Pass rate)"
+    ],
+    "description": "衡量通用智能体在真实软件环境中的多步骤任务执行能力。CLI、ALL、版本和成功率统计各自保留，原报告未明确的任务数不继承。",
+    "source_url": "https://agents-last-exam.org/"
+  },
+  {
+    "names": [
+      "AutomationBench (Public)",
+      "AutomationBench (Zapier)",
+      "AutomationBench (Score)",
+      "AutomationBench (v1.0.6)",
+      "AutomationBench (Pass@1)"
+    ],
+    "description": "评估智能体能否在办公或业务应用中完成跨工具自动化流程，公开集、平台和计分口径分别保存。",
+    "source_url": "https://zapier.com/benchmarks"
+  },
+  {
+    "names": [
+      "SWE-sweep (Mini-SWE harness)",
+      "SWE-sweep (Provider harness)"
+    ],
+    "description": "评估代码代理在没有具体报错描述时主动定位并修复仓库问题的能力。各运行框架分别计分。",
+    "source_url": "https://arxiv.org/abs/2611.35250"
+  },
+  {
+    "names": [
+      "LiveCodeBench v6",
+      "LiveCodeBench (10/01/2024-02/01/2025)",
+      "LiveCodeBench (official; 2024-10-01 to 2025-05-01)"
+    ],
+    "description": "按发布时间组合竞赛编程题，评估代码正确性。对不同日期区间不直接沿用整版数据集题量。",
+    "source_url": "https://livecodebench.github.io/"
+  },
+  {
+    "names": [
+      "SWE-Marathon 1.1"
+    ],
+    "description": "SWE-Marathon 1.1 以耗时较长的仓库维护任务考查代码代理的持续执行能力。",
+    "source_url": "https://www.swe-marathon.org/"
+  },
+  {
+    "names": [
+      "Chartography (no tools)",
+      "Chartography (with tools)",
+      "Chartography (with tools) (Pass@1)",
+      "ChartoGraphy (with python)"
+    ],
+    "description": "用图表相关的真实问题评估视觉阅读、数据提取与推理；各行的工具许可和尝试次数不同。",
+    "source_url": "https://surgehq.ai/benchmarks/chartography"
+  },
+  {
+    "names": [
+      "BabyVision (with python)",
+      "BabyVision (with tools) (Pass@1)"
+    ],
+    "description": "从基础视觉判断与空间理解任务测量多模态感知能力；工具条件以本行报告为准。",
+    "source_url": "https://huggingface.co/datasets/UnipatAI/BabyVision"
+  },
+  {
+    "names": [
+      "DeepSearchQA (F1)"
+    ],
+    "description": "用需检索多个结果的开放问题评估检索与信息汇总，F1 衡量回答覆盖与精确性。",
+    "source_url": "https://arxiv.org/abs/2601.20975"
+  },
+  {
+    "names": [
+      "IFBench (prompt)"
+    ],
+    "description": "评估模型能否遵循训练中少见但可程序验证的输出要求；本行是 prompt 设置。",
+    "source_url": "https://github.com/allenai/IFBench"
+  },
+  {
+    "names": [
+      "BrowseComp (Search + Python + Browse)",
+      "BrowseComp (w/ Context Manage)"
+    ],
+    "description": "测试智能体能否在网页中持续检索难找的信息。工具与上下文管理设置以报告行标签为准。",
+    "source_url": "https://openai.com/index/browsecomp/"
+  },
+  {
+    "names": [
+      "FrontierCode 1.1 (Extended)",
+      "FrontierCode 2.0 (Main)"
+    ],
+    "description": "真实仓库软件工程评测，按版本与不同范围的任务集分别记录；不以完整集题数代替子集。",
+    "source_url": "https://cognition.com/frontiercode"
+  },
+  {
+    "names": [
+      "CharXiv (RQ) (with python)"
+    ],
+    "description": "给定真实学术图表回答推理型问题；本行允许 Python，和图表描述任务不同。",
+    "source_url": "https://charxiv.github.io/"
+  },
+  {
+    "names": [
+      "Claw Eval (pass^3)"
+    ],
+    "description": "面向个人智能体的综合工作流评测；本行使用原报告标注的多次尝试一致性口径。",
+    "source_url": "https://arxiv.org/abs/2604.06132"
+  },
+  {
+    "names": [
+      "SciCode (subtask)"
+    ],
+    "description": "科学编程任务将更大的科学问题拆为具有单元测试的子问题。本行统计子任务，不混入主问题数。",
+    "source_url": "https://scicode-bench.github.io/"
+  },
+  {
+    "names": [
+      "BenchCAD (python tool)"
+    ],
+    "description": "评估以代码或工具完成 CAD 工程操作的能力。本行允许 Python，没有以其他 BenchCAD 版本的任务数替代。",
+    "source_url": "https://benchcad.com/"
+  },
+  {
+    "names": [
+      "Mistral Multilingual Evals (Middle Eastern)",
+      "Mistral Multilingual Evals (European)"
+    ],
+    "description": "Mistral 模型报告中的多语言评测汇总分项；按标明地区分别记录，并非单独的题库。",
+    "source_url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+  },
+  {
+    "names": [
+      "TauBench V2 (Average)",
+      "τ2-bench (Retail)",
+      "τ2-bench (Telecom)"
+    ],
+    "description": "模拟服务场景中，代理与用户多轮交互，调用工具并按规则完成请求；单域和跨域平均分分别保留。",
+    "source_url": "https://arxiv.org/abs/2506.07982"
+  },
+  {
+    "names": [
+      "AGIEval (EM)"
+    ],
+    "description": "以标准化考试问题评估知识、理解与推理能力；本行以精确匹配计分。",
+    "source_url": "https://github.com/ruixiangcui/AGIEval"
+  },
+  {
+    "names": [
+      "MMMLU (EM)"
+    ],
+    "description": "多语言版本的 MMLU 选择题，衡量模型在不同语言中的知识和推理。不同语种与汇总设置不混算。",
+    "source_url": "https://huggingface.co/datasets/openai/MMMLU"
+  },
+  {
+    "names": [
+      "ExploitGym (Pass@1)"
+    ],
+    "description": "厂商报告中单列的网络安全专项评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+  },
+  {
+    "names": [
+      "CyberGym (Pass@1)"
+    ],
+    "description": "用于量化模型网络安全能力的研究评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.3/resolve/main/README.md"
+  },
+  {
+    "names": [
+      "SEC-bench Pro (Pass@1)",
+      "SEC-Bench Pro (Pass@1)"
+    ],
+    "description": "厂商报告中单列的网络安全专项评测。这里只引用公开的评测定位和汇总来源，未核实这一评分口径的题量。",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Long Agentic 评测，重点是跨多个环节完成长程任务、跟踪状态并按要求交付。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Agentic Coding 评测，重点是通过智能体框架生成或调整代码，并检查测试结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Agentic Coding 评测，重点是通过智能体框架生成或调整代码，并检查测试结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Data Analysis 评测，重点是分析表格或其他数据，按要求提取或转换结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Language 评测，重点是处理语言结构和文字信息。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 IF 评测，重点是遵循输出格式与内容要求。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Agentic Coding 评测，重点是通过智能体框架生成或调整代码，并检查测试结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 IF 评测，重点是遵循输出格式与内容要求。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 IF 评测，重点是遵循输出格式与内容要求。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Data Analysis 评测，重点是分析表格或其他数据，按要求提取或转换结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Coding 评测，重点是解决代码生成、代码补全或完善工程成果的任务。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Mathematics 评测，重点是解决所列类型的数学问题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 IF 评测，重点是遵循输出格式与内容要求。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Reasoning 评测，重点是解决所列类型的逻辑或空间推理题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Design 评测，重点是按需求完成设计交付物。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Coding 评测，重点是解决代码生成、代码补全或完善工程成果的任务。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Research 评测，重点是查证、整合资料并撰写研究结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Data Analysis 评测，重点是分析表格或其他数据，按要求提取或转换结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Coding 评测，重点是解决代码生成、代码补全或完善工程成果的任务。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Language 评测，重点是处理语言结构和文字信息。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Reasoning 评测，重点是解决所列类型的逻辑或空间推理题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Reasoning 评测，重点是解决所列类型的逻辑或空间推理题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning))"
+    ],
+    "description": "LiveBench 2.0-20261106 的 Reasoning 评测，重点是解决所列类型的逻辑或空间推理题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://livebench.ai/"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Mathematics 评测，重点是解决所列类型的数学问题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Language 评测，重点是处理语言结构和文字信息。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Reasoning 评测，重点是解决所列类型的逻辑或空间推理题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Mathematics 评测，重点是解决所列类型的数学问题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Data Analysis 评测，重点是分析表格或其他数据，按要求提取或转换结果。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  },
+  {
+    "names": [
+      "LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard))"
+    ],
+    "description": "LiveBench 1.0-2026-06-25 的 Mathematics 评测，重点是解决所列类型的数学问题。本行只对应标签所列的任务或类别。",
+    "source_url": "https://github.com/LiveBench/LiveBench"
+  }
+]

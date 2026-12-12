@@ -1,0 +1,572 @@
+[
+  {
+    "names": [
+      "BabyVision"
+    ],
+    "description": "多模态视觉推理基准：题目是视觉层面的基础判断，人类幼儿即可完成，但前沿多模态模型仍普遍答错。评测内容为细粒度视觉辨别、空间推理、视觉模式识别与视觉追踪。",
+    "source_url": "https://huggingface.co/datasets/UnipatAI/BabyVision",
+    "task_count": {
+      "value": 388,
+      "unit": "tasks",
+      "scope": "BabyVision 官方公开题集（数据集仅一个 train 划分，全部 388 条）；不代表任何厂商实际运行题数。",
+      "source_url": "https://huggingface.co/datasets/UnipatAI/BabyVision"
+    }
+  },
+  {
+    "names": [
+      "WorldVQA ForceAnswer"
+    ],
+    "description": "WorldVQA 的强制作答口径：把“视觉世界知识”拆成可单点判断的原子问答，模型必须给出确定答案、不得弃答，用于衡量图像实体的识别与命名等记忆型视觉知识。此口径与原版的弃答感知评分不同，两者不可混算。",
+    "source_url": "https://worldvqa2026.github.io/WorldVQA/"
+  },
+  {
+    "names": [
+      "Blueprint-Bench 2 (Similarity score)"
+    ],
+    "description": "空间理解智能体基准：根据公寓室内照片重建 2D 平面图，考察房间布局、连通关系与相对尺寸。评分连接相似度经归一化，随机基线为 0、完美为 1；此行为该相似度口径。",
+    "source_url": "https://andonlabs.com/evals/blueprint-bench-2",
+    "task_count": {
+      "value": 50,
+      "unit": "apartments",
+      "scope": "每个智能体顺序处理 50 套公寓，每套约 20 张室内照片；是公寓数，不是单张照片或单道题数。",
+      "source_url": "https://andonlabs.com/evals/blueprint-bench-2"
+    }
+  },
+  {
+    "names": [
+      "MMMU-Pro"
+    ],
+    "description": "MMMU 的加强版多模态推理基准，考察跨学科图表、示意图与文档的视觉理解；区分是否使用工具的作答口径，官方另发布多选题与混合两种出题形式。",
+    "source_url": "https://mmmu-benchmark.github.io/",
+    "task_count": {
+      "value": 1730,
+      "unit": "questions",
+      "scope": "发布方数据集标准 4 选项、标准 10 选项及纯视觉配置各有 1,730 题；不代表厂商实跑数量。",
+      "source_url": "https://huggingface.co/datasets/MMMU/MMMU_Pro"
+    }
+  },
+  {
+    "names": [
+      "Mathvista"
+    ],
+    "description": "视觉语境下的数学推理基准，题目来自多个既有图表与数学类多模态数据集，要求结合图像细粒度理解与多步推理作答。",
+    "source_url": "https://mathvista.github.io/",
+    "task_count": {
+      "value": 1000,
+      "unit": "questions",
+      "scope": "MathVista 的 testmini 子集（1000 题）；论文完整集为 6,141 题。",
+      "source_url": "https://mathvista.github.io/"
+    }
+  },
+  {
+    "names": [
+      "Vision Arena(no limited)"
+    ],
+    "description": "多模态竞技场的人类偏好评分：同一图片提示下比较两个匿名模型的回答，用 Bradley-Terry 模型拟合为 Arena 评分；分值上界不封顶，故标注“不限分”。",
+    "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+  },
+  {
+    "names": [
+      "MMMU"
+    ],
+    "description": "大学专业层次的多模态理解与推理基准，覆盖六大领域、多个学科；题目含图表、示意图与图文混排，需要专家级视觉感知与知识推理。",
+    "source_url": "https://mmmu-benchmark.github.io/"
+  },
+  {
+    "names": [
+      "PerceptionBench"
+    ],
+    "description": "原子视觉感知基准：从既有基准的失败案例反推错误分类体系，题目只考察一项感知能力，难度来自“看”而非推理或知识，答案为简短且唯一。",
+    "source_url": "https://www.kimi.com/blog/perception-bench",
+    "task_count": {
+      "value": 3000,
+      "unit": "questions",
+      "scope": "PerceptionBench 公开发布的 3,000 题（十个原子感知类别，能力均衡并分难度）；内部候选池另行构造。",
+      "source_url": "https://huggingface.co/datasets/moonshotai/PerceptionBench"
+    }
+  },
+  {
+    "names": [
+      "Chartography"
+    ],
+    "description": "专业图表理解基准，图表取自真实专业场景中的专业格式；由从业者出题、多位专家独立复核，考察数值估计、重叠特征追踪、几何解读与行业约定判断。",
+    "source_url": "https://surgehq.ai/benchmarks/chartography",
+    "task_count": {
+      "value": 100,
+      "unit": "tasks",
+      "scope": "Chartography 完整基准的 100 道真实任务；公开样例仅 2 道，不等于实跑题数。",
+      "source_url": "https://huggingface.co/datasets/surgeai/Chartography-harbor"
+    }
+  },
+  {
+    "names": [
+      "CharXiv (RQ)"
+    ],
+    "description": "真实科研论文中的图表理解基准，图表取自 arXiv 预印本。评测分描述型与推理型两块，此行为推理型（RQ），考察基于图表的数值比较与推断。",
+    "source_url": "https://charxiv.github.io/",
+    "task_count": {
+      "value": 1000,
+      "unit": "charts",
+      "scope": "CharXiv 的 validation 划分共 1,000 张图表、5,000 道题；推理型题数别计，不能用图表数代替。",
+      "source_url": "https://huggingface.co/datasets/princeton-nlp/CharXiv"
+    }
+  },
+  {
+    "names": [
+      "LVBench"
+    ],
+    "description": "超长视频理解基准，视频为公开素材、时长可达数小时，考察长时记忆与跨时段信息抽取；题目由人工标注结合模型辅助生成。",
+    "source_url": "https://lvbench.github.io/"
+  },
+  {
+    "names": [
+      "ScreenSpot-Pro (no tools)"
+    ],
+    "description": "专业软件界面的 GUI 定位基准，要求模型根据指令在截图中指出目标控件的位置。此行为不使用工具的纯视觉定位口径。",
+    "source_url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro",
+    "task_count": {
+      "value": 1581,
+      "unit": "instances",
+      "scope": "作者公开标注集，标准共 1,581 个界面定位实例；禁用工具是评分配置，不代表实跑数。",
+      "source_url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro"
+    }
+  },
+  {
+    "names": [
+      "ChartQA"
+    ],
+    "description": "图表问答基准，问题基于真实图表图像，包含需人工阅读与数值计算两类口径。",
+    "source_url": "https://huggingface.co/datasets/ahmed-masry/ChartQA",
+    "task_count": {
+      "value": 2500,
+      "unit": "questions",
+      "scope": "ChartQA 测试集 2,500 题；另有 1,920 题的验证集未计入。",
+      "source_url": "https://huggingface.co/datasets/ahmed-masry/ChartQA"
+    }
+  },
+  {
+    "names": [
+      "DocVQA"
+    ],
+    "description": "文档图像问答基准：在扫描或拍摄的文档图像上提问，需结合版面结构定位并抽取答案，是文档理解领域的经典评测。",
+    "source_url": "https://www.docvqa.org/",
+    "task_count": {
+      "value": 5194,
+      "unit": "questions",
+      "scope": "DocVQA 测试集约 5,000 题（另有约 5,300 题验证集）；论文称全数据集含 50,000 道问题，不代表报告实跑量。",
+      "source_url": "https://huggingface.co/datasets/lmms-lab-encoder/DocVQA"
+    }
+  },
+  {
+    "names": [
+      "AI2D"
+    ],
+    "description": "科学示意图理解基准：基于教材类图表回答选择题，考察图中各组成部分及其关系的结构解析与语义理解。",
+    "source_url": "https://huggingface.co/datasets/lmms-lab-encoder/ai2d"
+  },
+  {
+    "names": [
+      "V* (with python)"
+    ],
+    "description": "高分辨率视觉搜索问答基准，先在上千像素级密集场景中定位目标，再回答细节问题；此行为允许调用 Python 工具辅助定位。",
+    "source_url": "https://huggingface.co/datasets/craigwu/vstar_bench"
+  },
+  {
+    "names": [
+      "OmniDocBench"
+    ],
+    "description": "文档解析综合基准，覆盖多种文档类型与版面、语言，评测内容为版面与元素识别的完整解析质量。",
+    "source_url": "https://github.com/opendatalab/OmniDocBench",
+    "task_count": {
+      "value": 1651,
+      "unit": "pages",
+      "scope": "OmniDocBench 基准集共 1,651 个 PDF 页面；是页面数，不是题目数。",
+      "source_url": "https://github.com/opendatalab/OmniDocBench"
+    }
+  },
+  {
+    "names": [
+      "Video-MME (w. sub)"
+    ],
+    "description": "视频理解综合基准，视频类型、时长与内容多样，题目覆盖多类视频理解能力；此口径为带字幕版本，与无字幕口径不可混算。",
+    "source_url": "https://video-mme.github.io/",
+    "task_count": {
+      "value": 2700,
+      "unit": "questions",
+      "scope": "Video-MME 原始题集 900 段视频、2,700 道问答（有字幕/无字幕两种观看到的是同一题集）。",
+      "source_url": "https://arxiv.org/abs/2405.21075"
+    }
+  },
+  {
+    "names": [
+      "MMVU"
+    ],
+    "description": "专家级跨学科视频理解基准，使用专业领域视频，要求运用领域知识完成专家级推理，而非基础视觉感知；题目由专家从零标注。",
+    "source_url": "https://huggingface.co/datasets/yale-nlp/MMVU",
+    "task_count": {
+      "value": 3000,
+      "unit": "questions",
+      "scope": "MMVU 专家标注题集共 3,000 题，覆盖 27 个学科主题。",
+      "source_url": "https://huggingface.co/datasets/yale-nlp/MMVU"
+    }
+  },
+  {
+    "names": [
+      "MMMLU"
+    ],
+    "description": "MMLU 的多语言多地区版本，各语言题目由人工翻译并与原版对齐，用于衡量非英语语种的知识与推理能力。",
+    "source_url": "https://huggingface.co/datasets/openai/MMMLU",
+    "task_count": {
+      "value": 14,
+      "unit": "locales",
+      "scope": "MMMLU 共 14 个语言地区配置，每个约 14,000 题；不是总题数，与报告实际抽取的语种口径无关。",
+      "source_url": "https://huggingface.co/datasets/openai/MMMLU"
+    }
+  },
+  {
+    "names": [
+      "GeneBench Pro"
+    ],
+    "description": "OpenAI 推出的研究级生物数据分析基准：在具有不确定性的真实数据集上完成多阶段统计分析，考察对分析前提、方法选择与结果可信度的判断，而非单纯复述或执行固定流程。",
+    "source_url": "https://openai.com/index/introducing-genebench-pro/",
+    "task_count": {
+      "value": 129,
+      "unit": "questions",
+      "scope": "GeneBench-Pro 完整题集 129 题；公开可浏览的仅 10 题，另有提交第三方评测的 50 题子集。",
+      "source_url": "https://openai.com/index/introducing-genebench-pro/"
+    }
+  },
+  {
+    "names": [
+      "Harvey-LAB-AA v1.1"
+    ],
+    "description": "Artificial Analysis 对 Harvey 法务智能体基准（LAB）的独立实现：给智能体一份案件材料与合伙人式指令，要求产出法律工作成果，按专家撰写的细则逐条评分；v1.1 额外校验成果是否与原始材料一致。",
+    "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+    "task_count": {
+      "value": 120,
+      "unit": "tasks",
+      "scope": "Harvey LAB-AA v1.1 使用的私有题集为 120 个任务，跨 24 个法律实务领域；与 Harvey 开源的 1,200+ 任务完整版不同。",
+      "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa"
+    }
+  },
+  {
+    "names": [
+      "Harvey's Legal Agent Benchmark"
+    ],
+    "description": "Harvey 开源的长程法务智能体基准：每题包含一条指令、一套客户案件材料与交付要求，按专家撰写的细则评估智能体产出的法律工作成果。",
+    "source_url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark"
+  },
+  {
+    "names": [
+      "gdp.pdf"
+    ],
+    "description": "GDPval 的文档处理口径：按真实职业任务交付文档类工作成果，考核专业稿件的形式与内容质量；任务来自对国内生产总值贡献较大的行业职业。",
+    "source_url": "https://openai.com/index/gdpval/"
+  },
+  {
+    "names": [
+      "Internal Design Tasks"
+    ],
+    "description": "OpenAI 报告 Professional 一节中的内部设计任务集，衡量模型完成专业设计工作的能力；题集细节未在发布页公开，分数不可由外部独立复现。",
+    "source_url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "names": [
+      "MedXPertQA MM"
+    ],
+    "description": "MedXpertQA 的多模态版本：医学专家级问答基准，题目需结合图像与专业知识作答，覆盖多个医学专科与题型。",
+    "source_url": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+    "task_count": {
+      "value": 2000,
+      "unit": "questions",
+      "scope": "MedXpertQA 的多模态子集（MM）共 2,000 题；文本版（Text）是另一套题，两者题数不同。",
+      "source_url": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA"
+    }
+  },
+  {
+    "names": [
+      "MultiLoKo (EM)"
+    ],
+    "description": "多语言本地知识基准，覆盖 31 种语言，题目按各语言本地来源采写，用于衡量模型对各地本土知识而非翻译能力的掌握。",
+    "source_url": "https://huggingface.co/datasets/facebook/multiloko",
+    "task_count": {
+      "value": 500,
+      "unit": "questions per language",
+      "scope": "MultiLoKo 主分区每种语言 500 题（另有英译与其他语言译英的翻译分区）；不是总题数。",
+      "source_url": "https://huggingface.co/datasets/facebook/multiloko"
+    }
+  },
+  {
+    "names": [
+      "Legal Research Bench"
+    ],
+    "description": "法务检索智能体基准：智能体借助案例检索、网络搜索与文档阅读，对多领域美国法律问题给出有依据的回答；按专家评审判定是否逐条满足要求。",
+    "source_url": "https://www.vals.ai/benchmarks/legal_research",
+    "task_count": {
+      "value": 413,
+      "unit": "questions",
+      "scope": "Legal Research Bench 数据集共 413 道专家撰写并经同行评审的题；公开样本仅 5 题，不代表实跑数。",
+      "source_url": "https://www.vals.ai/benchmarks/legal_research"
+    }
+  },
+  {
+    "names": [
+      "Big Finance Bench"
+    ],
+    "description": "以工作流程为锚的金融研究智能体基准：每道题要求给出可审计的推导过程，评分细则按来源选择、期间与口径、假设、调整与计算分点拆分，支持部分得分。",
+    "source_url": "https://bigfinancebench.com/",
+    "task_count": {
+      "value": 928,
+      "unit": "questions",
+      "scope": "BigFinanceBench 完整题集 928 道专家撰写题目；公开释放的是 50 道分层子集。",
+      "source_url": "https://bigfinancebench.com/"
+    }
+  },
+  {
+    "names": [
+      "LifeSciBench"
+    ],
+    "description": "生命科学领域的 Agentic 评测基准，题集与题数未在公开渠道披露，此处只给出领域定位，不推断任何题目内容与规模。",
+    "source_url": "https://openai.com/index/gpt-5-6/"
+  },
+  {
+    "names": [
+      "TydiQA"
+    ],
+    "description": "覆盖 11 种类型学差异显著语言的信息检索式问答基准，含人工撰写的自采答案与多语言可检索段落，用于跨语言开放域问答评测。",
+    "source_url": "https://github.com/google-research-datasets/tydiqa"
+  },
+  {
+    "names": [
+      "Multilingual MMLU (5-shot)"
+    ],
+    "description": "多语言多学科知识选择题口径，按 5-shot 提示设置评测非英语语种的知识与推理能力；语种覆盖以报告实际使用的版本为准。",
+    "source_url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+  },
+  {
+    "names": [
+      "Vals Finance Agent v2"
+    ],
+    "description": "金融分析师核心任务的智能体口径（Vals AI 第 2 代金融评测）：在带公开检索与 SEC 文件查找工具的环境中回答企业财务、报表与申报文件相关问题，按最终答案准确率评分。",
+    "source_url": "https://www.vals.ai/benchmarks/finance-agent-v2",
+    "task_count": {
+      "value": 450,
+      "unit": "questions",
+      "scope": "Finance Agent v2 的私有 Test 划分 450 题；公共样本 27 题、私有验证 450 题均不计入。",
+      "source_url": "https://www.vals.ai/benchmarks/finance-agent-v2"
+    }
+  },
+  {
+    "names": [
+      "OfficeQA Pro"
+    ],
+    "description": "面向真实金融文档的检索推理基准：需要在大体量密集表格与叙述型政府财政文件中定位并组合数字后作答；Pro 为其最难子集，全部题目标注为困难。",
+    "source_url": "https://github.com/databricks/officeqa",
+    "task_count": {
+      "value": 133,
+      "unit": "questions",
+      "scope": "OfficeQA Pro 子集共 133 题；完整集 OfficeQA Full 为 246 题（Pro + 113 道较易题），Pro V2 是另一个 90 题数据集。",
+      "source_url": "https://github.com/databricks/officeqa"
+    }
+  },
+  {
+    "names": [
+      "Finance Agent v2"
+    ],
+    "description": "Vals AI 第 2 代金融分析师任务智能体评测，模型在带检索工具的环境中回答企业财务、报表与申报文件相关问题；该版本已被 v2.1 取代，分数仅作存档。",
+    "source_url": "https://www.vals.ai/benchmarks/finance-agent-v2",
+    "task_count": {
+      "value": 450,
+      "unit": "questions",
+      "scope": "Finance Agent v2 的私有 Test 划分 450 题；与 Finance Agent v1.1（337 题测试集）不是同一版本，不可混算。",
+      "source_url": "https://www.vals.ai/benchmarks/finance-agent-v2"
+    }
+  },
+  {
+    "names": [
+      "CorpFin v2"
+    ],
+    "description": "私人持有的金融文档理解基准，评测对长篇信贷协议等合同文本的长上下文理解；由金融与法律从业者共同出题。该基准已因饱和停止更新。",
+    "source_url": "https://www.vals.ai/benchmarks/corp_fin_v2",
+    "task_count": {
+      "value": 858,
+      "unit": "questions",
+      "scope": "CorpFin 私有 Test 划分 858 题（来自 43 份文档）；公共验证 20 题与私有验证 340 题不计入。",
+      "source_url": "https://www.vals.ai/benchmarks/corp_fin_v2"
+    }
+  },
+  {
+    "names": [
+      "Mistral Multilingual Evals (East Asian)"
+    ],
+    "description": "Mistral 模型发布时公布的多语言评测套件，此行为东亚语种分项；具体语种构成与题数未在公开页面说明。",
+    "source_url": "https://mistral.ai/news/mistral-small-3-1"
+  },
+  {
+    "names": [
+      "Vals Index"
+    ],
+    "description": "Vals AI 的加权综合指数：按各行业在美国 GDP 中的占比，对金融、编程、法律、税务等分项基准成绩加权合成；分项基准更新时指数版本随之更新，分数不可跨版本直接比较。",
+    "source_url": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+    "names": [
+      "PaperBench"
+    ],
+    "description": "AI 研究复现基准：智能体需从零复现指定顶会论文的研究工作，包括理解贡献、编写代码并跑通实验，按与原论文作者共同制定的层级评分细则逐项打分。",
+    "source_url": "https://openai.com/index/paperbench/",
+    "task_count": {
+      "value": 20,
+      "unit": "papers",
+      "scope": "PaperBench 复现对象为 20 篇 ICML 2024 Spotlight/Oral 论文；另有 8,316 条可独立评分的细则项，不是题目数。",
+      "source_url": "https://openai.com/index/paperbench/"
+    }
+  },
+  {
+    "names": [
+      "BenchCAD 2.1 Core"
+    ],
+    "description": "面向硬件工程的三维建模智能体基准，要求从工程图纸或渲染图生成零件与装配体；Core 为不公开的评测集，2.1 版改用统一的 harness 评分并按核心指标计分。",
+    "source_url": "https://benchcad.com/blog/benchcad-2-1",
+    "task_count": {
+      "value": 100,
+      "unit": "cases",
+      "scope": "BenchCAD 2.1 Core 的 100 个不公开用例（六个任务，按任务数分别为 6/11/18/28/25/12）；不是公开集规模。",
+      "source_url": "https://benchcad.com/blog/benchcad-2-1"
+    }
+  },
+  {
+    "names": [
+      "BenchCAD"
+    ],
+    "description": "面向硬件工程的三维建模智能体基准，覆盖从工程图纸或渲染图生成零件与装配体、从渲染图还原电路连接等任务；按与参考结果的接近程度自动评分，不使用模型评审。",
+    "source_url": "https://benchcad.com/blog/benchcad-2"
+  },
+  {
+    "names": [
+      "LifeVal"
+    ],
+    "description": "OpenAI 的个性化日常任务智能体基准：覆盖用户最希望委托给个人助理完成的生活类任务，由创建者结合真实使用情境编写并配评分细则，衡量端到端完成度。",
+    "source_url": "https://openai.com/index/lifeval/",
+    "task_count": {
+      "value": 148,
+      "unit": "task categories",
+      "scope": "LifeVal 覆盖 148 个消费类任务类别；不是实际题数，具体题集规模未在公开页披露。",
+      "source_url": "https://arxiv.org/abs/2611.06687"
+    }
+  },
+  {
+    "names": [
+      "Vals Index v2.2"
+    ],
+    "description": "Vals AI 综合指数的 v2.2 版本：按行业 GDP 占比对金融、编程、法律、税务分项加权合成；v2.2 更新了金融、编程与法务分项所用的基准，分数与旧版指数不可直接比较。",
+    "source_url": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+    "names": [
+      "Harvey Lab-AA"
+    ],
+    "description": "Harvey 法务智能体基准（LAB）的 Artificial Analysis 实现口径，用于衡量智能体完成真实法律工作的能力；v1.1 之前的版本题集与判分不同，分数不可跨版本比较。",
+    "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa"
+  },
+  {
+    "names": [
+      "WMT24++ (en-\\>xx)"
+    ],
+    "description": "机器翻译基准 WMT24 的语言扩展版，将英译多语种扩展到五十余种语言与方言；此口径为英译其他语种方向的汇总。",
+    "source_url": "https://huggingface.co/datasets/google/wmt24pp",
+    "task_count": {
+      "value": 55,
+      "unit": "language pairs",
+      "scope": "WMT24++ 发布的数据共 55 个英译语言对，每对 998 条；是语言对数，不是题目总数。",
+      "source_url": "https://huggingface.co/datasets/google/wmt24pp"
+    }
+  },
+  {
+    "names": [
+      "CLUEWSC (EM)"
+    ],
+    "description": "中文指代消解基准（Winograd 模式挑战中文版）：判断句中代词是否确实指向前文给出的名词短语，按精确匹配报告。",
+    "source_url": "https://github.com/CLUEbenchmark/CLUEWSC2020",
+    "task_count": {
+      "value": 304,
+      "unit": "questions",
+      "scope": "CLUEWSC2020 开发集 304 题；训练集 1,244 题、测试集标签不公开，均不在此数内。",
+      "source_url": "https://github.com/CLUEbenchmark/CLUEWSC2020"
+    }
+  },
+  {
+    "names": [
+      "CMMLU (EM)"
+    ],
+    "description": "面向中文语境的知识与推理基准，覆盖从基础学科到专业领域的多个主题，多数题目带中国市场与文化特定答案，按精确匹配报告。",
+    "source_url": "https://github.com/haonan-li/CMMLU",
+    "task_count": {
+      "value": 67,
+      "unit": "subjects",
+      "scope": "CMMLU 覆盖 67 个主题；是主题数，不是题目数。",
+      "source_url": "https://github.com/haonan-li/CMMLU"
+    }
+  },
+  {
+    "names": ["Vals Index v2.3"],
+    "description": "Vals AI 的专业工作综合指数，按美国 GDP 中相关行业的占比加权汇总金融、编程、法律和税务分项。v2.3 包含 Code Migration v1.1 等分项；它不是单一题库，不把各分项题数相加作为指数的总题量，也不与 v2.2 直接比较。",
+    "source_url": "https://www.vals.ai/benchmarks/vals_index"
+  },
+  {
+    "names": ["AA Intelligence Index v5.0.2 (no limited) (Unbounded Index)", "AA Intelligence Index v5.0.2"],
+    "description": "Artificial Analysis 的综合能力指数，汇总 9 项评测，覆盖知识工作、编程、科学和通用知识。这里展示的是指数分，不是答题正确率；9 是组成评测数，不是题量。",
+    "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+  },
+  {
+    "names": ["Harvey Legal Agent Benchmark-AA v1.1", "Harvey LAB-AA v1.1"],
+    "description": "Artificial Analysis 与 Harvey 合作的长程法律智能体评测。模型需依据案件材料完成法律交付件；评分逐项对照任务细则和来源文档，存在实质性幻觉的任务不得分。v1.1 与 v1.0 不直接比较。",
+    "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+    "task_count": {
+      "value": 120,
+      "unit": "tasks",
+      "scope": "Artificial Analysis 公布的 v1.1 数据集含 120 项不公开任务，覆盖 24 个法律执业领域；这是数据集规模，不代表 OpenAI 报告逐模型的实跑题数。",
+      "source_url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa"
+    }
+  },
+  {
+    "names": ["Julius DeepFinance"],
+    "description": "Julius Research 的长程金融智能体评测，覆盖私募股权和投行的端到端交易分析。任务配有数据室材料，由专家编写的评分细则衡量交付结果、证据使用和分析判断。",
+    "source_url": "https://www.juliusresearch.ai/",
+    "task_count": {
+      "value": 21,
+      "unit": "tasks",
+      "scope": "Julius Research 论文描述的 DeepFinance 基准包含 21 项端到端任务；不代表 OpenAI 报告逐模型的实跑题数。",
+      "source_url": "https://arxiv.org/abs/2611.10926"
+    }
+  },
+  {
+    "names": ["Vals Code Migration v1.1"],
+    "description": "Vals AI 的代码迁移评测，要求用另一种语言重写现有程序并保持其行为。v1.1 使用 Pi 智能体框架和修订的隐藏行为测试，包含命令行程序跨语言迁移和 COBOL 到 Java 两类任务。",
+    "source_url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+    "task_count": {
+      "value": 130,
+      "unit": "tasks",
+      "scope": "官网 v1.1 方法说明列出 120 个命令行程序的仓库—目标语言组合与 10 个 COBOL 到 Java 的仓库任务；不是隐藏测试用例数。",
+      "source_url": "https://www.vals.ai/benchmarks/code-migration-v1-1"
+    }
+  },
+  {
+    "names": ["Data Science (internal)"],
+    "description": "OpenAI 在 GPT‑6.3 Astra 公开发布页中列出的自有数据科学评测，官方报告将其归类为业务数据分析。该页面公开了模型的汇总成绩和成本，但没有说明题目数量或给出对应题集；这里仅引用公开报告。",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+    "names": [
+      "C-Eval (EM) (5-shot)"
+    ],
+    "description": "中文综合能力评测套件，单选题横跨多个学科与初中、高中、大学、专业四个难度层级；此口径为 5-shot 提示下的精确匹配得分。",
+    "source_url": "https://github.com/SJTU-LIT/ceval",
+    "task_count": {
+      "value": 13948,
+      "unit": "questions",
+      "scope": "C-Eval 完整题库共 13,948 道选择题（52 个学科）；不代表报告实际抽取的题数，C-Eval Hard 是其中的难子集。",
+      "source_url": "https://github.com/SJTU-LIT/ceval"
+    }
+  }
+]

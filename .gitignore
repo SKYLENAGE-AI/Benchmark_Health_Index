@@ -34,3 +34,7 @@ data/input/*
 *.7z
 private_validation/
 
+
+# runtime state
+data/bhi_platform.db
+logs/

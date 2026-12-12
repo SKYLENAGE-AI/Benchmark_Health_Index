@@ -1,0 +1,520 @@
+[
+  {
+    "names": ["AutomationBench (Zapier; no fallback)"],
+    "description": "评估智能体能否完成实际业务工作流程。本报告不允许回退到其他模型，触发安全拦截按失败计；与允许回退的结果分别统计。",
+    "source_url": "https://www.anthropic.com/claude-opus-5-5"
+  },
+  {
+    "names": ["AutomationBench (Zapier; private set; Score)"],
+    "description": "Zapier 在私有任务集上评估模型能否完成业务工作流，按任务结束时是否通过全部检查来计分。本行只合并使用这套评分的报告。",
+    "source_url": "https://zapier.com/benchmarks/claude-opus5_5-report",
+    "task_count": {
+      "value": 657, "unit": "tasks",
+      "scope": "这组 Zapier 私有榜单报告所用的 657 项任务，不是公开集或后续版本。",
+      "source_url": "https://zapier.com/benchmarks/gemini-argon-4-report"
+    }
+  },
+  {
+    "names": [
+      "SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range)"
+    ],
+    "description": "SWE-rebench 是持续更新、去污染式的软件工程智能体基准：从活跃开源仓库自动挖掘真实的 GitHub issue/PR 任务，并用固定的最小 ReAct 脚手架、统一提示与 128K 上下文由官方团队集中评测，按每行任务的 issue 创建日期在时间窗口内累计 resolvedRate，并标注与模型发布日期的污染风险。",
+    "source_url": "https://swe-rebench.com/about"
+  },
+  {
+    "names": [
+      "MBPP"
+    ],
+    "description": "MBPP（Mostly Basic Python Problems）是约 1,000 道众包编写的入门级 Python 编程题，题目含任务描述、参考解与 3 个自动化测试，覆盖编程基础与标准库用法，按测试通过率评测；官方说明测试切分为 task ID 11–510。",
+    "source_url": "https://github.com/google-research/google-research/tree/master/mbpp",
+    "task_count": {
+      "value": 500,
+      "unit": "problems",
+      "scope": "MBPP 官方测试切分（task ID 11–510，共 500 道；不含 1–10 的 few-shot 示例、511–600 验证集与 601–974 训练集）",
+      "source_url": "https://github.com/google-research/google-research/tree/master/mbpp"
+    }
+  },
+  {
+    "names": [
+      "HumanEval"
+    ],
+    "description": "HumanEval 是 OpenAI 随 Codex 发布的手写函数级代码生成测评集：每道题给出函数签名、文档字符串与示例，由模型补全代码并用单元测试判定功能正确性，报告 pass@k。",
+    "source_url": "https://github.com/openai/human-eval"
+  },
+  {
+    "names": [
+      "SciCode"
+    ],
+    "description": "SciCode 是由科学家基于真实科研工作流整理的科研编码基准：80 道主问题拆成 338 个子问题，覆盖物理、数学、材料、生物、化学等 6 大学科 16 个子领域，每道题附科学家标注的背景、参考解与领域专属测试用例，按子问题通过率评测。",
+    "source_url": "https://scicode-bench.github.io/",
+    "task_count": {
+      "value": 80,
+      "unit": "main problems",
+      "scope": "SciCode 主问题全集（拆分为 338 个子问题，子问题通过率另行统计）",
+      "source_url": "https://scicode-bench.github.io/"
+    }
+  },
+  {
+    "names": [
+      "SpreadsheetBench 2"
+    ],
+    "description": "SpreadsheetBench 2 评测智能体处理端到端商业表格工作流的能力，任务来自真实财报与企业文件，覆盖生成（含财务建模、模板补全）、调试与可视化三类，单题平均涉及约 11.8 个工作表与数百处单元格修改，由专家标注并验证。",
+    "source_url": "https://spreadsheetbench.github.io/",
+    "task_count": {
+      "value": 321,
+      "unit": "tasks",
+      "scope": "SpreadsheetBench 2 原始全集（2026-06 发布，含 24 道数据可视化任务；后续 Verified 版已缩减为 247 道并新增评分程序，二者不是同一集合）",
+      "source_url": "https://arxiv.org/abs/2606.29955"
+    }
+  },
+  {
+    "names": [
+      "SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)"
+    ],
+    "description": "SWE-bench Multilingual 与 SWE-bench 采集与评测协议完全一致的跨语言版本：任务来自 42 个仓库、9 种编程语言（C/C++/Go/Java/JavaScript/TypeScript/PHP/Ruby/Rust）的真实 GitHub issue，按 fail-to-pass 与 pass-to-pass 单元测试判定是否解决；官方 harness 提交以 resolved 百分比报告，取各模型报告中最好的一次运行。",
+    "source_url": "https://www.swebench.com/multilingual.html",
+    "task_count": {
+      "value": 300,
+      "unit": "tasks",
+      "scope": "SWE-bench Multilingual 全量 300 道任务；行为官方 harness 提交（percent resolved，取各模型报告中最好的一次运行）",
+      "source_url": "https://www.swebench.com/multilingual.html"
+    }
+  },
+  {
+    "names": [
+      "SWE-bench Pro"
+    ],
+    "description": "SWE-Bench Pro 是在 SWE-bench 基础上构建的企业级长程软件工程基准，共 1,865 道人工核验的问题，来自 41 个持续维护的仓库，分公开集、留出集与商业私有集，任务常需跨多文件与时长的修改，按 resolve 率评测；该行为未附加子集限定的 SWE-bench Pro 结果。",
+    "source_url": "https://scale.com/leaderboard/swe_bench_pro_public",
+    "task_count": {
+      "value": 1865,
+      "unit": "tasks",
+      "scope": "SWE-Bench Pro 全部 1,865 道任务（731 公开 + 858 留出 + 276 商业私有）；行为未附加子集限定的结果",
+      "source_url": "https://scale.com/blog/swe-bench-pro"
+    }
+  },
+  {
+    "names": [
+      "LiveCodeBench (official; 2023-05-01 to 2025-05-01)"
+    ],
+    "description": "LiveCodeBench 从 LeetCode、AtCoder、Codeforces 等竞赛平台持续收集带发布日期的新题，实现无污染的代码评测，并覆盖代码生成、自修复、代码执行与测试输出预测等场景；官方数据集按 release_v1–v6 冻结版本发布，release_v6 覆盖 2023 年 5 月至 2025 年 4 月发布的问题。",
+    "source_url": "https://livecodebench.github.io/",
+    "task_count": {
+      "value": 1055,
+      "unit": "problems",
+      "scope": "LiveCodeBench release_v6（2023-05 至 2025-04 发布的全部问题）",
+      "source_url": "https://github.com/LiveCodeBench/LiveCodeBench"
+    }
+  },
+  {
+    "names": [
+      "LiveCodeBench (v6)"
+    ],
+    "description": "LiveCodeBench 从 LeetCode、AtCoder、Codeforces 等竞赛平台持续收集带发布日期的新题，实现无污染的代码评测，并覆盖代码生成、自修复、代码执行与测试输出预测等场景；官方数据集按 release_v1–v6 冻结版本发布，release_v6 覆盖 2023 年 5 月至 2025 年 4 月发布的问题。",
+    "source_url": "https://github.com/LiveCodeBench/LiveCodeBench",
+    "task_count": {
+      "value": 1055,
+      "unit": "problems",
+      "scope": "LiveCodeBench release_v6（2023-05 至 2025-04 发布的全部问题）",
+      "source_url": "https://github.com/LiveCodeBench/LiveCodeBench"
+    }
+  },
+  {
+    "names": [
+      "SWE-bench Pro (Public) (Single attempt)"
+    ],
+    "description": "SWE-Bench Pro 的公开子集：以 copyleft 许可证降低训练数据污染概率的开源仓库任务，是公开排行榜的主口径；任务常需跨多文件、耗时较长，按 resolve 率评测。该行同时标注 Public 子集与单次尝试（Single attempt）评分条件。",
+    "source_url": "https://scale.com/leaderboard/swe_bench_pro_public",
+    "task_count": {
+      "value": 731,
+      "unit": "instances",
+      "scope": "SWE-Bench Pro 公开集（731 道，来自 11 个公开开源仓库）；行为 Public 子集且单次尝试",
+      "source_url": "https://scale.com/blog/swe-bench-pro"
+    }
+  },
+  {
+    "names": [
+      "Terminal-Bench 2.0-Terminus"
+    ],
+    "description": "Terminal-Bench 2.0 是面向终端智能体的任务集：每道任务都有独立容器环境、参考解与基于结果状态的测试，按任务解决率评分；该行限定在 Terminus（官方中性智能体框架）下运行得到的结果。",
+    "source_url": "https://www.tbench.ai/news/announcement-2-0",
+    "task_count": {
+      "value": 89,
+      "unit": "tasks",
+      "scope": "Terminal-Bench 2.0 任务集（89 道）；行为 Terminus 框架下的运行结果",
+      "source_url": "https://www.tbench.ai/news/announcement-2-0"
+    }
+  },
+  {
+    "names": [
+      "Terminal-Bench (hard subset)"
+    ],
+    "description": "Terminal-Bench 是面向真实命令行环境任务的智能体基准，每道任务带独立容器环境与结果导向测试，按任务解决率评测；该行是其中的困难子集，子集构成与题目数未在公开文档中给出，故不附计数。",
+    "source_url": "https://www.tbench.ai/"
+  },
+  {
+    "names": [
+      "SWE Marathon 1.1"
+    ],
+    "description": "SWE-Marathon 是超长程软件工程基准：每道任务提供独立可执行环境、人工编写的参考解与多层验证套件，完成一次任务平均消耗约 2,700 万 tokens，评测智能体的长程规划、长上下文与记忆能力；1.1 版为经收紧验证的更新任务集（官方页面称 20 道多小时级任务）。",
+    "source_url": "https://www.swe-marathon.org/",
+    "task_count": {
+      "value": 20,
+      "unit": "tasks",
+      "scope": "SWE-Marathon v1.1（20 道多小时级任务）",
+      "source_url": "https://www.swe-marathon.org/"
+    }
+  },
+  {
+    "names": [
+      "SWE-Marathon"
+    ],
+    "description": "SWE-Marathon 是超长程软件工程基准：每道任务提供独立可执行环境、人工编写的参考解与多层验证套件，完成一次任务平均消耗约 2,700 万 tokens，评测智能体的长程规划、长上下文与记忆能力；该行未标注版本（为原始 20 道任务的 v1.0/v1 发布）。",
+    "source_url": "https://www.swe-marathon.org/",
+    "task_count": {
+      "value": 20,
+      "unit": "tasks",
+      "scope": "SWE-Marathon 原始发布 v1（论文所报告的 20 道长程任务）",
+      "source_url": "https://arxiv.org/abs/2606.07682"
+    }
+  },
+  {
+    "names": [
+      "NL2Repo-Bench"
+    ],
+    "description": "NL2Repo(-Bench) 评测编码智能体的 0→1 长程仓库生成能力：仅给一份自然语言需求文档与空工作区，智能体需自行设计架构、管理依赖、实现多模块逻辑并交付可安装的 Python 库，按仓库测试通过率评分。",
+    "source_url": "https://arxiv.org/abs/2512.12730",
+    "task_count": {
+      "value": 104,
+      "unit": "tasks",
+      "scope": "NL2RepoBench 官方仓库的任务全集（每道任务自带测试环境）",
+      "source_url": "https://github.com/multimodal-art-projection/NL2RepoBench"
+    }
+  },
+  {
+    "names": [
+      "NL2Repo"
+    ],
+    "description": "NL2Repo(-Bench) 评测编码智能体的 0→1 长程仓库生成能力：仅给一份自然语言需求文档与空工作区，智能体需自行设计架构、管理依赖、实现多模块逻辑并交付可安装的 Python 库，按仓库测试通过率评分；该行只保留通用名称，故不附具体版本的任务数。",
+    "source_url": "https://arxiv.org/abs/2512.12730"
+  },
+  {
+    "names": [
+      "FrontierCode (Diamond)"
+    ],
+    "description": "Cognition 的 FrontierCode 以“可合并性（mergeability）”为评分标准：任务由开源维护者按自己维护的真实仓库编写，用单元测试、评分细则与验证器综合评估代码质量。当前主流为 FrontierCode 2.0（132 道任务）；该行沿用 (Diamond) 标签，而原发布中的 Diamond 子集（150 道 Extended 集里最难的 50 道）自 1.1 起已弃用，本站也未将其登记为独立子集，故不附计数。",
+    "source_url": "https://cognition.com/frontiercode"
+  },
+  {
+    "names": [
+      "FrontierCode 2.0"
+    ],
+    "description": "Cognition 的 FrontierCode 以“可合并性”为评分标准，任务由开源维护者按自己维护的真实仓库编写，用单元测试、评分细则与完整性校验综合评估；2.0 版重建为 132 道任务，覆盖更多仓库与类别（含安全补丁、性能优化），并加强评分细则与任务规模。",
+    "source_url": "https://cognition.com/frontiercode",
+    "task_count": {
+      "value": 132,
+      "unit": "tasks",
+      "scope": "FrontierCode 2.0 全量任务集",
+      "source_url": "https://cognition.com/frontiercode"
+    }
+  },
+  {
+    "names": [
+      "FrontierCode-AA 2.0"
+    ],
+    "description": "Artificial Analysis 独立复跑 Cognition FrontierCode 2.0 的版本：沿用相同的 132 道任务、测试、评分细则与完整性校验，由第三方统一运行并按题评分（通过全部阻塞项得 70%–100%），题目未公开。",
+    "source_url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
+    "task_count": {
+      "value": 132,
+      "unit": "tasks",
+      "scope": "FrontierCode-AA 2.0 全量任务集（与 Cognition FrontierCode 2.0 相同的 132 道任务，题目未公开）",
+      "source_url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+    }
+  },
+  {
+    "names": [
+      "CursorBench 4.0"
+    ],
+    "description": "CursorBench 是 Cursor 基于内部真实使用会话设计的代码智能体评测：用 Cursor Blame 把提交的代码回溯到触发它的开发者请求，形成“请求—真实解”配对，任务描述刻意简短并允许多种正确实现，由智能体评分器判定，每几个月更新一次以避免污染。",
+    "source_url": "https://cursor.com/blog/cursorbench"
+  },
+  {
+    "names": [
+      "PostTrainBench"
+    ],
+    "description": "PostTrainBench 衡量 CLI 智能体能否自动化 LLM 后训练：给智能体 4 个小型基础模型、一块 H100 与限定时长，要求它在指定评测基准上提升该模型表现，最终以训练后模型的评测得分衡量；排行榜报告为 4 个基础模型 × 多个目标基准的加权平均，不设题目级计数。",
+    "source_url": "https://posttrainbench.com"
+  },
+  {
+    "names": [
+      "PostTrainBench Lite"
+    ],
+    "description": "PostTrainBench 衡量 CLI 智能体能否自动化 LLM 后训练：给智能体一个小型基础模型、一块 H100 与限定时长，要求它在指定评测基准上提升该模型的表现，最终以训练后模型的评测得分衡量；Lite 为轻量子集变体，官方公开页面未见其题量说明，故不附计数。",
+    "source_url": "https://posttrainbench.com"
+  },
+  {
+    "names": [
+      "Vibe Code Bench"
+    ],
+    "description": "Vibe Code Bench 是面向单文件前端产物的“vibe coding”评测：每道题给出同一个提示词，让各模型在各自编码智能体（Claude Code、Codex、Antigravity）中从零生成可直接运行的网页/小游戏单文件，公开成品供人工游玩与对比，提示词暂不公开。",
+    "source_url": "https://vibecodebench.ai/about"
+  },
+  {
+    "names": [
+      "BFCL v4 (Overall; FC)"
+    ],
+    "description": "Berkeley Function Calling Leaderboard（BFCL）评测模型准确调用函数/工具的能力，v4 转向整体智能体评测（Web Search、记忆管理与格式敏感性），Overall 为各子类别的未加权平均；该行限定 FC（原生函数调用）模式，Prompt 模式另行统计。",
+    "source_url": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+  },
+  {
+    "names": [
+      "OSWorld-Verified"
+    ],
+    "description": "OSWorld 是在真实 Windows/Linux/macOS 虚拟机中评测多模态计算机使用智能体的基准，题目为可执行验证的开放式电脑任务；OSWorld-Verified 系统修复社区反馈的 300+ 个问题并改进基础设施（如 AWS 支持、并行评测），是同一 OSWorld 基准的修订版本；官方未针对该修订变体单独声明题量，故不附计数。",
+    "source_url": "https://os-world.github.io/"
+  },
+  {
+    "names": [
+      "OSWorld 2.0"
+    ],
+    "description": "OSWorld 2.0 面向长程真实电脑使用工作流：108 道端到端任务分布在 7 个职业领域 21 个子类，人工完成中位耗时约 1.6 小时，主要指标为限定步数下的二元完成率，并由独立安全报告审计敏感操作。",
+    "source_url": "https://osworld-v2.xlang.ai/",
+    "task_count": {
+      "value": 108,
+      "unit": "tasks",
+      "scope": "OSWorld 2.0 全量任务集（2026 年发布的 108 道长程电脑使用工作流，覆盖 7 个职业领域 21 个子类）",
+      "source_url": "https://arxiv.org/abs/2606.29537"
+    }
+  },
+  {
+    "names": [
+      "OSWorld 2.1"
+    ],
+    "description": "OSWorld 2.1 是 OSWorld 2.0 的修订发布（官方基准版本 osworld-v2.1）：面向长程真实电脑使用工作流，主要指标为限定步数下的二元完成率，并由独立安全报告审计敏感操作；与 2.0 使用同一任务集，仅锁定代码、任务与资源版本。",
+    "source_url": "https://osworld-v2.xlang.ai/",
+    "task_count": {
+      "value": 108,
+      "unit": "tasks",
+      "scope": "官方基准版本 osworld-v2.1 的全量任务集（release 清单登记 108 道，与 2.0 为同一任务集，版本锁定代码/任务/资源）",
+      "source_url": "https://github.com/xlang-ai/OSWorld-V2/blob/main/benchmark_releases/osworld-v2.1.json"
+    }
+  },
+  {
+    "names": [
+      "TauBench V2 (Airline)"
+    ],
+    "description": "τ-bench 评测智能体与模拟用户、程序化工具交互并遵循业务政策的一致性；V2 版按领域使用冻结任务集，每域 50 道冻结任务；该行限定航空（Airline）域，按任务完成情况评分。",
+    "source_url": "https://github.com/sierra-research/tau2-bench",
+    "task_count": {
+      "value": 50,
+      "unit": "tasks",
+      "scope": "τ-bench V2 航空（Airline）域的 50 道冻结任务；行为航空单域",
+      "source_url": "https://github.com/sierra-research/tau2-bench"
+    }
+  },
+  {
+    "names": [
+      "TauBench V2 (Retail)"
+    ],
+    "description": "τ-bench 评测智能体与模拟用户、程序化工具交互并遵循业务政策的一致性；V2 版按领域使用冻结任务集，每域 50 道冻结任务；该行限定零售（Retail）域，按任务完成情况评分。",
+    "source_url": "https://github.com/sierra-research/tau2-bench",
+    "task_count": {
+      "value": 50,
+      "unit": "tasks",
+      "scope": "τ-bench V2 零售（Retail）域的 50 道冻结任务；行为零售单域",
+      "source_url": "https://github.com/sierra-research/tau2-bench"
+    }
+  },
+  {
+    "names": [
+      "Tau2 (average over 3)"
+    ],
+    "description": "τ²-bench 在 τ-bench 基础上支持用户也能调用工具的双控环境（如电信客服场景），用组合式任务生成器与紧耦合的用户模拟器构造可验证任务；该行为多域多次运行（3 次）的平均结果。",
+    "source_url": "https://arxiv.org/abs/2506.07982"
+  },
+  {
+    "names": [
+      "τ³-Banking"
+    ],
+    "description": "τ³-bench（τ-bench v1.0 线）新增语音全双工评测、banking_knowledge 知识检索域与大量任务修复；该行限定银行知识检索（Banking）域，考察智能体在真实知识库（约 700 篇文档）上的检索与政策应用。",
+    "source_url": "https://taubench.com"
+  },
+  {
+    "names": [
+      "MCPMark"
+    ],
+    "description": "MCPMark 是面向真实 MCP 服务的压力测试型基准：在 Notion、GitHub、文件系统、Postgres、Playwright 等环境下运行带初始状态与程序化验证的任务，考察模型在真实 MCP 工具环境下的 CRUD 综合使用能力，按 pass@1 等指标评分。",
+    "source_url": "https://mcpmark.ai/",
+    "task_count": {
+      "value": 127,
+      "unit": "tasks",
+      "scope": "MCPMark 标准任务集（当前为 127 道），不含每服务 10 道的 easy 子集",
+      "source_url": "https://arxiv.org/abs/2509.24002"
+    }
+  },
+  {
+    "names": [
+      "MCPMark-Verified"
+    ],
+    "description": "MCPMark Verified 是 MCPMark 标准任务的稳定化、版本锁定版本：每个环境与验证器均固定版本以获得可复现的 MCP 评测；该行按 Verified 标准集以单次运行 pass@1 计分。",
+    "source_url": "https://mcpmark.ai/",
+    "task_count": {
+      "value": 127,
+      "unit": "tasks",
+      "scope": "MCPMark Verified 的 127 道标准任务集（全部环境与验证器版本锁定）",
+      "source_url": "https://mcpmark.ai/leaderboard/verified"
+    }
+  },
+  {
+    "names": [
+      "MCP Atlas"
+    ],
+    "description": "MCP Atlas 是 Scale AI 基于真实 MCP 服务器的大规模工具使用基准：任务在可复现的 Docker 沙箱中运行，配有真实服务器与限定工具面，由 LLM 评审按通过率与覆盖率评分；总分 1,000 道（官方排行榜为公开/私有各 500 道）。",
+    "source_url": "https://scale.com/leaderboard/mcp_atlas"
+  },
+  {
+    "names": [
+      "MCP Atlas (Public Set)"
+    ],
+    "description": "MCP Atlas 的公开子集：500 道人工编写任务，覆盖 36 个真实 MCP 服务器与 220 个工具，任务需 3–6 次工具调用并跨服务器编排，在 Docker 沙箱中由 LLM 评审按最终答案正确性（pass rate）评分；另 500 道私有任务不公开。",
+    "source_url": "https://scale.com/leaderboard/mcp_atlas",
+    "task_count": {
+      "value": 500,
+      "unit": "tasks",
+      "scope": "MCP Atlas 公开集（公共排行榜所用 500 道；私有另有 500 道，总分 1,000 道）",
+      "source_url": "https://scale.com/leaderboard/mcp_atlas"
+    }
+  },
+  {
+    "names": [
+      "SkillsBench"
+    ],
+    "description": "SkillsBench 衡量“技能（Skills）”对智能体完成任务的价值：同一专业领域任务在相同容器中分别以“无技能”和“专家编写技能包”两种条件运行，按结果验证器判定解决率，并以 Skill Lift 反映技能带来的提升。",
+    "source_url": "https://www.skillsbench.ai/",
+    "task_count": {
+      "value": 87,
+      "unit": "tasks",
+      "scope": "SkillsBench v1.1 的 87 道任务（8 个专业领域；tasks-extra/ 不计入默认题集）",
+      "source_url": "https://github.com/benchflow-ai/skillsbench"
+    }
+  },
+  {
+    "names": [
+      "AutomationBench 1.0.6"
+    ],
+    "description": "AutomationBench 由 Zapier 提出，评判 AI 智能体完成跨 SaaS 应用的真实业务流程：每题在隔离的模拟公司环境中给出真实员工会收到的请求，由程序化终态检查判定起始态到目标态的改动是否正确，另配一个决策评审器处理字符串类内容检查；官方排行榜在未公开的私有任务集上评分。",
+    "source_url": "https://zapier.com/benchmarks"
+  },
+  {
+    "names": [
+      "AutomationBench"
+    ],
+    "description": "AutomationBench 由 Zapier 提出，评判 AI 智能体完成跨 SaaS 应用的真实业务流程：每题在隔离的模拟公司环境中运行，由程序化终态检查判定世界里留下的数据是否正确；题目分 Sales、Marketing、Operations、Support、Finance、HR 六个域。",
+    "source_url": "https://zapier.com/benchmarks"
+  },
+  {
+    "names": [
+      "AutomationBench-AA"
+    ],
+    "description": "Artificial Analysis 独立运行的 AutomationBench 版本：在模拟 SaaS 环境（Gmail、Google Sheets、Slack、Salesforce、Zendesk、Jira、HubSpot 等）中完成跨应用任务，指标为每题目标完成比例（触发护栏违规则该项不计），覆盖 657 道任务、六个业务域。",
+    "source_url": "https://artificialanalysis.ai/evaluations/automationbench-aa"
+  },
+  {
+    "names": [
+      "Remote Labor Index (RLI)"
+    ],
+    "description": "Remote Labor Index 衡量 AI 智能体能否完成真实、有经济价值的远程工作：项目取自专业自由职业平台，每个项目含需求简报、输入文件与专业人员交付物，由受训专家人工评审，主要指标为“可被合理客户接受”的自动化率（Automation Rate）。",
+    "source_url": "https://scale.com/leaderboard/rli",
+    "task_count": {
+      "value": 230,
+      "unit": "projects",
+      "scope": "RLI 用于排行榜量化评测的私有集（240 个项目中 230 个私有、10 个公开仅作定性分析）",
+      "source_url": "https://scale.com/leaderboard/rli"
+    }
+  },
+  {
+    "names": [
+      "BrowseComp"
+    ],
+    "description": "BrowseComp 是 OpenAI 提出的浏览型智能体基准：1,266 道人工编写、单一简短答案的难题，答案需跨多个网站、数百次搜索才能找到但易于核验，用来衡量智能体的持久性、搜索策略与事实推理能力。",
+    "source_url": "https://openai.com/index/browsecomp/",
+    "task_count": {
+      "value": 1266,
+      "unit": "questions",
+      "scope": "BrowseComp 全量 1,266 道问题",
+      "source_url": "https://openai.com/index/browsecomp/"
+    }
+  },
+  {
+    "names": [
+      "WideSearch"
+    ],
+    "description": "WideSearch 评测智能体处理“广度型”信息收集任务的能力：200 道人工筛选问题（中英各 100 道，覆盖 15 个以上领域）要求一次收集大量可逐条核验的原子信息并整理成结构化输出，考察完整性与忠实度。",
+    "source_url": "https://widesearch-seed.github.io/",
+    "task_count": {
+      "value": 200,
+      "unit": "questions",
+      "scope": "WideSearch 全量 200 道问题（英文 100、中文 100）",
+      "source_url": "https://arxiv.org/abs/2508.07999"
+    }
+  },
+  {
+    "names": [
+      "WANDR (relaxed score)"
+    ],
+    "description": "WANDR（Wide ANd Deep Research）是面向研究型智能体的广深信息采集基准：500 道真实数据收集任务，要求先广泛发现满足条件的实体，再对每个实体做多轮核查，并给出带出处与引述的可逐条验证记录；评分以软/硬精确率、召回率与 F1 汇总。",
+    "source_url": "https://arxiv.org/abs/2608.14747",
+    "task_count": {
+      "value": 500,
+      "unit": "tasks",
+      "scope": "WANDR 全量 500 道数据收集任务",
+      "source_url": "https://arxiv.org/abs/2608.14747"
+    }
+  },
+  {
+    "names": [
+      "ResearchRubrics"
+    ],
+    "description": "ResearchRubrics 是深研究（Deep Research）智能体的标准化基准：真实、跨领域的提示词配专家撰写的 2,500+ 条细粒度评分细则，覆盖事实依据、推理严谨性与表达清晰度，通过人工或模型+判据的合规率评估；任务按概念广度、逻辑嵌套与探索度刻画复杂度。",
+    "source_url": "https://arxiv.org/abs/2511.07685"
+  },
+  {
+    "names": [
+      "DeepSearchQA (accuracy)"
+    ],
+    "description": "DeepSearchQA 是 900 道提示词的深度检索基准，覆盖 17 个领域：要求智能体执行多步搜索规划并给出穷尽的答案列表，考察碎片信息汇整、去重消歧与停止条件判断，题目以因果链组织、答案集可客观核验；该行以准确率口径计分。",
+    "source_url": "https://arxiv.org/abs/2601.20975",
+    "task_count": {
+      "value": 900,
+      "unit": "prompts",
+      "scope": "DeepSearchQA 全量 900 道提示词",
+      "source_url": "https://arxiv.org/abs/2601.20975"
+    }
+  },
+  {
+    "names": [
+      "JobBench"
+    ],
+    "description": "JobBench 基于对 1,500+ 白领从业者的调查，选取他们最希望交给 AI 完成的多源信息整理工作（如核对矛盾数据、交叉比对记录、追溯引用），每道任务提供工作目录与加权评分细则，由 LLM 评审对交付物评分；main 主集为排行榜所用口径，另有一套 easy 简集。",
+    "source_url": "https://job-bench.github.io/",
+    "task_count": {
+      "value": 65,
+      "unit": "tasks",
+      "scope": "JobBench 主集（main，排行榜所用 65 道，各题等权）；另有一套 63 道的 easy 简集不计入",
+      "source_url": "https://github.com/Job-Bench/job-bench-eval"
+    }
+  },
+  {
+    "names": [
+      "Agents' Last Exam v1.1 (Score)"
+    ],
+    "description": "Agents' Last Exam（ALE）由 Berkeley RDI 与 300+ 行业专家构建，用 55 个子行业覆盖大量职业工作，任务为长程、有可验证结果的真实职业任务，由隐藏参考答案与确定性判分器评分；v1.1 在退役 30 道后保留 122 道活跃任务。本行 Scoring 口径为评分结果。",
+    "source_url": "https://agents-last-exam.org/",
+    "task_count": {
+      "value": 122,
+      "unit": "tasks",
+      "scope": "ALE v1.1 活跃任务集（122 道；原始 v1 经退役 30 道后），行为 v1.1 的 Score 口径",
+      "source_url": "https://github.com/rdi-berkeley/agents-last-exam/blob/main/docs/releases/v1.1.md"
+    }
+  }
+]

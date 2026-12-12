@@ -175,7 +175,7 @@ def _calculate_sat_and_impact(
         }).dropna()
         if len(v_reg) >= 2:
             reg = LinearRegression().fit(v_reg[['d']], v_reg['s'] / 100.0)
-            s_dynamic = max(0, 1 - (v_reg['s'].mean() / 100.0 + reg.coef_[0] * 30))
+            s_dynamic = min(1.0, max(0.0, 1 - (v_reg['s'].mean() / 100.0 + reg.coef_[0] * 30)))
         else:
             s_dynamic = s_static
 
