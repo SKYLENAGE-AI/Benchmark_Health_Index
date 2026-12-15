@@ -3,3 +3,11 @@ numpy==2.3.4
 scikit-learn==1.8.0
 scipy==1.17.1
 matplotlib==3.10.9
+pyarrow>=19,<24
+PyYAML>=6,<7
+
+# Web platform (web_app/): FastAPI service, daily scheduler, multipart uploads
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+apscheduler>=3.10,<4
+python-multipart>=0.0.9

@@ -1,0 +1,63 @@
+Rank,Benchmark_recollected,label_only,Benchmark_archive,match_kind
+3,SimpleQA [Vendor report: kimi_k2],simpleqa,SimpleQA,name_only_not_verified_protocol
+11,BabyVision [Vendor report: moonshot_kimi_k2_6_card],babyvision,BabyVision,name_only_not_verified_protocol
+15,Humanity's Last Exam [Vendor report: qwen36_35b],humanity's last exam,Humanity's Last Exam,name_only_not_verified_protocol
+16,Humanity's Last Exam [Vendor report: glm5],humanity's last exam,Humanity's Last Exam,name_only_not_verified_protocol
+17,Humanity's Last Exam [Vendor report: glm51],humanity's last exam,Humanity's Last Exam,name_only_not_verified_protocol
+18,SWE-bench Pro [Vendor report: qwen36_35b],swe-bench pro,SWE-Bench Pro,name_only_not_verified_protocol
+20,APEX-Agents [Vendor report: moonshot_kimi_k2_6_card],apex-agents,APEX-Agents,name_only_not_verified_protocol
+26,SWE-bench Multilingual [Vendor report: qwen36_35b],swe-bench multilingual,SWE-Bench Multilingual,name_only_not_verified_protocol
+32,BrowseComp [Vendor report: glm5],browsecomp,BrowseComp,name_only_not_verified_protocol
+33,Humanity's Last Exam [Vendor report: qwen35],humanity's last exam,Humanity's Last Exam,name_only_not_verified_protocol
+37,WideSearch [Vendor report: qwen36_35b],widesearch,WideSearch,name_only_not_verified_protocol
+39,Toolathlon [Vendor report: moonshot_kimi_k2_6_card],toolathlon,Toolathlon,name_only_not_verified_protocol
+41,MMMU-Pro [Vendor report: google_gemma_4_card],mmmu-pro,MMMU-Pro,name_only_not_verified_protocol
+42,AA-LCR [Vendor report: nvidia_nemotron_3_nano_card],aa-lcr,AA-LCR,name_only_not_verified_protocol
+45,MATH-Vision [Vendor report: google_gemma_4_card],math-vision,MATH-Vision,name_only_not_verified_protocol
+50,SciCode [Vendor report: minimax_m2_5_model_card],scicode,SciCode,name_only_not_verified_protocol
+53,SciCode [Vendor report: moonshot_kimi_k2_6_card],scicode,SciCode,name_only_not_verified_protocol
+54,MATH [Vendor report: mistral_small_3_1_model_card],math,MATH,name_only_not_verified_protocol
+55,BrowseComp [Vendor report: qwen35],browsecomp,BrowseComp,name_only_not_verified_protocol
+63,MMMU-Pro [Vendor report: mistral_small_3_1_model_card],mmmu-pro,MMMU-Pro,name_only_not_verified_protocol
+64,MCP Atlas [Vendor report: qwen36_35b],mcp atlas,MCP Atlas,name_only_not_verified_protocol
+66,MMMU [Vendor report: mistral_small_3_1_model_card],mmmu,MMMU,name_only_not_verified_protocol
+67,SWE-bench Pro [Vendor report: moonshot_kimi_k2_6_card],swe-bench pro,SWE-Bench Pro,name_only_not_verified_protocol
+70,IFBench [Vendor report: minimax_m2_5_model_card],ifbench,IFBench,name_only_not_verified_protocol
+76,BrowseComp-zh [Vendor report: qwen35],browsecomp-zh,BrowseComp-ZH,name_only_not_verified_protocol
+79,BrowseComp [Vendor report: glm51],browsecomp,BrowseComp,name_only_not_verified_protocol
+80,WideSearch [Vendor report: qwen35],widesearch,WideSearch,name_only_not_verified_protocol
+82,SWE-bench Multilingual [Vendor report: qwen35],swe-bench multilingual,SWE-Bench Multilingual,name_only_not_verified_protocol
+84,BrowseComp-Zh [Vendor report: glm5],browsecomp-zh,BrowseComp-ZH,name_only_not_verified_protocol
+85,MMMLU [Vendor report: google_gemma_4_card],mmmlu,MMMLU,name_only_not_verified_protocol
+86,MMLU-pro [Vendor report: kimi_k2],mmlu-pro,MMLU-Pro,name_only_not_verified_protocol
+89,ChartQA [Vendor report: mistral_small_3_1_model_card],chartqa,ChartQA,name_only_not_verified_protocol
+91,SWE-bench Multilingual [Vendor report: glm5],swe-bench multilingual,SWE-Bench Multilingual,name_only_not_verified_protocol
+93,MMLU-Pro [Vendor report: nvidia_nemotron_3_nano_card],mmlu-pro,MMLU-Pro,name_only_not_verified_protocol
+94,MMLU [Vendor report: mistral_small_3_1_model_card],mmlu,MMLU,name_only_not_verified_protocol
+97,AA-LCR [Vendor report: minimax_m2_5_model_card],aa-lcr,AA-LCR,name_only_not_verified_protocol
+98,Mathvista [Vendor report: mistral_small_3_1_model_card],mathvista,MathVista,name_only_not_verified_protocol
+99,SWE-bench Pro [Vendor report: glm51],swe-bench pro,SWE-Bench Pro,name_only_not_verified_protocol
+102,IMO-AnswerBench [Vendor report: moonshot_kimi_k2_6_card],imo-answerbench,IMO-AnswerBench,name_only_not_verified_protocol
+104,DocVQA [Vendor report: mistral_small_3_1_model_card],docvqa,DocVQA,name_only_not_verified_protocol
+115,MMMU-Pro [Vendor report: moonshot_kimi_k2_6_card],mmmu-pro,MMMU-Pro,name_only_not_verified_protocol
+119,MMMU-Pro [Vendor report: qwen35],mmmu-pro,MMMU-Pro,name_only_not_verified_protocol
+121,MBPP [Vendor report: mistral_small_3_1_model_card],mbpp,MBPP,name_only_not_verified_protocol
+122,BrowseComp [Vendor report: moonshot_kimi_k2_6_card],browsecomp,BrowseComp,name_only_not_verified_protocol
+125,HumanEval [Vendor report: mistral_small_3_1_model_card],humaneval,HumanEval,name_only_not_verified_protocol
+129,MMMU [Vendor report: qwen35],mmmu,MMMU,name_only_not_verified_protocol
+136,SWE-bench Multilingual [Vendor report: moonshot_kimi_k2_6_card],swe-bench multilingual,SWE-Bench Multilingual,name_only_not_verified_protocol
+137,MMLU-ProX [Vendor report: qwen35],mmlu-prox,MMLU-ProX,name_only_not_verified_protocol
+141,MMMU-Pro [Vendor report: qwen36_35b],mmmu-pro,MMMU-Pro,name_only_not_verified_protocol
+147,AI2D [Vendor report: mistral_small_3_1_model_card],ai2d,AI2D,name_only_not_verified_protocol
+149,GPQA [Vendor report: qwen35],gpqa,GPQA,name_only_not_verified_protocol
+152,MMLU-Pro [Vendor report: qwen35],mmlu-pro,MMLU-Pro,name_only_not_verified_protocol
+153,MMMLU [Vendor report: qwen35],mmmlu,MMMLU,name_only_not_verified_protocol
+154,AIME 2026 [Vendor report: glm51],aime 2026,AIME 2026,name_only_not_verified_protocol
+155,MMMU [Vendor report: qwen36_35b],mmmu,MMMU,name_only_not_verified_protocol
+157,GSM8k [Vendor report: kimi_k2],gsm8k,GSM8K,name_only_not_verified_protocol
+158,MMLU-Pro [Vendor report: qwen36_35b],mmlu-pro,MMLU-Pro,name_only_not_verified_protocol
+162,MMLU [Vendor report: kimi_k2],mmlu,MMLU,name_only_not_verified_protocol
+165,MMLU-Redux [Vendor report: qwen35],mmlu-redux,MMLU-Redux,name_only_not_verified_protocol
+166,GPQA [Vendor report: qwen36_35b],gpqa,GPQA,name_only_not_verified_protocol
+170,AIME 2026 [Vendor report: moonshot_kimi_k2_6_card],aime 2026,AIME 2026,name_only_not_verified_protocol
+180,MMLU-Redux [Vendor report: qwen36_35b],mmlu-redux,MMLU-Redux,name_only_not_verified_protocol

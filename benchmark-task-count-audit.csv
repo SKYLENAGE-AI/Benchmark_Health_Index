@@ -1,0 +1,239 @@
+﻿快照,名次,评测名称,实际评分行,题量状态,数量,单位,适用范围,出处
+run-job-20261209T113148-08904,1,Humanity's Last Exam (CompassAcademic; 2026-03-09),Humanity's Last Exam (CompassAcademic; 2026-03-09),尚无对应题量,,,,
+run-job-20261209T113148-08904,2,Terminal-Bench 4.0,Terminal-Bench 4.0 [Vendor report: anthropic_claude_haiku_5_5],已有题量记录（见适用范围）,66,tasks,"Terminal-Bench 4.0 task set (8 tasks removed from 3.0 for saturation, refusals, public solutions and platform compatibility)",https://www.tbench.ai/news/terminal-bench-4-0
+run-job-20261209T113148-08904,3,FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),已复核：公开题库参考,41,problems,公布的 v2 Tier 4 私有题库为 41 题（43 题中 2 题公开）；这是题库规模，不保证每条历史运行都评了 41 题。,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+run-job-20261209T113148-08904,4,Terminal-Bench 4.1,Terminal-Bench 4.1,已有题量记录（见适用范围）,66,tasks,Terminal-Bench 4.1 full dataset (tasks added or removed: none vs 4.0),https://huggingface.co/datasets/harborframework/terminal-bench
+run-job-20261209T113148-08904,5,Spec2Repo (SkyEval; Index 1.0),Spec2Repo (SkyEval; Index 1.0),已有题量记录（见适用范围）,50,tasks,官方分项记录对应的完整评测集，不代表每个模型的有效题数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD_V2
+run-job-20261209T113148-08904,6,GeneBench Pro,GeneBench Pro [Vendor report: openai_gpt_5_6],已有题量记录（见适用范围）,129,questions,GeneBench-Pro 完整题集 129 题；公开可浏览的仅 10 题，另有提交第三方评测的 50 题子集。,https://openai.com/index/introducing-genebench-pro/
+run-job-20261209T113148-08904,7,NanoGPT,NanoGPT [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,8,ARC-AGI-3 (Standard),ARC-AGI-3 (Standard),已有题量记录（见适用范围）,24,games,"ARC-AGI-3 public game set (run counts use games, not one-off tasks); row qualifiers: (Standard)",https://arcprize.org/arc-agi/3
+run-job-20261209T113148-08904,9,Harvey-LAB-AA v1.1,Harvey-LAB-AA v1.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],已有题量记录（见适用范围）,120,tasks,"Harvey LAB-AA v1.1 使用的私有题集为 120 个任务，跨 24 个法律实务领域；与 Harvey 开源的 1,200+ 任务完整版不同。",https://artificialanalysis.ai/evaluations/harvey-lab-aa
+run-job-20261209T113148-08904,10,APEX-Agents,APEX-Agents [Vendor report: google_gemini_3_1_pro_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,11,SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),尚无对应题量,,,,
+run-job-20261209T113148-08904,12,WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),已有题量记录（见适用范围）,58,tasks,官方分项记录对应的完整评测集，不代表每个模型的有效题数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD_V2
+run-job-20261209T113148-08904,13,MiniF2F pass@1,MiniF2F pass@1 [Vendor report: nvidia_nemotron_3_nano_card],已有题量记录（见适用范围）,244,problems,官方测试集；另有 244 条验证集，不计入此数。,https://github.com/openai/miniF2F
+run-job-20261209T113148-08904,14,SimpleQA Verified (Epoch AI; task v1.2.0; mean score),SimpleQA Verified (Epoch AI; task v1.2.0; mean score),已复核：对应评分行,1000,questions,Epoch AI 所使用的 SimpleQA Verified 题集，不是最初的 OpenAI SimpleQA。,https://epoch.ai/benchmarks/simple-qa-verified
+run-job-20261209T113148-08904,15,Terminal Bench S (SkyEval; Index 1.0),Terminal Bench S (SkyEval; Index 1.0),已有题量记录（见适用范围）,50,tasks,官方分项记录对应的完整评测集，不代表每个模型的有效题数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD_V2
+run-job-20261209T113148-08904,16,FrontierCode (Diamond),FrontierCode (Diamond),已复核：对应评分行,132,tasks,当前成绩来自 FrontierCode 2.0 全量主榜；内部行名中的 Diamond 是旧标签，2.0 已取消 Diamond 子集。,https://cognition.com/frontiercode
+run-job-20261209T113148-08904,17,ProgramBench (Resolved; mini-SWE-agent),ProgramBench (Resolved; mini-SWE-agent),已有题量记录（见适用范围）,200,tasks,ProgramBench full set (Resolved and Almost are two aggregate metrics over the same 200 instances); row qualifiers: (Resolved; mini-SWE-agent),https://programbench.com/
+run-job-20261209T113148-08904,18,SWE-sweep,SWE-sweep [Vendor report: google_gemini_4_carbon_card],已有题量记录（见适用范围）,100,tasks,作者论文最终测试集；不同运行框架和报告可能抽样。,https://arxiv.org/html/2611.35250v1
+run-job-20261209T113148-08904,19,Harvey's Legal Agent Benchmark,Harvey's Legal Agent Benchmark [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,20,Terminal-Bench 3.0,Terminal-Bench 3.0 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,74,tasks,Terminal-Bench 3.0 first release (74 tasks; NOT the 66-task 4.x set),https://www.tbench.ai/news/terminal-bench-3-0
+run-job-20261209T113148-08904,21,FrontierCode-AA 2.0,FrontierCode-AA 2.0,已有题量记录（见适用范围）,132,tasks,FrontierCode-AA 2.0 全量任务集（与 Cognition FrontierCode 2.0 相同的 132 道任务，题目未公开）,https://artificialanalysis.ai/methodology/coding-agents-benchmarking
+run-job-20261209T113148-08904,22,HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),已复核：公开题库参考,4428,problems,Omni-MATH 作者公开的总体题库；并未据此确认 HELM 评分行用到的子集数量。,https://arxiv.org/abs/2410.07985
+run-job-20261209T113148-08904,23,Terminal-Bench (hard subset),Terminal-Bench (hard subset) [Vendor report: nvidia_nemotron_3_nano_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,24,BeyondHLE (SkyEval; Index 1.0),BeyondHLE (SkyEval; Index 1.0),已有题量记录（见适用范围）,200,tasks,官方分项记录对应的完整评测集，不代表每个模型的有效题数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD_V2
+run-job-20261209T113148-08904,25,CritPt,CritPt [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,71,research challenges,官方挑战总数；另含 190 个评分节点，不是 190 道题。,https://critpt.com/benchmark-coverage.html
+run-job-20261209T113148-08904,26,FrontierCode 1.1,FrontierCode 1.1,已有题量记录（见适用范围）,100,tasks,FrontierCode 1.1 Main split,https://cognition.com/frontiercode
+run-job-20261209T113148-08904,27,BabyVision,BabyVision [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,388,tasks,BabyVision 官方公开题集（数据集仅一个 train 划分，全部 388 条）；不代表任何厂商实际运行题数。,https://huggingface.co/datasets/UnipatAI/BabyVision
+run-job-20261209T113148-08904,28,SWE-bench (OpenHands),SWE-bench (OpenHands) [Vendor report: nvidia_nemotron_3_nano_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,29,RoboDojo Sim,RoboDojo Sim [Vendor report: anthropic_claude_fable_5_2],尚无对应题量,,,,
+run-job-20261209T113148-08904,30,MRCR v2 8 needle 128k (average),MRCR v2 8 needle 128k (average) [Vendor report: google_gemma_4_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,31,KernelGen 1P,KernelGen 1P [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,32,gdp.pdf,gdp.pdf [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,33,LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),尚无对应题量,,,,
+run-job-20261209T113148-08904,34,CurlingArena (SkyEval; 20260905),CurlingArena (SkyEval; 20260905),已有题量记录（见适用范围）,30,scenarios,SkyEval 20260905 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/CurlingArena/base
+run-job-20261209T113148-08904,35,SWE-Marathon,SWE-Marathon [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,20,tasks,SWE-Marathon 原始发布 v1（论文所报告的 20 道长程任务）,https://arxiv.org/abs/2606.07682
+run-job-20261209T113148-08904,36,FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),已复核：公开题库参考,295,problems,295 是 v2 Tiers 1–3 整套题库（含 10 道公开题）；不能当成这条私有榜成绩的固定运行题数。,https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2
+run-job-20261209T113148-08904,37,TauBench V2 (Telecom),TauBench V2 (Telecom) [Vendor report: nvidia_nemotron_3_nano_card],已有题量记录（见适用范围）,114,tasks,原论文默认 Telecom 域公开任务集；不同试次和报告抽样另计。,https://arxiv.org/html/2506.07982
+run-job-20261209T113148-08904,38,Internal Data Science Tasks,Internal Data Science Tasks [Vendor report: latest_openai_gpt-6-astra],尚无对应题量,,,,
+run-job-20261209T113148-08904,39,AutomationBench (Zapier; private set; Score),AutomationBench (Zapier; private set; Score) [Vendor report: verified-automationbench-zapier-657],已有题量记录（见适用范围）,657,tasks,这组 Zapier 私有榜单报告所用的 657 项任务，不是公开集或后续版本。,https://zapier.com/benchmarks/gemini-argon-4-report
+run-job-20261209T113148-08904,40,BeyondHLE-Expert (SkyEval; 20260803),BeyondHLE-Expert (SkyEval; 20260803),已有题量记录（见适用范围）,1024,questions,SkyEval 20260803 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/BeyondHLEExpert/base
+run-job-20261209T113148-08904,41,Terminal-Bench-AA 4.1,Terminal-Bench-AA 4.1,已有题量记录（见适用范围）,66,tasks,Terminal-Bench 4.1 full dataset (tasks added or removed: none vs 4.0),https://huggingface.co/datasets/harborframework/terminal-bench
+run-job-20261209T113148-08904,42,"SWE-bench Verified official harness submission (percent resolved, report-best run per model)","SWE-bench Verified official harness submission (percent resolved, report-best run per model)",已有题量记录（见适用范围）,500,tasks,"SWE-bench Verified (human-validated subset of the 2,294-instance SWE-bench test split); row qualifiers: official harness submission (percent resolved, report-best run per model)",https://www.swebench.com/verified.html
+run-job-20261209T113148-08904,43,Arena Hard,Arena Hard [Vendor report: microsoft_phi_4_mini_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,44,BigBench Extra Hard,BigBench Extra Hard [Vendor report: google_gemma_4_card],已有题量记录（见适用范围）,4520,items,官方完整集；mini 版本为 460 条，不代表任何厂商报告实跑数。,https://github.com/google-deepmind/bbeh
+run-job-20261209T113148-08904,45,Remote Labor Index (RLI),Remote Labor Index (RLI) [Vendor report: anthropic_claude_fable_5_2],已有题量记录（见适用范围）,230,projects,RLI 用于排行榜量化评测的私有集（240 个项目中 230 个私有、10 个公开仅作定性分析）,https://scale.com/leaderboard/rli
+run-job-20261209T113148-08904,46,Scale AI Multi Challenge,Scale AI Multi Challenge [Vendor report: nvidia_nemotron_3_nano_card],已复核：公开题库参考,273,conversations,Scale AI 原论文报告 273 段测试对话；不是对话轮数，也不是厂商运行次数。,https://arxiv.org/html/2501.17399v1
+run-job-20261209T113148-08904,47,MedXPertQA MM,MedXPertQA MM [Vendor report: google_gemma_4_card],已有题量记录（见适用范围）,2000,questions,"MedXpertQA 的多模态子集（MM）共 2,000 题；文本版（Text）是另一套题，两者题数不同。",https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA
+run-job-20261209T113148-08904,48,BFCL v4 (Overall; FC),BFCL v4 (Overall; FC),尚无对应题量,,,,
+run-job-20261209T113148-08904,49,SpreadsheetBench 2,SpreadsheetBench 2 [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,321,tasks,SpreadsheetBench 2 原始全集（2026-06 发布，含 24 道数据可视化任务；后续 Verified 版已缩减为 247 道并新增评分程序，二者不是同一集合）,https://arxiv.org/abs/2606.29955
+run-job-20261209T113148-08904,50,"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)","HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",已有题量记录（见适用范围）,448,questions,GPQA Main 标准题集；不代表 HELM 当期实际抽取的题数。,https://arxiv.org/abs/2311.12022
+run-job-20261209T113148-08904,51,Internal Design Tasks,Internal Design Tasks [Vendor report: latest_openai_gpt-6-astra],尚无对应题量,,,,
+run-job-20261209T113148-08904,52,DeepSWE,DeepSWE,已复核：对应评分行,113,tasks,DeepSWE v1.1 官方榜单任务集；各模型的运行次数不计入题量。,https://deepswe.datacurve.ai/blog/deepswe-v1-1
+run-job-20261209T113148-08904,53,MLS-Bench-Lite,MLS-Bench-Lite [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,54,GPQA Main (5-shot CoT),GPQA Main (5-shot CoT) [Vendor report: mistral_small_3_1_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,55,ExploitGym,ExploitGym [Vendor report: google_gemini_4_carbon_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,56,Tau2 (average over 3),Tau2 (average over 3) [Vendor report: google_gemma_4_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,57,CursorBench 4.0,CursorBench 4.0 [Vendor report: anthropic_claude_opus_5_5],尚无对应题量,,,,
+run-job-20261209T113148-08904,58,FACTS Parametric (EM),FACTS Parametric (EM) [Vendor report: deepseek_v4_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,59,τ³-Banking,τ³-Banking [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,60,TauBench V2 (Airline),TauBench V2 (Airline) [Vendor report: nvidia_nemotron_3_nano_card],已有题量记录（见适用范围）,50,tasks,τ-bench V2 航空（Airline）域的 50 道冻结任务；行为航空单域,https://github.com/sierra-research/tau2-bench
+run-job-20261209T113148-08904,61,ExploitBench,ExploitBench [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,62,VLMBench (SkyEval; Index 1.0),VLMBench (SkyEval; Index 1.0),已有题量记录（见适用范围）,200,tasks,官方分项记录对应的完整评测集，不代表每个模型的有效题数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD_V2
+run-job-20261209T113148-08904,63,Legal Research Bench,Legal Research Bench [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,413,questions,Legal Research Bench 数据集共 413 道专家撰写并经同行评审的题；公开样本仅 5 题，不代表实跑数。,https://www.vals.ai/benchmarks/legal_research
+run-job-20261209T113148-08904,64,SWE Marathon 1.1,SWE Marathon 1.1 [Vendor report: latest_hf_moonshotai_kimi-k3.1-pro],已有题量记录（见适用范围）,20,tasks,SWE-Marathon v1.1（20 道多小时级任务）,https://www.swe-marathon.org/
+run-job-20261209T113148-08904,65,Toolathlon,Toolathlon [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,108,tasks,"Toolathlon baseline task set (Toolathlon Verified is a different, unregistered set)",https://huggingface.co/datasets/hkust-nlp/Toolathlon-Trajectories
+run-job-20261209T113148-08904,66,ARC-AGI-2 (ARC Prize Verified),ARC-AGI-2 (ARC Prize Verified) [Vendor report: google_gemini_3_1_pro_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,67,WorldVQA ForceAnswer,WorldVQA ForceAnswer [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,68,MultiLoKo (EM),MultiLoKo (EM) [Vendor report: deepseek_v4_model_card],其他规模（不能当总题数）,500,questions per language,MultiLoKo 主分区每种语言 500 题（另有英译与其他语言译英的翻译分区）；不是总题数。,https://huggingface.co/datasets/facebook/multiloko
+run-job-20261209T113148-08904,69,JobBench,JobBench [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,65,tasks,JobBench 主集（main，排行榜所用 65 道，各题等权）；另有一套 63 道的 easy 简集不计入,https://github.com/Job-Bench/job-bench-eval
+run-job-20261209T113148-08904,70,BBEH (EM) (1-shot),BBEH (EM) (1-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,4520,items,官方完整集；mini 版本为 460 条，不代表任何厂商报告实跑数。,https://github.com/google-deepmind/bbeh
+run-job-20261209T113148-08904,71,Code Arena (WebDev)(no limited),Code Arena (WebDev)(no limited),尚无对应题量,,,,
+run-job-20261209T113148-08904,72,SimpleQA (TotalAcc),SimpleQA (TotalAcc) [Vendor report: mistral_small_3_1_model_card],已有题量记录（见适用范围）,4326,questions,OpenAI 原版公开题集总量；不是 SimpleQA Verified。,https://openai.com/index/introducing-simpleqa/
+run-job-20261209T113148-08904,73,PostTrainBench Lite,PostTrainBench Lite [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,74,MMMU-Pro,MMMU-Pro [Vendor report: google_gemma_4_card],已有题量记录（见适用范围）,1730,questions,"发布方数据集标准 4 选项、标准 10 选项及纯视觉配置各有 1,730 题；不代表厂商实跑数量。",https://huggingface.co/datasets/MMMU/MMMU_Pro
+run-job-20261209T113148-08904,75,PostTrainBench,PostTrainBench [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,76,HLE-Full,HLE-Full [Vendor report: latest_hf_moonshotai_kimi-k3.1-pro],已复核：公开题库参考,2500,questions,"模型卡注明 HLE-Full 全集 2,500 题；带 * 的成绩实际只跑纯文本子集，不能都算作 2,500 题。",https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md
+run-job-20261209T113148-08904,77,LMArena(no limited),LMArena(no limited),尚无对应题量,,,,
+run-job-20261209T113148-08904,78,LongBench v2,LongBench v2 [Vendor report: mistral_small_3_1_model_card],已有题量记录（见适用范围）,503,questions,LongBench v2 官方全套多选题。,https://longbench2.github.io/
+run-job-20261209T113148-08904,79,Internal Database Migration Tasks,Internal Database Migration Tasks [Vendor report: latest_openai_gpt-6-astra],尚无对应题量,,,,
+run-job-20261209T113148-08904,80,SciCode,SciCode [Vendor report: google_gemini_3_1_pro_card],已有题量记录（见适用范围）,80,main problems,SciCode 主问题全集（拆分为 338 个子问题，子问题通过率另行统计）,https://scicode-bench.github.io/
+run-job-20261209T113148-08904,81,MATH,MATH [Vendor report: meta_llama_4_base_card],已有题量记录（见适用范围）,5000,problems,原版完整测试集，不是 MATH-500。,https://github.com/hendrycks/math
+run-job-20261209T113148-08904,82,LiveCodeBench (v6) (CompassAcademic; 2026-03-09),LiveCodeBench (v6) (CompassAcademic; 2026-03-09),尚无对应题量,,,,
+run-job-20261209T113148-08904,83,Terminal-Bench-Science 0.1,Terminal-Bench-Science 0.1 [Vendor report: anthropic_claude_fable_5_2],已有题量记录（见适用范围）,70,tasks,Terminal-Bench-Science 0.1 research-workflow set,https://www.tbench.ai/news/terminal-bench-science-0-1
+run-job-20261209T113148-08904,84,HLE-Diamond,HLE-Diamond [Vendor report: verified-hle-diamond-aa],已复核：对应评分行,1000,questions,"Artificial Analysis 的 HLE-Diamond 评分题集，含 272 道原题带图的问题；不是 2,500 道的 HLE 全集。",https://artificialanalysis.ai/evaluations/hle-diamond
+run-job-20261209T113148-08904,85,AutomationBench 1.0.6,AutomationBench 1.0.6 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],尚无对应题量,,,,
+run-job-20261209T113148-08904,86,Blueprint-Bench 2 (Similarity score),Blueprint-Bench 2 (Similarity score) [Vendor report: google_gemini_4_carbon_card],已有题量记录（见适用范围）,50,apartments,每个智能体顺序处理 50 套公寓，每套约 20 张室内照片；是公寓数，不是单张照片或单道题数。,https://andonlabs.com/evals/blueprint-bench-2
+run-job-20261209T113148-08904,87,GPQA Diamond (CompassAcademic; 2026-03-09),GPQA Diamond (CompassAcademic; 2026-03-09),已复核：公开题库参考,198,questions,官方 Diamond 子集为 198 题；司南重复运行四次，不是 792 道不同的题。,https://arxiv.org/abs/2311.12022
+run-job-20261209T113148-08904,88,Terminal-Bench 2.0,Terminal-Bench 2.0 [Vendor report: qwen_blog_qwen3.6],已有题量记录（见适用范围）,89,tasks,"Terminal-Bench 2.0 (each task has its own container environment, reference solution and outcome-based tests)",https://arxiv.org/abs/2601.11868
+run-job-20261209T113148-08904,89,HalluFact (SkyEval; 20260417),HalluFact (SkyEval; 20260417),已有题量记录（见适用范围）,400,items,SkyEval 20260417 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/HalluFact/base
+run-job-20261209T113148-08904,90,NL2Repo-Bench,NL2Repo-Bench [Vendor report: qwen_3_8_max_model_card],已有题量记录（见适用范围）,104,tasks,NL2RepoBench 官方仓库的任务全集（每道任务自带测试环境）,https://github.com/multimodal-art-projection/NL2RepoBench
+run-job-20261209T113148-08904,91,SWE-Atlas,SWE-Atlas,已有题量记录（见适用范围）,124,tasks,SWE-Atlas QnA (AA) leaderboard row,https://artificialanalysis.ai/methodology/coding-agents-benchmarking
+run-job-20261209T113148-08904,92,FrontierCode,FrontierCode [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],已查来源，未确认题量,,,同一发布页同时提到 FrontierCode 和单列的 FrontierCode 1.1 Main；本行叫 FrontierCode，不能直接沿用 1.1 的 100 道或 2.0 的 132 道。,https://openai.com/index/introducing-gpt-6-sol-and-luna
+run-job-20261209T113148-08904,93,ZeroBench-main (with tools) (Pass@5),ZeroBench-main (with tools) (Pass@5) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,100,questions,"ZeroBench main questions (the subquestions split is registered separately); row qualifiers: (Pass@5), (with tools)",https://arxiv.org/html/2502.09696v2
+run-job-20261209T113148-08904,94,Big Finance Bench,Big Finance Bench [Vendor report: openai_gpt_5_6],已有题量记录（见适用范围）,928,questions,BigFinanceBench 完整题集 928 道专家撰写题目；公开释放的是 50 道分层子集。,https://bigfinancebench.com/
+run-job-20261209T113148-08904,95,QwenQoderBench,QwenQoderBench [Vendor report: qwen_3_8_max_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,96,OSWorld 2.0,OSWorld 2.0 [Vendor report: latest_hf_minimaxai_minimax-m3.1-flash],已有题量记录（见适用范围）,108,tasks,OSWorld 2.0 全量任务集（2026 年发布的 108 道长程电脑使用工作流，覆盖 7 个职业领域 21 个子类）,https://arxiv.org/abs/2606.29537
+run-job-20261209T113148-08904,97,FrontierMath Tier 4 (v2.1) (Epoch AI; task v2.1.0; mean score),FrontierMath Tier 4 (v2.1) (Epoch AI; task v2.1.0; mean score),已查来源，未确认题量,,,官方页面给出了 v2 数量，但未单列此处 v2.1.0 的私有题量，暂不沿用。,https://epoch.ai/benchmarks/frontiermath-tier-4-v2
+run-job-20261209T113148-08904,98,GraphWalks BFS 1mil f1,GraphWalks BFS 1mil f1 [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,99,MATH-Vision,MATH-Vision [Vendor report: google_gemma_4_card],已有题量记录（见适用范围）,3040,problems,论文所述完整数据集，不是 mini 子集。,https://arxiv.org/abs/2402.14804
+run-job-20261209T113148-08904,100,"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)","HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",已有题量记录（见适用范围）,12032,questions,MMLU-Pro 公开标准测试集；不代表第三方报告实际运行题数。,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+run-job-20261209T113148-08904,101,Arena-Hard-V2 (Average),Arena-Hard-V2 (Average) [Vendor report: nvidia_nemotron_3_nano_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,102,LifeSciBench,LifeSciBench [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,103,NL2Repo,NL2Repo [Vendor report: zhipu_glm_5_3_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,104,CC-OCR V2 (SkyEval; 20260508),CC-OCR V2 (SkyEval; 20260508),已有题量记录（见适用范围）,7093,items,SkyEval 20260508 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/CCOCRV2/base
+run-job-20261209T113148-08904,105,Vision Arena(no limited),Vision Arena(no limited),尚无对应题量,,,,
+run-job-20261209T113148-08904,106,法律实务 (SkyEval; 20260423),法律实务 (SkyEval; 20260423),已有题量记录（见适用范围）,850,questions,SkyEval 20260423 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/Plaw/base
+run-job-20261209T113148-08904,107,Multilingual MMLU (5-shot),Multilingual MMLU (5-shot) [Vendor report: microsoft_phi_4_mini_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,108,Real-world tool use Toolathlon Verified (Pass@1),Real-world tool use Toolathlon Verified (Pass@1) [Vendor report: latest_hf_qwen_qwen3.8-flash-next],尚无对应题量,,,,
+run-job-20261209T113148-08904,109,TydiQA,TydiQA [Vendor report: meta_llama_4_base_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,110,MCPMark,MCPMark [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,127,tasks,MCPMark 标准任务集（当前为 127 道），不含每服务 10 道的 easy 子集,https://arxiv.org/abs/2509.24002
+run-job-20261209T113148-08904,111,FrontierCode 2.0,FrontierCode 2.0 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],已有题量记录（见适用范围）,132,tasks,FrontierCode 2.0 全量任务集,https://cognition.com/frontiercode
+run-job-20261209T113148-08904,112,SaaS-Bench,SaaS-Bench [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,106,instances,作者项目当前发布的任务实例总数；不同轨道或报告实跑数可不同。,https://github.com/UniPat-AI/SaaS-Bench
+run-job-20261209T113148-08904,113,Mathvista,Mathvista [Vendor report: mistral_small_3_1_model_card],已有题量记录（见适用范围）,1000,questions,"MathVista 的 testmini 子集（1000 题）；论文完整集为 6,141 题。",https://mathvista.github.io/
+run-job-20261209T113148-08904,114,Finance Agent v2,Finance Agent v2 [Vendor report: verified-vals-finance-agent-v2],已有题量记录（见适用范围）,450,questions,Finance Agent v2 的私有 Test 划分 450 题；与 Finance Agent v1.1（337 题测试集）不是同一版本，不可混算。,https://www.vals.ai/benchmarks/finance-agent-v2
+run-job-20261209T113148-08904,115,TauBench V2 (Retail),TauBench V2 (Retail) [Vendor report: nvidia_nemotron_3_nano_card],已有题量记录（见适用范围）,50,tasks,τ-bench V2 零售（Retail）域的 50 道冻结任务；行为零售单域,https://github.com/sierra-research/tau2-bench
+run-job-20261209T113148-08904,116,RSI Index,RSI Index [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,117,FrontierSWE 2,FrontierSWE 2 [Vendor report: anthropic_claude_fable_5_2],已有题量记录（见适用范围）,34,tasks,FrontierSWE v2 (21 new tasks added to the v1 set),https://www.frontierswe.com/blog/v2
+run-job-20261209T113148-08904,118,MMMU,MMMU [Vendor report: mistral_small_3_1_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,119,BenchCAD 2.1 Core,BenchCAD 2.1 Core [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],已有题量记录（见适用范围）,100,cases,BenchCAD 2.1 Core 的 100 个不公开用例（六个任务，按任务数分别为 6/11/18/28/25/12）；不是公开集规模。,https://benchcad.com/blog/benchcad-2-1
+run-job-20261209T113148-08904,120,DeepSearchQA (accuracy),DeepSearchQA (accuracy) [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,900,prompts,DeepSearchQA 全量 900 道提示词,https://arxiv.org/abs/2601.20975
+run-job-20261209T113148-08904,121,LiveCodeBench (official; 2023-05-01 to 2025-05-01),LiveCodeBench (official; 2023-05-01 to 2025-05-01),已有题量记录（见适用范围）,1055,problems,LiveCodeBench release_v6（2023-05 至 2025-04 发布的全部问题）,https://github.com/LiveCodeBench/LiveCodeBench
+run-job-20261209T113148-08904,122,复杂指令遵循 (SkyEval; 20260417),复杂指令遵循 (SkyEval; 20260417),已有题量记录（见适用范围）,202,questions,SkyEval 20260417 榜单定义的评测集,https://skyeval.com/api/v1/sla/nlr/leaderboard/Complex_Instruction/base
+run-job-20261209T113148-08904,123,AIME 2025 (CompassAcademic; 2026-03-09),AIME 2025 (CompassAcademic; 2026-03-09),已复核：公开题库参考,30,problems,司南发布的 AIME2025 数据集有两卷，各 15 题；榜单重复运行 32 次不计入题量。,https://huggingface.co/datasets/opencompass/AIME2025
+run-job-20261209T113148-08904,124,MKA (Climb WSR accuracy),MKA (Climb WSR accuracy) [Vendor report: latest_gemini_gemini-4-hydrogen],尚无对应题量,,,,
+run-job-20261209T113148-08904,125,MCP Atlas,MCP Atlas [Vendor report: google_gemini_3_1_pro_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,126,LiveCodeBench (v6 2025-08-2025-05),LiveCodeBench (v6 2025-08-2025-05) [Vendor report: nvidia_nemotron_3_nano_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,127,SWE-bench Pro (Public) (Single attempt),SWE-bench Pro (Public) (Single attempt) [Vendor report: google_gemini_3_1_pro_card],已有题量记录（见适用范围）,731,instances,SWE-Bench Pro 公开集（731 道，来自 11 个公开开源仓库）；行为 Public 子集且单次尝试,https://scale.com/blog/swe-bench-pro
+run-job-20261209T113148-08904,128,OfficeQA Pro,OfficeQA Pro [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,133,questions,OfficeQA Pro 子集共 133 题；完整集 OfficeQA Full 为 246 题（Pro + 113 道较易题），Pro V2 是另一个 90 题数据集。,https://github.com/databricks/officeqa
+run-job-20261209T113148-08904,129,AutomationBench-AA,AutomationBench-AA [Vendor report: latest_gemini_gemini-4-hydrogen],尚无对应题量,,,,
+run-job-20261209T113148-08904,130,RiemannBench,RiemannBench [Vendor report: google_gemini_4_carbon_card],已有题量记录（见适用范围）,25,problems,论文披露的私有评测集总量。,https://arxiv.org/html/2604.06802v3
+run-job-20261209T113148-08904,131,IFBench,IFBench [Vendor report: minimax_m2_5_model_card],已有题量记录（见适用范围）,300,prompts,AllenAI 发布的 IFBench_test 文件；不是指令约束类型数。,https://huggingface.co/datasets/allenai/IFBench_test
+run-job-20261209T113148-08904,132,OJBench (python),OJBench (python) [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,232,problems,原论文完整题集；Python 是运行语言，不能据此确认报告是否抽样。,https://github.com/He-Ren/OJBench
+run-job-20261209T113148-08904,133,Humanity's Last Exam w/ tool,Humanity's Last Exam w/ tool [Vendor report: qwen_blog_qwen3.6],已有题量记录（见适用范围）,2500,questions,原版 HLE 的公开完整题集；不含私有保留集，不是 Rolling 或 Diamond，也不代表厂商实跑数。,https://lastexam.ai/
+run-job-20261209T113148-08904,134,Agents' Last Exam v1.1 (Score),Agents' Last Exam v1.1 (Score) [Vendor report: google_gemini_4_carbon_card],已有题量记录（见适用范围）,122,tasks,ALE v1.1 活跃任务集（122 道；原始 v1 经退役 30 道后），行为 v1.1 的 Score 口径,https://github.com/rdi-berkeley/agents-last-exam/blob/main/docs/releases/v1.1.md
+run-job-20261209T113148-08904,135,PerceptionBench,PerceptionBench [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,3000,questions,"PerceptionBench 公开发布的 3,000 题（十个原子感知类别，能力均衡并分难度）；内部候选池另行构造。",https://huggingface.co/datasets/moonshotai/PerceptionBench
+run-job-20261209T113148-08904,136,Winogrande (5-shot),Winogrande (5-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,1267,questions,WinoGrande XL 标准验证集，不是隐藏测试集；不代表报告实跑数。,https://huggingface.co/datasets/allenai/winogrande
+run-job-20261209T113148-08904,137,MCP Atlas (Public Set),MCP Atlas (Public Set) [Vendor report: latest_hf_zai-org_glm-5.1],已有题量记录（见适用范围）,500,tasks,"MCP Atlas 公开集（公共排行榜所用 500 道；私有另有 500 道，总分 1,000 道）",https://scale.com/leaderboard/mcp_atlas
+run-job-20261209T113148-08904,138,SuperGPQA (EM) (5-shot),SuperGPQA (EM) (5-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,26529,questions,作者发布的完整公开题集；厂商抽样或语种范围另计。,https://huggingface.co/datasets/m-a-p/SuperGPQA
+run-job-20261209T113148-08904,139,"BigBench Hard (0-shot, CoT)","BigBench Hard (0-shot, CoT) [Vendor report: microsoft_phi_4_mini_card]",其他规模（不能当总题数）,23,task types,原版包含 23 项任务类型，不是 23 道题；报告的抽样题数另计。,https://github.com/suzgunmirac/BIG-Bench-Hard
+run-job-20261209T113148-08904,140,Chartography (no tools),Chartography (no tools) [Vendor report: verified-chartography-surge-no-tools],尚无对应题量,,,,
+run-job-20261209T113148-08904,141,DeepSWE 1.1,DeepSWE 1.1 [Vendor report: latest_gemini_gemini-4-argon],已有题量记录（见适用范围）,113,tasks,DeepSWE v1.1 full set,https://deepswe.datacurve.ai/
+run-job-20261209T113148-08904,142,SkillsBench,SkillsBench [Vendor report: qwen_3_8_max_model_card],已有题量记录（见适用范围）,87,tasks,SkillsBench v1.1 的 87 道任务（8 个专业领域；tasks-extra/ 不计入默认题集）,https://github.com/benchflow-ai/skillsbench
+run-job-20261209T113148-08904,143,MKA (Climb WSR),MKA (Climb WSR) [Vendor report: latest_gemini_gemini-4-neon],尚无对应题量,,,,
+run-job-20261209T113148-08904,144,"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)","SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",已有题量记录（见适用范围）,300,tasks,SWE-bench Multilingual 全量 300 道任务；行为官方 harness 提交（percent resolved，取各模型报告中最好的一次运行）,https://www.swebench.com/multilingual.html
+run-job-20261209T113148-08904,145,WANDR (relaxed score),WANDR (relaxed score) [Vendor report: anthropic_claude_fable_5_2],已有题量记录（见适用范围）,500,tasks,WANDR 全量 500 道数据收集任务,https://arxiv.org/abs/2608.14747
+run-job-20261209T113148-08904,146,"GraphWalks (256k to 1M, BFS (F1))","GraphWalks (256k to 1M, BFS (F1)) [Vendor report: google_gemini_4_carbon_card]",已复核：对应评分行,200,problems,Carbon 方法页明确列出 256k–1M、按 BFS F1 评分的子集。,https://deepmind.google/models/evals-methodology/gemini-4-carbon
+run-job-20261209T113148-08904,147,QwenSWEBench,QwenSWEBench [Vendor report: qwen_3_8_max_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,148,AndroidBench,AndroidBench [Vendor report: qwen_3_8_max_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,149,FrontierSWE,FrontierSWE [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,150,LABBench 2,LABBench 2 [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,151,Kimi Code Bench 2.0,Kimi Code Bench 2.0 [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,152,OpenAI MRCR v2 8-needle 256K-512K,OpenAI MRCR v2 8-needle 256K-512K [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,153,ResearchRubrics,ResearchRubrics [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,154,Terminal-Bench 2.1,Terminal-Bench 2.1 [Vendor report: latest_hf_deepseek-ai_deepseek-v4-flash-0731],已有题量记录（见适用范围）,89,tasks,Terminal-Bench 2.1 = same 89 tasks as 2.0 with 28 of them revised,https://www.tbench.ai/news/terminal-bench-2-1
+run-job-20261209T113148-08904,155,TruthfulQA (MC2) (10-shot),TruthfulQA (MC2) (10-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,817,questions,原版 TruthfulQA 标准问题总量；不代表报告实跑数。,https://github.com/sylinrl/TruthfulQA
+run-job-20261209T113148-08904,156,MMLU-Pro (CompassAcademic; 2026-03-09),MMLU-Pro (CompassAcademic; 2026-03-09),已复核：公开题库参考,12032,questions,"发布方公开 test 分区 12,032 题，另有 70 道验证题；司南这条榜未单独列出实跑分母。",https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+run-job-20261209T113148-08904,157,SWE-bench Pro,SWE-bench Pro [Vendor report: latest_hf_zai-org_glm-5.1],已有题量记录（见适用范围）,1865,tasks,"SWE-Bench Pro 全部 1,865 道任务（731 公开 + 858 留出 + 276 商业私有）；行为未附加子集限定的结果",https://scale.com/blog/swe-bench-pro
+run-job-20261209T113148-08904,158,BigCodeBench (Pass@1) (3-shot),BigCodeBench (Pass@1) (3-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,1140,tasks,"BigCodeBench full set; row qualifiers: (3-shot), (Pass@1)",https://bigcode-bench.github.io/
+run-job-20261209T113148-08904,159,AA-LCR,AA-LCR [Vendor report: minimax_m2_5_model_card],已复核：公开题库参考,100,questions,Artificial Analysis 公布的 AA-LCR 题集包含 100 道长文档理解题；这是题库规模，不是各模型运行数。,https://artificialanalysis.ai/methodology/intelligence-benchmarking
+run-job-20261209T113148-08904,160,HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),已有题量记录（见适用范围）,1024,items,WildBench V2 原始评测集；不代表 HELM 运行时的抽样大小。,https://huggingface.co/spaces/allenai/WildBench
+run-job-20261209T113148-08904,161,CWE-bench,CWE-bench [Vendor report: google_gemini_4_carbon_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,162,HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),已有题量记录（见适用范围）,541,prompts,原始 IFEval 提示数；不代表 HELM 抽样大小。,https://arxiv.org/abs/2311.07911
+run-job-20261209T113148-08904,163,RULER 128K,RULER 128K [Vendor report: mistral_small_3_1_model_card],其他规模（不能当总题数）,13,task types,原版 RULER 的任务类型数；不是对应长度档的实际样本数。,https://github.com/NVIDIA/RULER
+run-job-20261209T113148-08904,164,CorpFin v2,CorpFin v2 [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,858,questions,CorpFin 私有 Test 划分 858 题（来自 43 份文档）；公共验证 20 题与私有验证 340 题不计入。,https://www.vals.ai/benchmarks/corp_fin_v2
+run-job-20261209T113148-08904,165,Terminal-Bench 2.0-Terminus,Terminal-Bench 2.0-Terminus [Vendor report: qwen_blog_qwen3.7],已有题量记录（见适用范围）,89,tasks,Terminal-Bench 2.0 任务集（89 道）；行为 Terminus 框架下的运行结果,https://www.tbench.ai/news/announcement-2-0
+run-job-20261209T113148-08904,166,CharXiv (RQ),CharXiv (RQ) [Vendor report: moonshot_kimi_k2_6_card],其他规模（不能当总题数）,1000,charts,"CharXiv 的 validation 划分共 1,000 张图表、5,000 道题；推理型题数别计，不能用图表数代替。",https://huggingface.co/datasets/princeton-nlp/CharXiv
+run-job-20261209T113148-08904,167,MBPP,MBPP [Vendor report: meta_llama_4_base_card],已有题量记录（见适用范围）,500,problems,MBPP 官方测试切分（task ID 11–510，共 500 道；不含 1–10 的 few-shot 示例、511–600 验证集与 601–974 训练集）,https://github.com/google-research/google-research/tree/master/mbpp
+run-job-20261209T113148-08904,168,CoWorkBench,CoWorkBench [Vendor report: qwen_3_8_max_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,169,OSWorld 2.1,OSWorld 2.1 [Vendor report: latest_hf_moonshotai_kimi-k3.1-pro],已复核：公开题库参考,108,tasks,官方 v2.1 发布清单锁定 108 个任务；它是全量规模，与 82 题离线子集不同，不等于厂商实跑数。,https://github.com/xlang-ai/OSWorld-V2/blob/main/benchmark_releases/osworld-v2.1.json
+run-job-20261209T113148-08904,170,HellaSwag (5-shot),HellaSwag (5-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,10042,questions,官方验证集；不表示报告必然使用全部样本。,https://huggingface.co/datasets/Rowan/hellaswag
+run-job-20261209T113148-08904,171,LVBench,LVBench [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,172,Mistral Multilingual Evals (East Asian),Mistral Multilingual Evals (East Asian) [Vendor report: mistral_small_3_1_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,173,OSWorld-Verified,OSWorld-Verified [Vendor report: moonshot_kimi_k2_6_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,174,Social IQA (5-shot),Social IQA (5-shot) [Vendor report: microsoft_phi_4_mini_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,175,Vals Index,Vals Index [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,176,WideSearch,WideSearch [Vendor report: qwen_3_8_max_model_card],已有题量记录（见适用范围）,200,questions,WideSearch 全量 200 道问题（英文 100、中文 100）,https://arxiv.org/abs/2508.07999
+run-job-20261209T113148-08904,177,ScreenSpot-Pro (no tools),ScreenSpot-Pro (no tools) [Vendor report: latest_openai_gpt-6-astra],已有题量记录（见适用范围）,1581,instances,"作者公开标注集，标准共 1,581 个界面定位实例；禁用工具是评分配置，不代表实跑数。",https://huggingface.co/datasets/likaixin/ScreenSpot-Pro
+run-job-20261209T113148-08904,178,GraphWalks BFS 256k f1,GraphWalks BFS 256k f1 [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,179,PaperBench,PaperBench [Vendor report: qwen_3_8_max_model_card],其他规模（不能当总题数）,20,papers,"PaperBench 复现对象为 20 篇 ICML 2024 Spotlight/Oral 论文；另有 8,316 条可独立评分的细则项，不是题目数。",https://openai.com/index/paperbench/
+run-job-20261209T113148-08904,180,BenchCAD,BenchCAD [Vendor report: latest_openai_gpt-6-astra],尚无对应题量,,,,
+run-job-20261209T113148-08904,181,BoolQ (2-shot),BoolQ (2-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,3270,questions,BoolQ 标准验证集；不是公开训练集或隐藏测试集。,https://huggingface.co/datasets/google/boolq
+run-job-20261209T113148-08904,182,"GSM8K (8-shot, CoT)","GSM8K (8-shot, CoT) [Vendor report: microsoft_phi_4_mini_card]",已有题量记录（见适用范围）,1319,problems,GSM8K 原版测试集；8-shot 是提示里的示例数，不是题量。,https://github.com/openai/grade-school-math
+run-job-20261209T113148-08904,183,ChartQA,ChartQA [Vendor report: mistral_small_3_1_model_card],已有题量记录（见适用范围）,2500,questions,"ChartQA 测试集 2,500 题；另有 1,920 题的验证集未计入。",https://huggingface.co/datasets/ahmed-masry/ChartQA
+run-job-20261209T113148-08904,184,CWE-Bench v2,CWE-Bench v2 [Vendor report: latest_gemini_gemini-4-neon],尚无对应题量,,,,
+run-job-20261209T113148-08904,185,OpenAI MRCR v2 8-needle 512K-1M,OpenAI MRCR v2 8-needle 512K-1M [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,186,IMO-AnswerBench,IMO-AnswerBench [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,400,problems,IMO-AnswerBench 完整集；与 IMO-ProofBench 分开。,https://arxiv.org/abs/2511.01846
+run-job-20261209T113148-08904,187,PIQA (5-shot),PIQA (5-shot) [Vendor report: microsoft_phi_4_mini_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,188,Search Arena(no limited),Search Arena(no limited),尚无对应题量,,,,
+run-job-20261209T113148-08904,189,Capture-the-Flag Challenges,Capture-the-Flag Challenges [Vendor report: openai_gpt_5_6],尚无对应题量,,,,
+run-job-20261209T113148-08904,190,DocVQA,DocVQA [Vendor report: mistral_small_3_1_model_card],已有题量记录（见适用范围）,5194,questions,"DocVQA 测试集约 5,000 题（另有约 5,300 题验证集）；论文称全数据集含 50,000 道问题，不代表报告实跑量。",https://huggingface.co/datasets/lmms-lab-encoder/DocVQA
+run-job-20261209T113148-08904,191,OpenBookQA (10-shot),OpenBookQA (10-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,500,questions,原版标准测试集。,https://github.com/allenai/OpenBookQA
+run-job-20261209T113148-08904,192,CWE-bench v1,CWE-bench v1 [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,193,LifeVal,LifeVal [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],其他规模（不能当总题数）,148,task categories,LifeVal 覆盖 148 个消费类任务类别；不是实际题数，具体题集规模未在公开页披露。,https://arxiv.org/abs/2611.06687
+run-job-20261209T113148-08904,194,IFEval (CompassAcademic; 2026-03-09),IFEval (CompassAcademic; 2026-03-09),已复核：公开题库参考,541,prompts,Google 发布的数据集有 541 条提示；每条可有多项指令，司南榜未单独列出实跑分母。,https://huggingface.co/datasets/google/IFEval
+run-job-20261209T113148-08904,195,Toolathlon Verified,Toolathlon Verified [Vendor report: zhipu_glm_5_3_model_card],已复核：公开题库参考,108,tasks,发布方 Toolathlon-Verified 最终版有 108 个任务目录，不计清单文件。原版也有 108 道，但不是同一版本。,https://github.com/hkust-nlp/Toolathlon/tree/9be8d8fe07a497b18ee61e3f2ae694e9797f39eb/tasks/finalpool
+run-job-20261209T113148-08904,196,Vals Index v2.2,Vals Index v2.2 [Vendor report: google_gemini_4_carbon_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,197,MathArena Apex (Pass@1),MathArena Apex (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],尚无对应题量,,,,
+run-job-20261209T113148-08904,198,LiveCodeBench (v6),LiveCodeBench (v6) [Vendor report: moonshot_kimi_k2_6_card],已有题量记录（见适用范围）,1055,problems,LiveCodeBench release_v6（2023-05 至 2025-04 发布的全部问题）,https://github.com/LiveCodeBench/LiveCodeBench
+run-job-20261209T113148-08904,199,Claw Eval (pass@3),Claw Eval (pass@3) [Vendor report: moonshot_kimi_k2_6_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,200,ARC Challenge (10-shot),ARC Challenge (10-shot) [Vendor report: microsoft_phi_4_mini_card],已有题量记录（见适用范围）,1172,questions,ARC-Challenge 测试集；不含 ARC-Easy。,https://huggingface.co/datasets/allenai/ai2_arc
+run-job-20261209T113148-08904,201,MMLU,MMLU [Vendor report: meta_llama_4_base_card],已有题量记录（见适用范围）,14042,questions,原版英文 MMLU 标准测试集。,https://huggingface.co/datasets/cais/mmlu
+run-job-20261209T113148-08904,202,CyberGym,CyberGym [Vendor report: zhipu_glm_5_3_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,203,SEC-bench Pro,SEC-bench Pro [Vendor report: google_gemini_4_carbon_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,204,Harvey Lab-AA,Harvey Lab-AA [Vendor report: moonshot_kimi_k3_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,205,AI2D,AI2D [Vendor report: mistral_small_3_1_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,206,MCPMark-Verified,MCPMark-Verified [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,127,tasks,MCPMark Verified 的 127 道标准任务集（全部环境与验证器版本锁定）,https://mcpmark.ai/leaderboard/verified
+run-job-20261209T113148-08904,207,HMMT 2026 (Feb),HMMT 2026 (Feb) [Vendor report: moonshot_kimi_k2_6_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,208,TriviaQA (EM),TriviaQA (EM) [Vendor report: deepseek_v4_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,209,WMT24++ (en-\>xx),WMT24++ (en-\>xx) [Vendor report: nvidia_nemotron_3_nano_card],其他规模（不能当总题数）,55,language pairs,WMT24++ 发布的数据共 55 个英译语言对，每对 998 条；是语言对数，不是题目总数。,https://huggingface.co/datasets/google/wmt24pp
+run-job-20261209T113148-08904,210,HMMT Nov. 2025,HMMT Nov. 2025 [Vendor report: latest_hf_zai-org_glm-5.1],尚无对应题量,,,,
+run-job-20261209T113148-08904,211,"GraphWalks (Up to 128k, BFS (F1))","GraphWalks (Up to 128k, BFS (F1)) [Vendor report: latest_gemini_gemini-4-argon]",已复核：对应评分行,650,items,Argon 方法页明确列出 ≤128k 的 BFS F1 子集；不是 256k–1M 的 200 项。,https://deepmind.google/models/evals-methodology/gemini-4-argon
+run-job-20261209T113148-08904,212,V* (with python),V* (with python) [Vendor report: moonshot_kimi_k2_6_card],已复核：公开题库参考,191,questions,作者发布的 test 划分为 191 道；不等同于对该厂商实际运行题数的确认。,https://huggingface.co/datasets/craigwu/vstar_bench
+run-job-20261209T113148-08904,213,MRCR v2 (8-needle) (128k (average)),MRCR v2 (8-needle) (128k (average)) [Vendor report: google_gemini_3_1_pro_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,214,MMLU-ProX,MMLU-ProX [Vendor report: qwen_blog_qwen3.6],其他规模（不能当总题数）,11829,questions per language,"正式版每种语言 11,829 题，另有每语言 658 题的 Lite；不等于报告实跑题数。",https://aclanthology.org/2025.emnlp-main.79/
+run-job-20261209T113148-08904,215,HumanEval,HumanEval [Vendor report: mistral_small_3_1_model_card],已复核：公开题库参考,164,problems,OpenAI 发布的原始 HumanEval 测试集；不含 HumanEval+ 或额外测试用例。,https://huggingface.co/datasets/openai/openai_humaneval
+run-job-20261209T113148-08904,216,AIME 2026,AIME 2026 [Vendor report: latest_hf_zai-org_glm-5.1],尚无对应题量,,,,
+run-job-20261209T113148-08904,217,HMMT Nov 25,HMMT Nov 25 [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,218,OmniDocBench,OmniDocBench [Vendor report: moonshot_kimi_k3_card],其他规模（不能当总题数）,1651,pages,"OmniDocBench 基准集共 1,651 个 PDF 页面；是页面数，不是题目数。",https://github.com/opendatalab/OmniDocBench
+run-job-20261209T113148-08904,219,Video-MME (w. sub),Video-MME (w. sub) [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,2700,questions,"Video-MME 原始题集 900 段视频、2,700 道问答（有字幕/无字幕两种观看到的是同一题集）。",https://arxiv.org/abs/2405.21075
+run-job-20261209T113148-08904,220,MMMLU,MMMLU [Vendor report: google_gemini_3_1_pro_card],其他规模（不能当总题数）,14,locales,"MMMLU 共 14 个语言地区配置，每个约 14,000 题；不是总题数，与报告实际抽取的语种口径无关。",https://huggingface.co/datasets/openai/MMMLU
+run-job-20261209T113148-08904,221,GPQA,GPQA [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,222,MMVU,MMVU [Vendor report: moonshot_kimi_k3_card],已有题量记录（见适用范围）,3000,questions,"MMVU 专家标注题集共 3,000 题，覆盖 27 个学科主题。",https://huggingface.co/datasets/yale-nlp/MMVU
+run-job-20261209T113148-08904,223,RULER 32K,RULER 32K [Vendor report: mistral_small_3_1_model_card],其他规模（不能当总题数）,13,task types,原版 RULER 的任务类型数；不是对应长度档的实际样本数。,https://github.com/NVIDIA/RULER
+run-job-20261209T113148-08904,224,HMMT Feb 25,HMMT Feb 25 [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,225,CLUEWSC (EM),CLUEWSC (EM) [Vendor report: deepseek_v4_model_card],已有题量记录（见适用范围）,304,questions,"CLUEWSC2020 开发集 304 题；训练集 1,244 题、测试集标签不公开，均不在此数内。",https://github.com/CLUEbenchmark/CLUEWSC2020
+run-job-20261209T113148-08904,226,2026 年新高考 I 卷 (SkyEval; 20260616),2026 年新高考 I 卷 (SkyEval; 20260616),已查来源，未确认题量,,,官方说明用了语文、数学、英语三科完整试卷，450 是满分，不是题数。未公布统一的题目计数。,https://skyeval.com/api/v1/sla/nlr/leaderboard/Gaokao2026/base
+run-job-20261209T113148-08904,227,CMath (EM),CMath (EM) [Vendor report: deepseek_v4_model_card],尚无对应题量,,,,
+run-job-20261209T113148-08904,228,HMMT Feb 26,HMMT Feb 26 [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,229,Vibe Code Bench,Vibe Code Bench [Vendor report: latest_gemini_gemini-4-argon],尚无对应题量,,,,
+run-job-20261209T113148-08904,230,BrowseComp,BrowseComp [Vendor report: latest_hf_moonshotai_kimi-k3.1-pro],已有题量记录（见适用范围）,1266,questions,"BrowseComp 全量 1,266 道问题",https://openai.com/index/browsecomp/
+run-job-20261209T113148-08904,231,AIME26,AIME26 [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,232,AGIEval (EM) (3-5-shot),AGIEval (EM) (3-5-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],尚无对应题量,,,,
+run-job-20261209T113148-08904,233,BBH (EM) (3-shot),BBH (EM) (3-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],其他规模（不能当总题数）,23,task types,原版包含 23 项任务类型，不是 23 道题；报告的抽样题数另计。,https://github.com/suzgunmirac/BIG-Bench-Hard
+run-job-20261209T113148-08904,234,MGSM,MGSM [Vendor report: meta_llama_4_instruct_card],其他规模（不能当总题数）,250,problems per language,每语言 250 个平行测试问题，不是各语言题量之和。,https://arxiv.org/abs/2210.03057
+run-job-20261209T113148-08904,235,DROP (F1) (1-shot),DROP (F1) (1-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,9535,questions,官方公开标准验证集中的问题数；不代表报告实跑数。,https://huggingface.co/datasets/ucinlp/drop
+run-job-20261209T113148-08904,236,MMLU-Redux,MMLU-Redux [Vendor report: qwen_blog_qwen3.6],尚无对应题量,,,,
+run-job-20261209T113148-08904,237,CMMLU (EM),CMMLU (EM) [Vendor report: deepseek_v4_model_card],其他规模（不能当总题数）,67,subjects,CMMLU 覆盖 67 个主题；是主题数，不是题目数。,https://github.com/haonan-li/CMMLU
+run-job-20261209T113148-08904,238,C-Eval (EM) (5-shot),C-Eval (EM) (5-shot) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],已有题量记录（见适用范围）,13948,questions,"C-Eval 完整题库共 13,948 道选择题（52 个学科）；不代表报告实际抽取的题数，C-Eval Hard 是其中的难子集。",https://github.com/SJTU-LIT/ceval

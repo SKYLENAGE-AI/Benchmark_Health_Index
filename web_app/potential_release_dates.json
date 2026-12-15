@@ -1,0 +1,13 @@
+{
+  "spec2repo": {"date":"2026-11-18","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD/changelogs","note":"晓天衡宇 Spec2Repo 分项随 SKYEVAL INDEX 1.0 公开；不是同名的 150 题论文版。"},
+  "workeval": {"date":"2026-11-18","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD/changelogs","note":"以 WorkEval 随指数 1.0 公开的日期为准，不用后来切换 Hard 子集的日期。"},
+  "terminal bench s": {"date":"2026-11-18","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD/changelogs","note":"晓天衡宇发布的独立中文终端评测分项；不是 Terminal-Bench 版本更新。"},
+  "beyondhle": {"date":"2026-11-18","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD/changelogs","note":"指数 1.0 的 BeyondHLE 分项，不是 BeyondHLE-Expert 专项榜。"},
+  "vlmbench": {"date":"2026-11-18","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/LLM_BOARD/changelogs","note":"晓天衡宇指数 1.0 分项，和其他机构同名项目不混用。"},
+  "curlingarena": {"date":"2026-09-05","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/CurlingArena/base","note":"机构公开记录的首个榜单版本。"},
+  "beyondhle expert": {"date":"2026-08-03","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/BeyondHLEExpert/base","note":"机构公开记录的首个专项榜版本。"},
+  "2026 年新高考 i 卷": {"date":"2026-06-16","source_url":"https://skyeval.com/api/v1/sla/nlr/leaderboard/Gaokao2026/base","note":"以评测榜公开版本为准，不是考试日期。"},
+  "frontiercode 2.0": {"date":"2026-06-09","source_url":"https://cognition.com/blog/frontier-code","note":"按 FrontierCode 首次公开日期，不因 2.0 更新或第三方复测重新起算。"},
+  "swe atlas": {"date":"2026-05-08","source_url":"https://arxiv.org/abs/2605.08366","note":"用原项目公开论文日期，不用 AA 榜单上线或改名日期。"},
+  "arc agi 3": {"date":"2026-03-25","source_url":"https://arxiv.org/abs/2603.24621","note":"用 ARC-AGI-3 论文公开日期，不用榜单最近刷新日期。"}
+}

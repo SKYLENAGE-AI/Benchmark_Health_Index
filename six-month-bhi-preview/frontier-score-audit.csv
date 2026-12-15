@@ -1,0 +1,1011 @@
+﻿benchmark,model,status,old_value,new_value,series,selected_generation
+DeepSWE,GPT-5.4,older_generation,51.769911504425,,gpt,6.0
+DeepSWE,GPT-5.5,older_generation,67.035398230088,,gpt,6.0
+DeepSWE,Claude Sonnet 4.6,older_generation,29.933481152993,,claude-sonnet,5.0
+DeepSWE,Gemini 3.1 Pro,older_generation,11.725663716814,,gemini,3.8
+DeepSWE,Gemini 3.5 Flash,older_generation,36.061946902655,,gemini,3.8
+DeepSWE,GPT-5.6 Sol,older_generation,72.666666666667,,gpt,6.0
+DeepSWE,GPT-5.6 Terra,older_generation,69.623059866962,,gpt,6.0
+DeepSWE,GPT-5.6 Luna,older_generation,67.1875,,gpt,6.0
+DeepSWE,Gemini 3.7 Flash,older_generation,65.486725663717,,gemini,3.8
+DeepSWE,GLM-5.2,older_generation,43.777777777778,,glm,5.3
+DeepSWE,Gemini 3.6 Flash,older_generation,46.681415929204,,gemini,3.8
+FrontierCode (Diamond),GPT-5.5,older_generation,23.62,,gpt,6.2
+FrontierCode (Diamond),GPT-6 Astra,older_generation,44.02,,gpt,6.2
+FrontierCode (Diamond),GPT-6.1 Sol,older_generation,39.65,,gpt,6.2
+FrontierCode (Diamond),GPT-6 Sol,older_generation,34.91,,gpt,6.2
+FrontierCode (Diamond),Claude Fable 5.1,older_generation,34.03,,claude-fable,5.2
+FrontierCode (Diamond),GPT-5.6 Sol,older_generation,28.89,,gpt,6.2
+FrontierCode (Diamond),Claude Opus 5,older_generation,28.13,,claude-opus,5.5
+FrontierCode (Diamond),GPT-6 Luna,older_generation,22.74,,gpt,6.2
+LMArena(no limited),GPT-4.1,older_generation,1382.888681092092838,,gpt,6.2
+LMArena(no limited),GPT-4.1 mini,older_generation,1340.3796241251016,,gpt,6.2
+LMArena(no limited),GPT-5,older_generation,1406.389663318650491,,gpt,6.2
+LMArena(no limited),GPT-5 mini,older_generation,1373.562346831112109,,gpt,6.2
+LMArena(no limited),GPT-5 nano,older_generation,1320.048877563530596,,gpt,6.2
+LMArena(no limited),GPT-5.1,older_generation,1442.472087744056353,,gpt,6.2
+LMArena(no limited),GPT-5.2,older_generation,1416.301242889420337,,gpt,6.2
+LMArena(no limited),GPT-5.4,older_generation,1468.833366770159955,,gpt,6.2
+LMArena(no limited),GPT-5.5,older_generation,1470.978499819906119,,gpt,6.2
+LMArena(no limited),Claude Opus 4.6,older_generation,1501.527501674932864,,claude-opus,5.5
+LMArena(no limited),Claude Sonnet 4.6,older_generation,1457.721575598968684,,claude-sonnet,5.5
+LMArena(no limited),Claude Fable 5,older_generation,1491.755217538903707,,claude-fable,5.2
+LMArena(no limited),DeepSeek-V2.5,older_generation,1271.246596009697441,,deepseek-v,4.0
+LMArena(no limited),DeepSeek-V3,older_generation,1332.488653711794996,,deepseek-v,4.0
+LMArena(no limited),Gemini 2.5 Flash,older_generation,1416.861326040597305,,gemini,4.0
+LMArena(no limited),Gemini 2.5 Pro,older_generation,1457.836193492526036,,gemini,4.0
+LMArena(no limited),Gemini 3 Pro,older_generation,1479.731647527069072,,gemini,4.0
+LMArena(no limited),Gemini 3 Flash,older_generation,1442.346850698861545,,gemini,4.0
+LMArena(no limited),Gemini 3.1 Pro,older_generation,1480.005390477762376,,gemini,4.0
+LMArena(no limited),Gemini 3.5 Flash,older_generation,1482.809520861871988,,gemini,4.0
+LMArena(no limited),Qwen3.5-Flash,older_generation,1397.227986188280283,,qwen,3.8
+LMArena(no limited),GLM-4.5-Air,older_generation,1383.643954608180366,,glm,5.3
+LMArena(no limited),Qwen2.5-Max,older_generation,1366.627238256081,,qwen,3.8
+LMArena(no limited),GLM-4.5,older_generation,1430.252966231943901,,glm,5.3
+LMArena(no limited),GLM-4.6,older_generation,1440.203936819952105,,glm,5.3
+LMArena(no limited),GLM-5,older_generation,1445.928085943251972,,glm,5.3
+LMArena(no limited),MiniMax-M1,older_generation,1342.668290477643041,,minimax-m,3.0
+LMArena(no limited),MiniMax-M2,older_generation,1340.133590486408821,,minimax-m,3.0
+LMArena(no limited),MiniMax-M2.5,older_generation,1359.325962532249832,,minimax-m,3.0
+LMArena(no limited),GPT-6 Astra,older_generation,1441.086631720409514,,gpt,6.2
+LMArena(no limited),GPT-6.1 Sol,older_generation,1445.734346388525864,,gpt,6.2
+LMArena(no limited),GPT-6 Sol,older_generation,1397.934281534101501,,gpt,6.2
+LMArena(no limited),Claude Fable 5.1,older_generation,1511.770315545578342,,claude-fable,5.2
+LMArena(no limited),GPT-5.6 Sol,older_generation,1457.404569190360689,,gpt,6.2
+LMArena(no limited),Claude Opus 5,older_generation,1506.179536006534363,,claude-opus,5.5
+LMArena(no limited),GPT-6 Luna,older_generation,1390.579664131676054,,gpt,6.2
+LMArena(no limited),Claude Sonnet 5,older_generation,1441.671564136792313,,claude-sonnet,5.5
+LMArena(no limited),GPT-5.4 Mini,older_generation,1411.572726118840819,,gpt,6.2
+LMArena(no limited),Gemini 3.8 Flash,older_generation,1500.880349445055799,,gemini,4.0
+LMArena(no limited),GPT-5.6 Terra,older_generation,1448.921717460684249,,gpt,6.2
+LMArena(no limited),GPT-5.6 Luna,older_generation,1430.864168907369731,,gpt,6.2
+LMArena(no limited),Gemini 3.7 Flash,older_generation,1489.140021674458239,,gemini,4.0
+LMArena(no limited),GLM-5.2,older_generation,1469.503470350164662,,glm,5.3
+LMArena(no limited),GPT-6.1 Terra,older_generation,1426.017353191127313,,gpt,6.2
+LMArena(no limited),MiniMax-M2.1,older_generation,1391.852170577926245,,minimax-m,3.0
+LMArena(no limited),GLM-5.1,older_generation,1462.280875907967129,,glm,5.3
+LMArena(no limited),Minimax M2.7,older_generation,1404.598619503672126,,minimax-m,3.0
+LMArena(no limited),Qwen3.6-Plus,older_generation,1436.125062531342792,,qwen,3.8
+LMArena(no limited),Qwen3.7-Max,older_generation,1474.750024781002139,,qwen,3.8
+LMArena(no limited),Qwen3.7-Plus,older_generation,1454.368788951945589,,qwen,3.8
+LMArena(no limited),Claude Opus 4.7,older_generation,1489.828819246171406,,claude-opus,5.5
+LMArena(no limited),GLM-4-Plus,older_generation,1289.649055029032752,,glm,5.3
+LMArena(no limited),GLM-4.7,older_generation,1435.393896639347531,,glm,5.3
+LMArena(no limited),GPT-5.4 nano,older_generation,1371.927553491376329,,gpt,6.2
+LMArena(no limited),Gemini 3.5 Flash-Lite,older_generation,1434.966666948037528,,gemini,4.0
+LMArena(no limited),Gemini 3.6 Flash,older_generation,1479.297112816431309,,gemini,4.0
+Search Arena(no limited),Claude Fable 5,older_generation,1227.749997656731239,,claude-fable,5.1
+Search Arena(no limited),GPT-6 Astra,older_generation,1230.52937397145206,,gpt,6.2
+Search Arena(no limited),GPT-6.1 Sol,older_generation,1229.637905483027453,,gpt,6.2
+Search Arena(no limited),GPT-6 Sol,older_generation,1173.829373295179266,,gpt,6.2
+Search Arena(no limited),GPT-5.6 Sol,older_generation,1256.153430441104547,,gpt,6.2
+Search Arena(no limited),Claude Opus 5,older_generation,1238.324846748079835,,claude-opus,5.5
+Search Arena(no limited),GPT-6 Luna,older_generation,1156.806842350000124,,gpt,6.2
+Search Arena(no limited),Claude Opus 4.7,older_generation,1230.021990968700038,,claude-opus,5.5
+SWE-Atlas,GPT-6 Astra,older_generation,59.1397849462,,gpt,6.2
+SWE-Atlas,GPT-6.1 Sol,older_generation,59.9462365591,,gpt,6.2
+SWE-Atlas,Claude Fable 5.1,older_generation,66.3978494624,,claude-fable,5.2
+SWE-Atlas,GPT-6 Luna,older_generation,39.5161290323,,gpt,6.2
+SWE-Atlas,GPT-6.1 Terra,older_generation,54.0322580645,,gpt,6.2
+FrontierCode 1.1,Claude Opus 4.6,older_generation,26.9,,claude-opus,4.7
+FrontierCode 1.1,Claude Sonnet 4.6,older_generation,24.31,,claude-sonnet,5.0
+FrontierCode 1.1,GPT-5.4 Mini,older_generation,27.04,,gpt,5.5
+Terminal-Bench 4.1,Claude Fable 5,older_generation,44.85,,claude-fable,5.2
+Terminal-Bench 4.1,Gemini 3.1 Pro,older_generation,2.73,,gemini,4.0
+Terminal-Bench 4.1,GPT-6 Astra,older_generation,60.3,,gpt,6.2
+Terminal-Bench 4.1,GPT-6.1 Sol,older_generation,60.91,,gpt,6.2
+Terminal-Bench 4.1,GPT-6 Sol,older_generation,50.3,,gpt,6.2
+Terminal-Bench 4.1,Claude Fable 5.1,older_generation,57.58,,claude-fable,5.2
+Terminal-Bench 4.1,GPT-5.6 Sol,older_generation,38.48,,gpt,6.2
+Terminal-Bench 4.1,Claude Opus 5,older_generation,53.33,,claude-opus,5.5
+Terminal-Bench 4.1,GPT-6 Luna,older_generation,15.15,,gpt,6.2
+Terminal-Bench 4.1,GLM-5.3,older_generation,41.21,,glm,5.4
+Terminal-Bench 4.1,GLM-5.3-Flash,older_generation,36.97,,glm,5.4
+Terminal-Bench 4.1,Claude Sonnet 5,older_generation,12.12,,claude-sonnet,5.5
+Terminal-Bench 4.1,GPT-5.4 Mini,older_generation,1.82,,gpt,6.2
+Terminal-Bench 4.1,Gemini 3.8 Flash,older_generation,18.18,,gemini,4.0
+Terminal-Bench 4.1,GPT-5.6 Terra,older_generation,21.52,,gpt,6.2
+Terminal-Bench 4.1,GPT-5.6 Luna,older_generation,17.58,,gpt,6.2
+Terminal-Bench 4.1,Gemini 3.7 Flash,older_generation,12.42,,gemini,4.0
+Terminal-Bench 4.1,Qwen3.8-Max,older_generation,26.97,,qwen,4.0
+Terminal-Bench 4.1,GPT-6.1 Terra,older_generation,53.33,,gpt,6.2
+FrontierCode-AA 2.0,GPT-6 Astra,older_generation,42.5842171717,,gpt,6.2
+FrontierCode-AA 2.0,GPT-6.1 Sol,older_generation,42.493030303,,gpt,6.2
+FrontierCode-AA 2.0,Claude Fable 5.1,older_generation,32.9912121212,,claude-fable,5.2
+FrontierCode-AA 2.0,GPT-6 Luna,older_generation,24.088989899,,gpt,6.2
+FrontierCode-AA 2.0,GPT-6.1 Terra,older_generation,41.4071717172,,gpt,6.2
+Terminal-Bench-AA 4.1,GPT-6 Astra,older_generation,57.5757575758,,gpt,6.2
+Terminal-Bench-AA 4.1,GPT-6.1 Sol,older_generation,54.0404040404,,gpt,6.2
+Terminal-Bench-AA 4.1,Claude Fable 5.1,older_generation,58.0808080808,,claude-fable,5.2
+Terminal-Bench-AA 4.1,GPT-6 Luna,older_generation,16.6666666667,,gpt,6.2
+Terminal-Bench-AA 4.1,GPT-6.1 Terra,older_generation,50.5050505051,,gpt,6.2
+ProgramBench (Resolved; mini-SWE-agent),GPT-5 mini,older_generation,0,,gpt,6.0
+ProgramBench (Resolved; mini-SWE-agent),GPT-5.4,older_generation,0,,gpt,6.0
+ProgramBench (Resolved; mini-SWE-agent),GPT-5.5,older_generation,0.005,,gpt,6.0
+ProgramBench (Resolved; mini-SWE-agent),Claude Opus 4.6,older_generation,0,,claude-opus,5.5
+ProgramBench (Resolved; mini-SWE-agent),Gemini 3 Flash,older_generation,0,,gemini,3.7
+ProgramBench (Resolved; mini-SWE-agent),Gemini 3.1 Pro,older_generation,0,,gemini,3.7
+ProgramBench (Resolved; mini-SWE-agent),Gemini 3.5 Flash,older_generation,0,,gemini,3.7
+ProgramBench (Resolved; mini-SWE-agent),GPT-5.6 Sol,older_generation,0.01,,gpt,6.0
+ProgramBench (Resolved; mini-SWE-agent),Claude Opus 5,older_generation,0.045,,claude-opus,5.5
+ProgramBench (Resolved; mini-SWE-agent),GPT-5.4 Mini,older_generation,0,,gpt,6.0
+ProgramBench (Resolved; mini-SWE-agent),Claude Opus 4.7,older_generation,0,,claude-opus,5.5
+ProgramBench (Resolved; mini-SWE-agent),Gemini 3.6 Flash,older_generation,0.005,,gemini,3.7
+ProgramBench (Almost; mini-SWE-agent),GPT-5 mini,older_generation,0,,gpt,6.0
+ProgramBench (Almost; mini-SWE-agent),GPT-5.4,older_generation,0,,gpt,6.0
+ProgramBench (Almost; mini-SWE-agent),GPT-5.5,older_generation,0.135,,gpt,6.0
+ProgramBench (Almost; mini-SWE-agent),Claude Opus 4.6,older_generation,0.025,,claude-opus,5.5
+ProgramBench (Almost; mini-SWE-agent),Gemini 3 Flash,older_generation,0,,gemini,3.7
+ProgramBench (Almost; mini-SWE-agent),Gemini 3.1 Pro,older_generation,0,,gemini,3.7
+ProgramBench (Almost; mini-SWE-agent),Gemini 3.5 Flash,older_generation,0.03,,gemini,3.7
+ProgramBench (Almost; mini-SWE-agent),GPT-5.6 Sol,older_generation,0.155,,gpt,6.0
+ProgramBench (Almost; mini-SWE-agent),Claude Opus 5,older_generation,0.37,,claude-opus,5.5
+ProgramBench (Almost; mini-SWE-agent),GPT-5.4 Mini,older_generation,0,,gpt,6.0
+ProgramBench (Almost; mini-SWE-agent),Claude Opus 4.7,older_generation,0.045,,claude-opus,5.5
+ProgramBench (Almost; mini-SWE-agent),Gemini 3.6 Flash,older_generation,0.04,,gemini,3.7
+BFCL v4 (Overall; FC),GPT-4.1,older_generation,0.5396,,gpt,5.2
+BFCL v4 (Overall; FC),GPT-4.1 mini,older_generation,0.5045,,gpt,5.2
+BFCL v4 (Overall; FC),GPT-5 mini,older_generation,0.5546,,gpt,5.2
+BFCL v4 (Overall; FC),GPT-5 nano,older_generation,0.5145,,gpt,5.2
+BFCL v4 (Overall; FC),Gemini 2.5 Flash,older_generation,0.5624,,gemini,3.0
+BFCL v4 (Overall; FC),Gemini 2.5 Flash-Lite,older_generation,0.3687,,gemini,3.0
+BFCL v4 (Overall; Prompt),GPT-4.1,older_generation,0.3938,,gpt,5.2
+BFCL v4 (Overall; Prompt),GPT-4.1 mini,older_generation,0.2973,,gpt,5.2
+BFCL v4 (Overall; Prompt),GPT-5 mini,older_generation,0.2783,,gpt,5.2
+BFCL v4 (Overall; Prompt),GPT-5 nano,older_generation,0.2755,,gpt,5.2
+BFCL v4 (Overall; Prompt),Gemini 2.5 Flash,older_generation,0.509,,gemini,3.0
+BFCL v4 (Overall; Prompt),Gemini 2.5 Flash-Lite,older_generation,0.2803,,gemini,3.0
+ARC-AGI-3 (Standard),GPT-5.4,older_generation,0.002,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-5.5,older_generation,0.004,,gpt,6.2
+ARC-AGI-3 (Standard),Claude Opus 4.6,older_generation,0.005,,claude-opus,5.0
+ARC-AGI-3 (Standard),Gemini 3.1 Pro,older_generation,0.004,,gemini,4.0
+ARC-AGI-3 (Standard),GPT-6 Astra,older_generation,0.627,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-6.1 Sol,older_generation,0.527,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-6 Sol,older_generation,0.046,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-5.6 Sol,older_generation,0.078,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-6 Luna,older_generation,0.002,,gpt,6.2
+ARC-AGI-3 (Standard),Gemini 3.8 Flash,older_generation,0.104,,gemini,4.0
+ARC-AGI-3 (Standard),GPT-5.6 Terra,older_generation,0.008,,gpt,6.2
+ARC-AGI-3 (Standard),GPT-5.6 Luna,older_generation,0.002,,gpt,6.2
+ARC-AGI-3 (Standard),Claude Opus 4.7,older_generation,0.002,,claude-opus,5.0
+ARC-AGI-3 (Provider adapter),GPT-6 Astra,older_generation,0.999,,gpt,6.2
+ARC-AGI-3 (Provider adapter),GPT-6.1 Sol,older_generation,0.964,,gpt,6.2
+ARC-AGI-3 (Provider adapter),GPT-6 Sol,older_generation,0.23,,gpt,6.2
+ARC-AGI-3 (Provider adapter),GPT-6 Luna,older_generation,0.006,,gpt,6.2
+ARC-AGI-3 (Provider adapter),Gemini 3.8 Flash,older_generation,0.35,,gemini,4.0
+Code Arena (WebDev)(no limited),GPT-5,older_generation,1417.697651787290852,,gpt,6.2
+Code Arena (WebDev)(no limited),GPT-5.1,older_generation,1397.349446317771253,,gpt,6.2
+Code Arena (WebDev)(no limited),GPT-5.2,older_generation,1419.246893055735427,,gpt,6.2
+Code Arena (WebDev)(no limited),GPT-5.4,older_generation,1399.161178204101134,,gpt,6.2
+Code Arena (WebDev)(no limited),Claude Opus 4.6,older_generation,1546.580683425546567,,claude-opus,5.5
+Code Arena (WebDev)(no limited),Claude Sonnet 4.6,older_generation,1522.155607343030852,,claude-sonnet,5.5
+Code Arena (WebDev)(no limited),Claude Fable 5,older_generation,1625.064816130943427,,claude-fable,5.2
+Code Arena (WebDev)(no limited),Gemini 2.5 Pro,older_generation,1227.009245486760165,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3 Pro,older_generation,1441.445553283942445,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3 Flash,older_generation,1384.776448132976384,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3.1 Pro,older_generation,1446.581322293314543,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3.5 Flash,older_generation,1499.71002953265338,,gemini,4.0
+Code Arena (WebDev)(no limited),Qwen3.5-Flash,older_generation,1243.268850677419096,,qwen,4.0
+Code Arena (WebDev)(no limited),GLM-4.6,older_generation,1342.200640992958824,,glm,5.4
+Code Arena (WebDev)(no limited),GLM-5,older_generation,1435.102179261479932,,glm,5.4
+Code Arena (WebDev)(no limited),MiniMax-M2,older_generation,1299.13128922077567,,minimax-m,3.1
+Code Arena (WebDev)(no limited),MiniMax-M2.5,older_generation,1386.063219299630873,,minimax-m,3.1
+Code Arena (WebDev)(no limited),GPT-6 Astra,older_generation,1764.41066450369226,,gpt,6.2
+Code Arena (WebDev)(no limited),GPT-6.1 Sol,older_generation,1747.165258558066171,,gpt,6.2
+Code Arena (WebDev)(no limited),GPT-6 Sol,older_generation,1673.575970623890498,,gpt,6.2
+Code Arena (WebDev)(no limited),Claude Fable 5.1,older_generation,1741.35729042049752,,claude-fable,5.2
+Code Arena (WebDev)(no limited),Claude Opus 5,older_generation,1691.741018530125075,,claude-opus,5.5
+Code Arena (WebDev)(no limited),GPT-6 Luna,older_generation,1578.048181807753053,,gpt,6.2
+Code Arena (WebDev)(no limited),GLM-5.3,older_generation,1621.888232349876944,,glm,5.4
+Code Arena (WebDev)(no limited),GLM-5.3-Flash,older_generation,1612.405635219774013,,glm,5.4
+Code Arena (WebDev)(no limited),Claude Sonnet 5,older_generation,1540.124678651101021,,claude-sonnet,5.5
+Code Arena (WebDev)(no limited),GPT-5.4 Mini,older_generation,1398.069465690839934,,gpt,6.2
+Code Arena (WebDev)(no limited),Gemini 3.8 Flash,older_generation,1584.307969837971996,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3.7 Flash,older_generation,1588.615617533730074,,gemini,4.0
+Code Arena (WebDev)(no limited),GLM-5.2,older_generation,1607.717391239830931,,glm,5.4
+Code Arena (WebDev)(no limited),GPT-6.1 Terra,older_generation,1690.146095014382581,,gpt,6.2
+Code Arena (WebDev)(no limited),MiniMax-M3,older_generation,1484.036750107470652,,minimax-m,3.1
+Code Arena (WebDev)(no limited),MiniMax-M2.1,older_generation,1384.045984179763991,,minimax-m,3.1
+Code Arena (WebDev)(no limited),GLM-5.1,older_generation,1508.16642516690581,,glm,5.4
+Code Arena (WebDev)(no limited),Minimax M2.7,older_generation,1398.380409460043211,,minimax-m,3.1
+Code Arena (WebDev)(no limited),Qwen3.6-Plus,older_generation,1462.14644295322978,,qwen,4.0
+Code Arena (WebDev)(no limited),Qwen3.8-Flash-Next,older_generation,1625.001580534870982,,qwen,4.0
+Code Arena (WebDev)(no limited),Claude Opus 4.7,older_generation,1557.26452074677195,,claude-opus,5.5
+Code Arena (WebDev)(no limited),GLM-4.7,older_generation,1436.062345365355895,,glm,5.4
+Code Arena (WebDev)(no limited),Gemini 3.5 Flash-Lite,older_generation,1434.397519199026874,,gemini,4.0
+Code Arena (WebDev)(no limited),Gemini 3.6 Flash,older_generation,1537.525294004256921,,gemini,4.0
+Vision Arena(no limited),GPT-4.1,older_generation,1210.57526265731417,,gpt,6.1
+Vision Arena(no limited),GPT-4.1 mini,older_generation,1181.408396377650888,,gpt,6.1
+Vision Arena(no limited),GPT-5,older_generation,1207.955167250749582,,gpt,6.1
+Vision Arena(no limited),GPT-5 mini,older_generation,1202.578863848607398,,gpt,6.1
+Vision Arena(no limited),GPT-5 nano,older_generation,1159.157923712499496,,gpt,6.1
+Vision Arena(no limited),GPT-5.1,older_generation,1248.964871614156436,,gpt,6.1
+Vision Arena(no limited),GPT-5.2,older_generation,1245.835189422511121,,gpt,6.1
+Vision Arena(no limited),GPT-5.4,older_generation,1300.634942971319333,,gpt,6.1
+Vision Arena(no limited),GPT-5.5,older_generation,1295.058099822138729,,gpt,6.1
+Vision Arena(no limited),Claude Opus 4.6,older_generation,1315.134500442711442,,claude-opus,5.5
+Vision Arena(no limited),Claude Sonnet 4.6,older_generation,1282.613197109843441,,claude-sonnet,5.5
+Vision Arena(no limited),Claude Fable 5,older_generation,1325.699905249575977,,claude-fable,5.2
+Vision Arena(no limited),Gemini 2.5 Flash,older_generation,1235.560852569996769,,gemini,3.8
+Vision Arena(no limited),Gemini 2.5 Pro,older_generation,1263.24685314747876,,gemini,3.8
+Vision Arena(no limited),Gemini 3 Pro,older_generation,1304.523661421974339,,gemini,3.8
+Vision Arena(no limited),Gemini 3 Flash,older_generation,1265.710118309822064,,gemini,3.8
+Vision Arena(no limited),Gemini 3.1 Pro,older_generation,1296.368215143069165,,gemini,3.8
+Vision Arena(no limited),Gemini 3.5 Flash,older_generation,1307.15671748234513,,gemini,3.8
+Vision Arena(no limited),GPT-6 Astra,older_generation,1275.426542077203521,,gpt,6.1
+Vision Arena(no limited),GPT-6 Sol,older_generation,1232.098139625378508,,gpt,6.1
+Vision Arena(no limited),Claude Fable 5.1,older_generation,1320.795654033611754,,claude-fable,5.2
+Vision Arena(no limited),GPT-5.6 Sol,older_generation,1281.727136518582256,,gpt,6.1
+Vision Arena(no limited),Claude Opus 5,older_generation,1316.977626598684765,,claude-opus,5.5
+Vision Arena(no limited),GPT-6 Luna,older_generation,1210.911414631395928,,gpt,6.1
+Vision Arena(no limited),Claude Sonnet 5,older_generation,1271.853485384095166,,claude-sonnet,5.5
+Vision Arena(no limited),GPT-5.4 Mini,older_generation,1244.632870153531712,,gpt,6.1
+Vision Arena(no limited),GPT-5.6 Terra,older_generation,1269.250380414303436,,gpt,6.1
+Vision Arena(no limited),GPT-5.6 Luna,older_generation,1255.899204341774976,,gpt,6.1
+Vision Arena(no limited),Gemini 3.7 Flash,older_generation,1313.891186816316804,,gemini,3.8
+Vision Arena(no limited),Qwen3.7-Plus,older_generation,1276.870340901725285,,qwen,3.8
+Vision Arena(no limited),Claude Opus 4.7,older_generation,1313.720760378344494,,claude-opus,5.5
+Vision Arena(no limited),GPT-5.4 nano,older_generation,1195.320644336500663,,gpt,6.1
+Vision Arena(no limited),Gemini 3.5 Flash-Lite,older_generation,1267.981554074334781,,gemini,3.8
+Vision Arena(no limited),Gemini 3.6 Flash,older_generation,1296.817732418164042,,gemini,3.8
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-4.1,older_generation,0.3958,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-4.1 mini,older_generation,0.2394,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-5,older_generation,0.65,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-5 mini,older_generation,0.598,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-5 nano,older_generation,0.348,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GPT-5.1,older_generation,0.66,,gpt,5.2
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Claude 3.7 Sonnet,older_generation,0.528,,claude-sonnet,4.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Gemini 2.0 Flash,older_generation,0.1352,,gemini,3.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Gemini 2.5 Flash,older_generation,0.2873,,gemini,3.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Gemini 2.5 Pro,older_generation,0.536,,gemini,3.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Gemini 3 Flash,older_generation,0.758,,gemini,3.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GLM-4.5,older_generation,0.542,,glm,5.0
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",GLM-4.6,older_generation,0.554,,glm,5.0
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",MiniMax-M2,older_generation,0.61,,minimax-m,2.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Claude 4 Opus,older_generation,0.676,,claude-opus,4.6
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Claude 4 Sonnet,older_generation,0.6493,,claude-sonnet,4.5
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",Claude 4.5 Opus,older_generation,0.768,,claude-opus,4.6
+"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",GPT-5 mini,older_generation,0.397,,gpt,5.2
+"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",Gemini 3 Pro,older_generation,0.687,,gemini,3.5
+"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",Gemini 3 Flash,older_generation,0.727,,gemini,3.5
+"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",Claude 4.5 Opus,older_generation,0.707,,claude-opus,4.6
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Claude Sonnet 4,older_generation,0.445812,,claude-sonnet,4.6
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Claude Opus 4.1,older_generation,0.434619,,claude-opus,4.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Claude Sonnet 4.5,older_generation,0.524415,,claude-sonnet,4.6
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),DeepSeek-V3,older_generation,0.232746,,deepseek-v,3.2
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),DeepSeek-V3.1,older_generation,0.280433,,deepseek-v,3.2
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Gemini 2.5 Flash,older_generation,0.199126,,gemini,3.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Gemini 2.5 Pro,older_generation,0.2346,,gemini,3.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Gemini 3 Pro,older_generation,0.507291,,gemini,3.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Gemini 3 Flash,older_generation,0.530091,,gemini,3.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Gemini 3.1 Pro,older_generation,0.549123,,gemini,3.5
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),GLM-4.5-Air,older_generation,0.329708,,glm,5.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),GLM-4.5,older_generation,0.396985,,glm,5.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),GLM-4.6,older_generation,0.379518,,glm,5.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),MiniMax-M2,older_generation,0.359184,,minimax-m,3.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),MiniMax-M2.5,older_generation,0.477125,,minimax-m,3.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),MiniMax-M2.1,older_generation,0.374008,,minimax-m,3.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Minimax M2.7,older_generation,0.519486,,minimax-m,3.0
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),Claude Sonnet 3.5,older_generation,0.30283,,claude-sonnet,4.6
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),GLM-4.7,older_generation,0.455383,,glm,5.0
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),DeepSeek-V4-Pro,older_generation,0.54545,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),DeepSeek-V4-Flash,older_generation,0.54545,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),GLM-5.2,older_generation,0.63636,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),Qwen3.6-Plus,older_generation,0.59091,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),Qwen3.7-Max,older_generation,0.59091,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),DeepSeek-V4-Pro,older_generation,0.5,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),DeepSeek-V4-Flash,older_generation,0.35,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),GLM-5.2,older_generation,0.55,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),Qwen3.6-Plus,older_generation,0.45,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),Qwen3.7-Max,older_generation,0.45,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),DeepSeek-V4-Pro,older_generation,0.23333,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),DeepSeek-V4-Flash,older_generation,0.23333,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),GLM-5.2,older_generation,0.36667,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),Qwen3.6-Plus,older_generation,0.2,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),Qwen3.7-Max,older_generation,0.26667,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),DeepSeek-V4-Pro,older_generation,0.69565,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),DeepSeek-V4-Flash,older_generation,0.65217,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),GLM-5.2,older_generation,0.80435,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),Qwen3.6-Plus,older_generation,0.76087,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),Qwen3.7-Max,older_generation,0.69565,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),DeepSeek-V4-Pro,older_generation,0.70423,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),DeepSeek-V4-Flash,older_generation,0.73239,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),GLM-5.2,older_generation,0.78873,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),Qwen3.6-Plus,older_generation,0.80282,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),Qwen3.7-Max,older_generation,0.78873,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),DeepSeek-V4-Pro,older_generation,0.75421,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),DeepSeek-V4-Flash,older_generation,0.59915,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),GLM-5.2,older_generation,0.79276,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),Qwen3.6-Plus,older_generation,0.67042,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),Qwen3.7-Max,older_generation,0.718,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),DeepSeek-V4-Pro,older_generation,0.48192,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),DeepSeek-V4-Flash,older_generation,0.46115,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),GLM-5.2,older_generation,0.45865,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),Qwen3.6-Plus,older_generation,0.44654,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),Qwen3.7-Max,older_generation,0.45519,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),DeepSeek-V4-Pro,older_generation,1,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),DeepSeek-V4-Flash,older_generation,0.98039,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),GLM-5.2,older_generation,0.96078,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),Qwen3.6-Plus,older_generation,0.98039,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),Qwen3.7-Max,older_generation,0.98039,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),DeepSeek-V4-Pro,older_generation,0.56217,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),DeepSeek-V4-Flash,older_generation,0.62383,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),GLM-5.2,older_generation,0.6225,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),Qwen3.6-Plus,older_generation,0.60617,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),Qwen3.7-Max,older_generation,0.72,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),DeepSeek-V4-Pro,older_generation,0.55933,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),DeepSeek-V4-Flash,older_generation,0.5405,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),GLM-5.2,older_generation,0.55667,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),Qwen3.6-Plus,older_generation,0.51567,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),Qwen3.7-Max,older_generation,0.64083,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),DeepSeek-V4-Pro,older_generation,0.6775,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),DeepSeek-V4-Flash,older_generation,0.67267,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),GLM-5.2,older_generation,0.62883,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),Qwen3.6-Plus,older_generation,0.56867,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),Qwen3.7-Max,older_generation,0.76283,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),DeepSeek-V4-Pro,older_generation,0.695,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),DeepSeek-V4-Flash,older_generation,0.6885,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),GLM-5.2,older_generation,0.68367,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),Qwen3.6-Plus,older_generation,0.64317,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),Qwen3.7-Max,older_generation,0.838,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),DeepSeek-V4-Pro,older_generation,0.98,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),DeepSeek-V4-Flash,older_generation,0.895,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),GLM-5.2,older_generation,0.94,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),Qwen3.6-Plus,older_generation,0.905,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),Qwen3.7-Max,older_generation,0.965,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),DeepSeek-V4-Pro,older_generation,0.56391,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),DeepSeek-V4-Flash,older_generation,0.46872,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),GLM-5.2,older_generation,0.60725,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),Qwen3.6-Plus,older_generation,0.52468,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),Qwen3.7-Max,older_generation,0.58717,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),DeepSeek-V4-Pro,older_generation,0.8,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),DeepSeek-V4-Flash,older_generation,0.74,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),GLM-5.2,older_generation,0.74,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),Qwen3.6-Plus,older_generation,0.82,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),Qwen3.7-Max,older_generation,0.84,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),DeepSeek-V4-Pro,older_generation,0.98,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),DeepSeek-V4-Flash,older_generation,0.98,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),GLM-5.2,older_generation,0.98,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),Qwen3.6-Plus,older_generation,0.97,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),Qwen3.7-Max,older_generation,0.98,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),DeepSeek-V4-Pro,older_generation,0.78,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),DeepSeek-V4-Flash,older_generation,0.37,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),GLM-5.2,older_generation,0.76,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),Qwen3.6-Plus,older_generation,0.62,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),Qwen3.7-Max,older_generation,0.59,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),DeepSeek-V4-Pro,older_generation,0.96078,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),DeepSeek-V4-Flash,older_generation,0.97059,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),GLM-5.2,older_generation,0.96078,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),Qwen3.6-Plus,older_generation,0.93137,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),Qwen3.7-Max,older_generation,0.97059,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),DeepSeek-V4-Pro,older_generation,0.90624,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),DeepSeek-V4-Flash,older_generation,0.86531,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),GLM-5.2,older_generation,0.89047,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),Qwen3.6-Plus,older_generation,0.82762,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),Qwen3.7-Max,older_generation,0.86934,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),DeepSeek-V4-Pro,older_generation,0.64,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),DeepSeek-V4-Flash,older_generation,0.64,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),GLM-5.2,older_generation,0.8,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),Qwen3.6-Plus,older_generation,0.7,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),Qwen3.7-Max,older_generation,0.84,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),DeepSeek-V4-Pro,older_generation,0.94,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),DeepSeek-V4-Flash,older_generation,0.96,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),GLM-5.2,older_generation,0.94,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),Qwen3.6-Plus,older_generation,0.98,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),Qwen3.7-Max,older_generation,0.96,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),DeepSeek-V4-Pro,older_generation,0.80769,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),DeepSeek-V4-Flash,older_generation,0.73077,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),GLM-5.2,older_generation,0.75,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),Qwen3.6-Plus,older_generation,0.67308,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),Qwen3.7-Max,older_generation,0.78846,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),DeepSeek-V4-Pro,older_generation,0.92,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),DeepSeek-V4-Flash,older_generation,0.4925,,deepseek-v,4.1
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),GLM-5.2,older_generation,0.655,,glm,5.3
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),Qwen3.6-Plus,older_generation,0.68,,qwen,3.8
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),Qwen3.7-Max,older_generation,0.745,,qwen,3.8
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GPT-6 Astra,older_generation,0.913,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GPT-6.1 Sol,older_generation,0.933,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),Claude Fable 5.1,older_generation,0.898,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GPT-6 Luna,older_generation,0.703,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GLM-5.3-Flash,older_generation,0.598,,glm,5.4
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),Gemini 3.8 Flash,older_generation,0.451,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GPT-5.6 Terra,older_generation,0.703,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),Qwen3.8-Max,older_generation,0.494,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),GPT-6.1 Terra,older_generation,0.931,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),MiniMax M3.1 Flash,older_generation,0.806,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GPT-6 Astra,older_generation,0.875,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GPT-6.1 Sol,older_generation,0.821,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),Claude Fable 5.1,older_generation,0.897,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GPT-6 Luna,older_generation,0.708,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GLM-5.3-Flash,older_generation,0.709,,glm,5.4
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),Gemini 3.8 Flash,older_generation,0.733,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GPT-5.6 Terra,older_generation,0.842,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),Qwen3.8-Max,older_generation,0.609,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),GPT-6.1 Terra,older_generation,0.892,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),MiniMax M3.1 Flash,older_generation,0.688,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GPT-6 Astra,older_generation,0.83,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GPT-6.1 Sol,older_generation,0.827,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),Claude Fable 5.1,older_generation,0.803,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GPT-6 Luna,older_generation,0.734,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GLM-5.3-Flash,older_generation,0.764,,glm,5.4
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),Gemini 3.8 Flash,older_generation,0.54,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GPT-5.6 Terra,older_generation,0.793,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),Qwen3.8-Max,older_generation,0.784,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),GPT-6.1 Terra,older_generation,0.823,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),MiniMax M3.1 Flash,older_generation,0.714,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GPT-6 Astra,older_generation,0.8,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GPT-6.1 Sol,older_generation,0.796,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),Claude Fable 5.1,older_generation,0.816,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GPT-6 Luna,older_generation,0.761,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GLM-5.3-Flash,older_generation,0.737,,glm,5.4
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),Gemini 3.8 Flash,older_generation,0.697,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GPT-5.6 Terra,older_generation,0.709,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),Qwen3.8-Max,older_generation,0.766,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),GPT-6.1 Terra,older_generation,0.797,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),MiniMax M3.1 Flash,older_generation,0.712,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GPT-6 Astra,older_generation,0.747,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GPT-6.1 Sol,older_generation,0.647,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),Claude Fable 5.1,older_generation,0.742,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GPT-6 Luna,older_generation,0.247,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GLM-5.3-Flash,older_generation,0.207,,glm,5.4
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),Gemini 3.8 Flash,older_generation,0.165,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GPT-5.6 Terra,older_generation,0.259,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),Qwen3.8-Max,older_generation,0.266,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),GPT-6.1 Terra,older_generation,0.553,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),MiniMax M3.1 Flash,older_generation,0.257,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GPT-6 Astra,older_generation,0.927,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GPT-6.1 Sol,older_generation,0.926,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),Claude Fable 5.1,older_generation,0.917,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GPT-6 Luna,older_generation,0.818,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GLM-5.3-Flash,older_generation,0.776,,glm,5.4
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),Gemini 3.8 Flash,older_generation,0.893,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GPT-5.6 Terra,older_generation,0.906,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),Qwen3.8-Max,older_generation,0.882,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),GPT-6.1 Terra,older_generation,0.887,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),MiniMax M3.1 Flash,older_generation,0.829,,minimax-m,4.0
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GPT-6 Astra,older_generation,0.906,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GPT-6.1 Sol,older_generation,0.9,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),Claude Fable 5.1,older_generation,0.885,,claude-fable,5.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GPT-6 Luna,older_generation,0.485,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GLM-5.3-Flash,older_generation,0.739,,glm,5.4
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),Gemini 3.8 Flash,older_generation,0.794,,gemini,4.0
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GPT-5.6 Terra,older_generation,0.797,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),Qwen3.8-Max,older_generation,0.728,,qwen,4.0
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),GPT-6.1 Terra,older_generation,0.791,,gpt,6.2
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),MiniMax M3.1 Flash,older_generation,0.767,,minimax-m,4.0
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",GPT-4.1,older_generation,0.659193,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",GPT-4.1 mini,older_generation,0.61435,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",GPT-5,older_generation,0.79148,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",GPT-5 mini,older_generation,0.755605,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",GPT-5 nano,older_generation,0.679372,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",Gemini 2.0 Flash,older_generation,0.556054,,gemini,3.0
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",Gemini 2.5 Flash-Lite,older_generation,0.309417,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),GPT-4.1,older_generation,0.838262,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),GPT-4.1 mini,older_generation,0.903574,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),GPT-5,older_generation,0.874923,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),GPT-5 mini,older_generation,0.926987,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),GPT-5 nano,older_generation,0.931916,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),Gemini 2.0 Flash,older_generation,0.840727,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),Gemini 2.5 Flash-Lite,older_generation,0.810228,,gemini,3.0
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",GPT-4.1,older_generation,0.811,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",GPT-4.1 mini,older_generation,0.783,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",GPT-5,older_generation,0.863,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",GPT-5 mini,older_generation,0.835,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",GPT-5 nano,older_generation,0.778,,gpt,5.1
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",Gemini 2.0 Flash,older_generation,0.737,,gemini,3.0
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",Gemini 2.5 Flash-Lite,older_generation,0.537,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),GPT-4.1,older_generation,0.471,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),GPT-4.1 mini,older_generation,0.4915,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),GPT-5,older_generation,0.647,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),GPT-5 mini,older_generation,0.722,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),GPT-5 nano,older_generation,0.5465,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),Gemini 2.0 Flash,older_generation,0.459,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),Gemini 2.5 Flash-Lite,older_generation,0.479667,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),GPT-4.1,older_generation,0.854259,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),GPT-4.1 mini,older_generation,0.838019,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),GPT-5,older_generation,0.857352,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),GPT-5 mini,older_generation,0.855296,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),GPT-5 nano,older_generation,0.805907,,gpt,5.1
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),Gemini 2.0 Flash,older_generation,0.800278,,gemini,3.0
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),Gemini 2.5 Flash-Lite,older_generation,0.817685,,gemini,3.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-4.1,older_generation,0.059649122807018,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-4.1 mini,older_generation,0.066666666666667,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5,older_generation,0.554385964912281,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 mini,older_generation,0.466666666666667,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 nano,older_generation,0.2,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.2,older_generation,0.674,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.2-Pro,older_generation,0.74,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4,older_generation,0.785964912280702,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4-Pro,older_generation,0.824561403508772,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.5,older_generation,0.852631578947368,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 4.6,older_generation,0.659649122807017,,claude-opus,5.5
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Fable 5,older_generation,0.870175438596491,,claude-fable,5.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.5 Flash,older_generation,0.628070175438596,,gemini,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Qwen3-Max,older_generation,0.189473684210526,,qwen,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-6 Astra,older_generation,0.936842105263158,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-6.1 Sol,older_generation,0.936842105263158,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-6 Sol,older_generation,0.898245614035088,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Fable 5.1,older_generation,0.901754385964912,,claude-fable,5.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Sol,older_generation,0.891228070175439,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 5,older_generation,0.856140350877193,,claude-opus,5.5
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-6 Luna,older_generation,0.789473684210526,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GLM-5.3,older_generation,0.687719298245614,,glm,5.4
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GLM-5.3-Flash,older_generation,0.557894736842105,,glm,5.4
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Sonnet 5,older_generation,0.656140350877193,,claude-sonnet,5.5
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4 Mini,older_generation,0.512280701754386,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.8 Flash,older_generation,0.684210526315789,,gemini,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Terra,older_generation,0.859649122807018,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Luna,older_generation,0.821052631578947,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.7 Flash,older_generation,0.715789473684211,,gemini,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GLM-5.2,older_generation,0.592057761732852,,glm,5.4
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-6.1 Terra,older_generation,0.908771929824562,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Qwen3.6-Plus,older_generation,0.382456140350877,,qwen,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Qwen3.7-Max,older_generation,0.645614035087719,,qwen,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 4.7,older_generation,0.701754385964912,,claude-opus,5.5
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4 nano,older_generation,0.449122807017544,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.5 Flash-Lite,older_generation,0.259649122807018,,gemini,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.6 Flash,older_generation,0.589473684210526,,gemini,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 Pro,older_generation,0.557894736842105,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.5-Pro,older_generation,0.87719298245614,,gpt,6.2
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Qwen 3.6 Flash,older_generation,0.171929824561404,,qwen,4.0
+FrontierMath Tier 1-3 (v2) (Epoch AI; task v2.0.0; mean score),Qwen3.7 Flash,older_generation,0.192982456140351,,qwen,4.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5,older_generation,0.219512195121951,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 mini,older_generation,0.121951219512195,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 nano,older_generation,0.024390243902439,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.2,older_generation,0.317,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.2-Pro,older_generation,0.46,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4,older_generation,0.49,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4-Pro,older_generation,0.585365853658537,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.5,older_generation,0.725,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 4.6,older_generation,0.268292682926829,,claude-opus,5.5
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Claude Fable 5,older_generation,0.902,,claude-fable,5.1
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.5 Flash,older_generation,0.268292682926829,,gemini,3.8
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Sol,older_generation,0.829268292682927,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 5,older_generation,0.731707317073171,,claude-opus,5.5
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4 Mini,older_generation,0.097560975609756,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Terra,older_generation,0.707317073170732,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.6 Luna,older_generation,0.609756097560976,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.7 Flash,older_generation,0.365853658536585,,gemini,3.8
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GLM-5.2,older_generation,0.292682926829268,,glm,5.3
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Claude Opus 4.7,older_generation,0.317073170731707,,claude-opus,5.5
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.4 nano,older_generation,0.121951219512195,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.5 Flash-Lite,older_generation,0,,gemini,3.8
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),Gemini 3.6 Flash,older_generation,0.219512195121951,,gemini,3.8
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5 Pro,older_generation,0.195121951219512,,gpt,6.0
+FrontierMath Tier 4 (v2) (Epoch AI; task v2.0.0; mean score),GPT-5.5-Pro,older_generation,0.780487804878049,,gpt,6.0
+FrontierMath Tier 4 (v2.1) (Epoch AI; task v2.1.0; mean score),GPT-6.1 Sol,older_generation,1,,gpt,6.2
+FrontierMath Tier 4 (v2.1) (Epoch AI; task v2.1.0; mean score),GPT-6.1 Terra,older_generation,0.926829268292683,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5,older_generation,0.717171717171717,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5 mini,older_generation,0.717171717171717,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.2,older_generation,0.732323232323232,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.4,older_generation,0.898989898989899,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Opus 4.6,older_generation,0.883838383838384,,claude-opus,5.5
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Sonnet 4.6,older_generation,0.787878787878788,,claude-sonnet,5.5
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Fable 5,older_generation,0.858585858585859,,claude-fable,5.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),DeepSeek-V3.2,older_generation,0.712121212121212,,deepseek-v,4.1
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Gemini 3.5 Flash,older_generation,0.888888888888889,,gemini,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-6 Astra,older_generation,0.95770202020202,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-6.1 Sol,older_generation,0.953914141414141,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-6 Sol,older_generation,0.943181818181818,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.6 Sol,older_generation,0.934974747474748,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Opus 5,older_generation,0.938762626262626,,claude-opus,5.5
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-6 Luna,older_generation,0.904671717171717,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GLM-5.3,older_generation,0.909090909090909,,glm,5.4
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GLM-5.3-Flash,older_generation,0.901515151515152,,glm,5.4
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Sonnet 5,older_generation,0.803030303030303,,claude-sonnet,5.5
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.4 Mini,older_generation,0.868686868686869,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Gemini 3.8 Flash,older_generation,0.953914141414141,,gemini,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.6 Terra,older_generation,0.933080808080808,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.6 Luna,older_generation,0.916035353535353,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Gemini 3.7 Flash,older_generation,0.948232323232323,,gemini,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GLM-5.2,older_generation,0.918560606060606,,glm,5.4
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-6.1 Terra,older_generation,0.943181818181818,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GLM-5.1,older_generation,0.898989898989899,,glm,5.4
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Qwen3.6-Plus,older_generation,0.883838383838384,,qwen,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Qwen3.7-Max,older_generation,0.909090909090909,,qwen,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Qwen3.7-Plus,older_generation,0.878787878787879,,qwen,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Claude Opus 4.7,older_generation,0.863636363636364,,claude-opus,5.5
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),GPT-5.4 nano,older_generation,0.722222222222222,,gpt,6.2
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Gemini 3.5 Flash-Lite,older_generation,0.833333333333333,,gemini,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Gemini 3.6 Flash,older_generation,0.941287878787879,,gemini,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Qwen 3.6 Flash,older_generation,0.833333333333333,,qwen,4.0
+GPQA Diamond (Epoch AI; task v1.0.11; mean score),Qwen3.7 Flash,older_generation,0.823232323232323,,qwen,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-4.1,older_generation,0.311,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-4.1 mini,older_generation,0.127,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5,older_generation,0.501,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.1,older_generation,0.48,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.2,older_generation,0.371,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.4,older_generation,0.451,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.4-Pro,older_generation,0.463,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.5,older_generation,0.63,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude Opus 4.6,older_generation,0.47,,claude-opus,5.5
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude Sonnet 4.6,older_generation,0.328,,claude-sonnet,5.5
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude 3 Opus,older_generation,0.126,,claude-opus,5.5
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Gemini 3.5 Flash,older_generation,0.662,,gemini,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Qwen3-Max,older_generation,0.487487487487488,,qwen,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-6 Astra,older_generation,0.756,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-6.1 Sol,older_generation,0.739,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-6 Sol,older_generation,0.607,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude Fable 5.1,older_generation,0.708,,claude-fable,5.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-6 Luna,older_generation,0.414,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GLM-5.3,older_generation,0.41,,glm,5.4
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude Sonnet 5,older_generation,0.337,,claude-sonnet,5.5
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.4 Mini,older_generation,0.294,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Gemini 3.8 Flash,older_generation,0.697,,gemini,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Gemini 3.7 Flash,older_generation,0.692,,gemini,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GLM-5.2,older_generation,0.342,,glm,5.4
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-6.1 Terra,older_generation,0.573,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GLM-5.1,older_generation,0.34,,glm,5.4
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Qwen3.6-Plus,older_generation,0.441441441441441,,qwen,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Qwen3.7-Max,older_generation,0.557673019057171,,qwen,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Claude Opus 4.7,older_generation,0.517,,claude-opus,5.5
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GLM-4.7,older_generation,0.322,,glm,5.4
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),GPT-5.4 nano,older_generation,0.117,,gpt,6.2
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Gemini 3.6 Flash,older_generation,0.662,,gemini,4.0
+SimpleQA Verified (Epoch AI; task v1.2.0; mean score),Qwen 3.6 Flash,older_generation,0.159159159159159,,qwen,4.0
+BeyondHLE-Expert (SkyEval; 20260803),Gemini 3.1 Pro,older_generation,0.238,,gemini,3.5
+CC-OCR V2 (SkyEval; 20260508),Qwen3.5 Plus,older_generation,0.7303,,qwen,3.6
+复杂指令遵循 (SkyEval; 20260417),Gemini 3 Pro,older_generation,0.7109,,gemini,3.1
+复杂指令遵循 (SkyEval; 20260417),Gemini 3 Flash,older_generation,0.6937,,gemini,3.1
+复杂指令遵循 (SkyEval; 20260417),Qwen3-Max,older_generation,0.5573,,qwen,3.5
+复杂指令遵循 (SkyEval; 20260417),MiniMax-M2,older_generation,0.5151,,minimax-m,2.5
+复杂指令遵循 (SkyEval; 20260417),MiniMax-M2.1,older_generation,0.5763,,minimax-m,2.5
+复杂指令遵循 (SkyEval; 20260417),GLM-4.7,older_generation,0.5946,,glm,5.1
+复杂指令遵循 (SkyEval; 20260417),GLM 5.0,older_generation,0.6555,,glm,5.1
+法律实务 (SkyEval; 20260423),Gemini 2.5 Flash,older_generation,0.6207,,gemini,3.1
+法律实务 (SkyEval; 20260423),Gemini 2.5 Pro,older_generation,0.6405,,gemini,3.1
+法律实务 (SkyEval; 20260423),Gemini 3 Pro,older_generation,0.6635,,gemini,3.1
+法律实务 (SkyEval; 20260423),Qwen3-Max,older_generation,0.6475,,qwen,3.5
+法律实务 (SkyEval; 20260423),GLM-4.6,older_generation,0.6049,,glm,5.0
+法律实务 (SkyEval; 20260423),GLM-4.7,older_generation,0.5544,,glm,5.0
+HalluFact (SkyEval; 20260417),GPT-5.1,older_generation,0.5383,,gpt,5.2
+HalluFact (SkyEval; 20260417),Qwen3-Max,older_generation,0.5692,,qwen,3.5
+HalluFact (SkyEval; 20260417),GLM-4.6,older_generation,0.5124,,glm,5.1
+HalluFact (SkyEval; 20260417),MiniMax-M2.5,older_generation,0.5301,,minimax-m,2.7
+HalluFact (SkyEval; 20260417),GLM-4.7,older_generation,0.5966,,glm,5.1
+HalluFact (SkyEval; 20260417),GLM 5.0,older_generation,0.5981,,glm,5.1
+CurlingArena (SkyEval; 20260905),GPT-5.5,older_generation,0.516,,gpt,5.6
+Humanity's Last Exam (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.211,,gemini,3.0
+Humanity's Last Exam (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.169,,glm,5.0
+Humanity's Last Exam (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.193,,glm,5.0
+Humanity's Last Exam (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.134,,minimax-m,2.5
+Humanity's Last Exam (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.254,,glm,5.0
+AIME 2025 (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.887,,gemini,3.0
+AIME 2025 (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.858,,glm,5.0
+AIME 2025 (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.903,,glm,5.0
+AIME 2025 (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.791,,minimax-m,2.5
+AIME 2025 (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.954,,glm,5.0
+MMLU-Pro (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.858,,gemini,3.0
+MMLU-Pro (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.827,,glm,5.0
+MMLU-Pro (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.83,,glm,5.0
+MMLU-Pro (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.816,,minimax-m,2.5
+MMLU-Pro (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.84,,glm,5.0
+LiveCodeBench (v6) (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.713,,gemini,3.0
+LiveCodeBench (v6) (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.65,,glm,5.0
+LiveCodeBench (v6) (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.782,,glm,5.0
+LiveCodeBench (v6) (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.74,,minimax-m,2.5
+LiveCodeBench (v6) (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.838,,glm,5.0
+GPQA Diamond (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.847,,gemini,3.0
+GPQA Diamond (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.795,,glm,5.0
+GPQA Diamond (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.804,,glm,5.0
+GPQA Diamond (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.787,,minimax-m,2.5
+GPQA Diamond (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.869,,glm,5.0
+IFEval (CompassAcademic; 2026-03-09),Gemini 2.5 Pro,older_generation,0.9,,gemini,3.0
+IFEval (CompassAcademic; 2026-03-09),GLM-4.5,older_generation,0.854,,glm,5.0
+IFEval (CompassAcademic; 2026-03-09),GLM-4.6,older_generation,0.887,,glm,5.0
+IFEval (CompassAcademic; 2026-03-09),MiniMax-M2,older_generation,0.902,,minimax-m,2.5
+IFEval (CompassAcademic; 2026-03-09),GLM-4.7,older_generation,0.902,,glm,5.0
+Spec2Repo (SkyEval; Index 1.0),GPT-6 Astra,older_generation,0.6,,gpt,6.1
+Spec2Repo (SkyEval; Index 1.0),GPT-6 Sol,older_generation,0.34,,gpt,6.1
+Spec2Repo (SkyEval; Index 1.0),GPT-6 Luna,older_generation,0.12,,gpt,6.1
+Spec2Repo (SkyEval; Index 1.0),GLM-5.3-Flash,older_generation,0.1,,glm,5.4
+Spec2Repo (SkyEval; Index 1.0),Qwen3.8-Max,older_generation,0.1,,qwen,4.0
+Spec2Repo (SkyEval; Index 1.0),MiniMax-M3,older_generation,0.08,,minimax-m,3.1
+Spec2Repo (SkyEval; Index 1.0),Qwen3.8 Flash,older_generation,0.02,,qwen,4.0
+Terminal Bench S (SkyEval; Index 1.0),GPT-6 Astra,older_generation,0.3061,,gpt,6.1
+Terminal Bench S (SkyEval; Index 1.0),GPT-6 Sol,older_generation,0.26,,gpt,6.1
+Terminal Bench S (SkyEval; Index 1.0),Claude Opus 5,older_generation,0.2,,claude-opus,5.5
+Terminal Bench S (SkyEval; Index 1.0),GPT-6 Luna,older_generation,0.18,,gpt,6.1
+Terminal Bench S (SkyEval; Index 1.0),GLM-5.3-Flash,older_generation,0.16,,glm,5.4
+Terminal Bench S (SkyEval; Index 1.0),Qwen3.8-Max,older_generation,0.22,,qwen,4.0
+Terminal Bench S (SkyEval; Index 1.0),MiniMax-M3,older_generation,0.08,,minimax-m,3.1
+Terminal Bench S (SkyEval; Index 1.0),Qwen3.8 Flash,older_generation,0.16,,qwen,4.0
+VLMBench (SkyEval; Index 1.0),GPT-6 Astra,older_generation,0.595,,gpt,6.1
+VLMBench (SkyEval; Index 1.0),GPT-6 Sol,older_generation,0.5333,,gpt,6.1
+VLMBench (SkyEval; Index 1.0),Claude Opus 5,older_generation,0.5383,,claude-opus,5.5
+VLMBench (SkyEval; Index 1.0),GPT-6 Luna,older_generation,0.415,,gpt,6.1
+VLMBench (SkyEval; Index 1.0),GLM-5.3-Flash,older_generation,0.4583,,glm,5.4
+VLMBench (SkyEval; Index 1.0),Qwen3.8-Max,older_generation,0.5117,,qwen,4.0
+VLMBench (SkyEval; Index 1.0),MiniMax-M3,older_generation,0.3533,,minimax-m,3.1
+VLMBench (SkyEval; Index 1.0),Qwen3.8 Flash,older_generation,0.47,,qwen,4.0
+BeyondHLE (SkyEval; Index 1.0),GPT-6 Astra,older_generation,0.2105,,gpt,6.1
+BeyondHLE (SkyEval; Index 1.0),GPT-6 Sol,older_generation,0.2083,,gpt,6.1
+BeyondHLE (SkyEval; Index 1.0),Claude Opus 5,older_generation,0.212,,claude-opus,5.5
+BeyondHLE (SkyEval; Index 1.0),GPT-6 Luna,older_generation,0.1658,,gpt,6.1
+BeyondHLE (SkyEval; Index 1.0),GLM-5.3-Flash,older_generation,0.1451,,glm,5.4
+BeyondHLE (SkyEval; Index 1.0),Qwen3.8-Max,older_generation,0.1693,,qwen,4.0
+BeyondHLE (SkyEval; Index 1.0),MiniMax-M3,older_generation,0.1406,,minimax-m,3.1
+BeyondHLE (SkyEval; Index 1.0),Qwen3.8 Flash,older_generation,0.1459,,qwen,4.0
+WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),Claude Opus 5,older_generation,0.3319,,claude-opus,5.5
+WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),GLM-5.3-Flash,older_generation,0.2374,,glm,5.4
+WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),Qwen3.8-Max,older_generation,0.2098,,qwen,4.0
+WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),MiniMax-M3,older_generation,0.0065,,minimax-m,3.1
+WorkEval (SkyEval; Index 1.0; Hard; ClaudeCode),Qwen3.8 Flash,older_generation,0.147,,qwen,4.0
+WorkEval (SkyEval; Index 1.0; Hard; Codex),GPT-6 Astra,older_generation,0.3626,,gpt,6.1
+WorkEval (SkyEval; Index 1.0; Hard; Codex),GPT-6 Sol,older_generation,0.2923,,gpt,6.1
+WorkEval (SkyEval; Index 1.0; Hard; Codex),GPT-6 Luna,older_generation,0.2415,,gpt,6.1
+AA-LCR [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.74,,claude-opus,4.6
+AA-LCR [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.62,,minimax-m,2.5
+AA-LCR [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.743,,gpt,5.6
+Agent's Last Exam (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.252,,deepseek-v,4.1
+Agent's Last Exam (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.257,,deepseek-v,4.1
+Agents' Last Exam [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.536,,gpt,6.0
+Agents' Last Exam [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Sol,older_generation,0.5276,,gpt,6.0
+Agents' Last Exam [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Luna,older_generation,0.5037,,gpt,6.0
+Agents' Last Exam [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.266,,gpt,5.6
+Agents' Last Exam [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.469,,gpt,5.6
+Agents' Last Exam v1.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.7314293819,,gpt,6.2
+Agents' Last Exam v1.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.7245202634,,gpt,6.2
+Agents' Last Exam (ALE-CLI) [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.238,,glm,5.3
+AIME 2026 [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.954,,glm,5.1
+AIME25 [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.91,,claude-opus,4.6
+AIME25 [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.83,,minimax-m,2.5
+AndroidBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.565,,qwen,3.8
+APEX-Agents [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.184,,gemini,3.1
+APEX-Agents [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.385,,gpt,5.6
+ARC-AGI-2 (ARC Prize Verified) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.311,,gemini,3.1
+AutomationBench [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.314,,claude-fable,5.2
+AutomationBench [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.174,,claude-fable,5.1
+AutomationBench [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.181,,gpt,6.0
+AutomationBench [Vendor report: latest_openai_introducing-gpt-6-1-sol],GPT-6 Astra,older_generation,0.414,,gpt,6.1
+AutomationBench [Vendor report: latest_openai_introducing-gpt-6-1-sol],GPT-6 Sol,older_generation,0.3196,,gpt,6.1
+AutomationBench [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Sol,older_generation,0.288,,gpt,6.0
+AutomationBench [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Luna,older_generation,0.17,,gpt,6.0
+AutomationBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.227,,gpt,5.6
+AutomationBench [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.129,,gpt,5.6
+AutomationBench 1.0.6 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.414,,gpt,6.2
+AutomationBench 1.0.6 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.361,,gpt,6.2
+AutomationBench (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.377,,deepseek-v,4.1
+AutomationBench (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.432,,deepseek-v,4.1
+AutomationBench (v1.0.6) [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.262,,glm,5.3
+AutomationBench (Zapier; no fallback) [Vendor report: anthropic_claude_opus_5_5],GPT-5.6 Sol,older_generation,0.288,,gpt,6.0
+AutomationBench (Zapier; no fallback) [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.269,,claude-opus,5.5
+BabyVision (with python) [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.836,,gpt,5.6
+BenchCAD [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.675,,claude-fable,5.1
+BenchCAD [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.833,,gpt,6.0
+BenchCAD [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.444,,gpt,5.6
+BenchCAD 2.1 Core [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.626,,gpt,6.2
+BenchCAD 2.1 Core [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.526,,gpt,6.2
+BenchCAD (python tool) [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.558,,gpt,5.6
+Big Finance Bench [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.49,,gpt,5.6
+BrowseComp [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.62,,glm,5.1
+BrowseComp [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.904,,gpt,6.0
+BrowseComp [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.844,,gpt,5.6
+BrowseComp [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.844,,gpt,5.6
+BrowseComp (Search + Python + Browse) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.592,,gemini,3.1
+BrowseComp (w/ Context Manage) [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.759,,glm,5.1
+Capture-the-Flag Challenges [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.881,,gpt,5.6
+Chartography (no tools) [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.448,,claude-fable,5.2
+Chartography (no tools) [Vendor report: anthropic_claude_haiku_5_5],Claude Haiku 4.5,older_generation,0.064,,claude-haiku,5.5
+Chartography (no tools) [Vendor report: latest_anthropic_claude-sonnet-5-5],Claude Sonnet 5,older_generation,0.156,,claude-sonnet,5.5
+Chartography (no tools) [Vendor report: verified-chartography-surge-no-tools],GPT-6 Astra,older_generation,0.71,,gpt,6.2
+Chartography (with tools) [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.834,,claude-opus,5.5
+CorpFin v2 [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.684,,gpt,5.6
+CoWorkBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.646,,qwen,3.8
+CritPt [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.271,,gpt,5.6
+CursorBench 4.0 [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.466,,claude-opus,5.5
+CursorBench 4.0 [Vendor report: latest_anthropic_claude-sonnet-5-5],Claude Sonnet 5,older_generation,0.341,,claude-sonnet,5.5
+CyberGym [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.772,,glm,5.3
+CyberGym (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.767,,deepseek-v,4.1
+CyberGym (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.833,,deepseek-v,4.1
+DeepSWE [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.67,,gpt,5.6
+DeepSWE 1.1 [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.699,,claude-fable,5.1
+DeepSWE 1.1 [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.727,,gpt,6.0
+DeepSWE 1.1 [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.67,,gpt,5.6
+DeepSWE 1.1 [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.216,,qwen,3.8
+DeepSWE 1.1 [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.462,,glm,5.3
+DeepSWE 1.1 (Resolved) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.544,,deepseek-v,4.1
+DeepSWE 1.1 (Resolved) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.627,,deepseek-v,4.1
+ExploitBench [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.479,,gpt,5.6
+ExploitBench [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.244,,glm,5.3
+ExploitGym [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.151,,gpt,5.6
+ExploitGym (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.018,,deepseek-v,4.1
+ExploitGym (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.054,,deepseek-v,4.1
+Finance Agent v2 [Vendor report: verified-vals-finance-agent-v2],GPT-5.5,older_generation,0.518,,gpt,6.0
+Finance Agent v2 [Vendor report: verified-vals-finance-agent-v2],Claude Fable 5,older_generation,0.563,,claude-fable,5.1
+Finance Agent v2 [Vendor report: verified-vals-finance-agent-v2],GPT-5.6 Sol,older_generation,0.538,,gpt,6.0
+Finance Agent v2 [Vendor report: verified-vals-finance-agent-v2],Claude Opus-4.8,older_generation,0.539,,claude-opus,5.5
+FrontierCode [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Sol,older_generation,0.475,,gpt,6.0
+FrontierCode [Vendor report: latest_openai_introducing-gpt-6-sol-and-luna],GPT-5.6 Luna,older_generation,0.398,,gpt,6.0
+FrontierCode 1.1 (Extended) [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.649,,claude-fable,5.1
+FrontierCode 1.1 (Extended) [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.606,,gpt,6.0
+FrontierCode 1.1 (Main) [Vendor report: anthropic_claude_opus_5_5],GPT-5.6 Sol,older_generation,0.475,,gpt,6.0
+FrontierCode 1.1 (Main) [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.48,,claude-opus,5.5
+FrontierCode 1.1 (Main) [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.535,,claude-fable,5.1
+FrontierCode 1.1 (Main) [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.475,,gpt,6.0
+FrontierCode 2.0 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.428,,gpt,6.2
+FrontierCode 2.0 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.39,,gpt,6.2
+FrontierMath Tier 1-3 (v2) [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.853,,gpt,5.6
+FrontierMath Tier 4 (v2) [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.902,,claude-fable,5.1
+FrontierMath Tier 4 (v2) [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.83,,gpt,6.0
+FrontierMath Tier 4 (v2) [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.725,,gpt,5.6
+FrontierSWE [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.649,,gpt,5.6
+FrontierSWE [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.407,,qwen,3.8
+FrontierSWE [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.675,,glm,5.3
+FrontierSWE 2 [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.563,,claude-fable,5.2
+gdp.pdf [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.26,,gpt,5.6
+GeneBench Pro [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.12,,gpt,5.6
+GPQA Diamond [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.86,,glm,5.1
+GPQA Diamond [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.926,,claude-fable,5.1
+GPQA Diamond [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.946,,gpt,6.0
+GPQA Diamond [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.87,,claude-opus,4.6
+GPQA Diamond [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.83,,minimax-m,2.5
+GPQA Diamond [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.935,,gpt,5.6
+GPQA Diamond [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.936,,gpt,5.6
+GPQA Diamond [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.924,,qwen,3.8
+GPQA Diamond [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.904,,qwen,3.7
+GPQA Diamond [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.904,,qwen,3.7
+GPQA Diamond (no tools) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.919,,gemini,3.1
+GPQA Diamond (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.899,,deepseek-v,4.1
+GPQA Diamond (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.924,,deepseek-v,4.1
+GraphWalks BFS 1mil f1 [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.454,,gpt,5.6
+GraphWalks BFS 256k f1 [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.737,,gpt,5.6
+Harvey Lab-AA [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.863,,gpt,5.6
+Harvey-LAB-AA v1.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.086,,gpt,6.2
+Harvey-LAB-AA v1.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.069,,gpt,6.2
+HLE-Diamond [Vendor report: verified-hle-diamond-aa],GPT-6.1 Terra,older_generation,0.473,,gpt,6.2
+HMMT 2026 Feb [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.878,,qwen,3.7
+HMMT 2026 Feb [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.878,,qwen,3.7
+HMMT Feb. 2026 [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.828,,glm,5.1
+HMMT Nov. 2025 [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.969,,glm,5.1
+Humanity's Last Exam [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.305,,glm,5.1
+Humanity's Last Exam [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.414,,qwen,3.8
+Humanity's Last Exam [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.288,,qwen,3.7
+Humanity's Last Exam [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.288,,qwen,3.7
+"Humanity's Last Exam (full set, text + MM) (no tools) [Vendor report: google_gemini_3_1_pro_card]",Gemini 3 Pro,older_generation,0.375,,gemini,3.1
+"Humanity's Last Exam (full set, text + MM) (Search (blocklist) + Code) [Vendor report: google_gemini_3_1_pro_card]",Gemini 3 Pro,older_generation,0.458,,gemini,3.1
+Humanity's Last Exam (no tools) [Vendor report: anthropic_claude_haiku_5_5],Claude Haiku 4.5,older_generation,0.102,,claude-haiku,5.5
+Humanity's Last Exam (no tools) [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.284,,claude-opus,4.6
+Humanity's Last Exam (no tools) [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.222,,minimax-m,2.5
+Humanity's Last Exam (with tools) [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.656,,claude-fable,5.2
+Humanity's Last Exam (with tools) [Vendor report: anthropic_claude_haiku_5_5],Claude Haiku 4.5,older_generation,0.187,,claude-haiku,5.5
+Humanity's Last Exam (with tools) [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.636,,claude-opus,5.5
+Humanity's Last Exam (with tools) [Vendor report: latest_anthropic_claude-sonnet-5-5],Claude Sonnet 5,older_generation,0.549,,claude-sonnet,5.5
+Humanity's Last Exam (with Tools) [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.504,,glm,5.1
+Humanity's Last Exam (with tools) [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.638,,claude-fable,5.1
+Humanity's Last Exam (with tools) [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.502,,qwen,3.7
+Humanity's Last Exam (with Tools) [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.547,,glm,5.3
+Humanity's Last Exam (with tools) (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.515,,deepseek-v,4.1
+Humanity's Last Exam (with tools) (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.6,,deepseek-v,4.1
+IFBench [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.58,,claude-opus,4.6
+IFBench [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.7,,minimax-m,2.5
+Internal Data Science Tasks [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.305,,gpt,6.0
+Internal Database Migration Tasks [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.503,,claude-fable,5.1
+Internal Database Migration Tasks [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.427,,gpt,6.0
+Internal Design Tasks [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.474,,gpt,6.0
+JobBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.383,,gpt,5.6
+KernelGen 1P [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.293,,gpt,5.6
+Kimi Code Bench 2.0 [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.69,,gpt,5.6
+Legal Research Bench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.404,,gpt,5.6
+LifeSciBench [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.504,,gpt,5.6
+LifeVal [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.798,,gpt,6.2
+LifeVal [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.795,,gpt,6.2
+LiveCodeBench [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.871,,qwen,3.7
+LiveCodeBench [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.871,,qwen,3.7
+MathArena Apex (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.586,,deepseek-v,4.1
+MathArena Apex (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.653,,deepseek-v,4.1
+MathVision [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.88,,qwen,3.7
+MCP Atlas [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.541,,gemini,3.1
+MCP Atlas [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.828,,gpt,5.6
+MCP Atlas [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.741,,qwen,3.7
+MCP Atlas [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.741,,qwen,3.7
+MCP Atlas (Public Set) [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.692,,glm,5.1
+MCPMark-Verified [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.929,,gpt,5.6
+MLS-Bench-Lite [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.355,,gpt,5.6
+MLS-Bench-Lite [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.317,,qwen,3.8
+MMLU-Pro [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.885,,qwen,3.7
+MMLU-Pro [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.885,,qwen,3.7
+MMLU-ProX [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.847,,qwen,3.7
+MMLU-ProX [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.847,,qwen,3.7
+MMLU-Redux [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.945,,qwen,3.7
+MMLU-Redux [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.945,,qwen,3.7
+MMMLU [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.918,,gemini,3.1
+MMMLU [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.895,,qwen,3.7
+MMMLU [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.895,,qwen,3.7
+MMMU-Pro [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.788,,qwen,3.7
+MMMU-Pro (no tools) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.81,,gemini,3.1
+MMMU-Pro (no tools) [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.812,,gpt,5.6
+MMMU-Pro (with tools) [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.832,,gpt,5.6
+MMVU [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.817,,gpt,5.6
+MRCR v2 (8-needle) (128k (average)) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.77,,gemini,3.1
+MRCR v2 (8-needle) (1M (pointwise)) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.263,,gemini,3.1
+NanoGPT [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.0265,,gpt,5.6
+NL2Repo [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.489,,glm,5.3
+NL2Repo-Bench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.472,,qwen,3.8
+OfficeQA Pro [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.609,,gpt,5.6
+OmniDocBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.894,,gpt,5.6
+OpenAI MRCR v2 8-needle 256K-512K [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.915,,gpt,6.0
+OpenAI MRCR v2 8-needle 256K-512K [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.815,,gpt,5.6
+OpenAI MRCR v2 8-needle 512K-1M [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.738,,gpt,6.0
+OpenAI MRCR v2 8-needle 512K-1M [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.74,,gpt,5.6
+OSWorld 2.0 [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.495,,gpt,5.6
+OSWorld 2.0 [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.475,,gpt,5.6
+"OSWorld 2.0 (v2026.08.08, offline set, partial score) [Vendor report: latest_openai_gpt-6-astra]",GPT-5.6 Sol,older_generation,0.657,,gpt,6.0
+"OSWorld 2.1 (offline set, partial) [Vendor report: anthropic_claude_fable_5_2]",Claude Fable 5.1,older_generation,0.835,,claude-fable,5.2
+OSWorld 2.1 (Offline subset) [Vendor report: anthropic_claude_haiku_5_5],Claude Haiku 4.5,older_generation,0.157,,claude-haiku,5.5
+OSWorld 2.1 (partial) [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.74,,claude-opus,5.5
+OSWorld 2.1 (partial) [Vendor report: latest_anthropic_claude-sonnet-5-5],Claude Sonnet 5,older_generation,0.57,,claude-sonnet,5.5
+OSWorld-Verified [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.79,,gpt,5.6
+OSWorld-Verified [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.625,,qwen,3.7
+PaperBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.648,,qwen,3.8
+PerceptionBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.558,,gpt,5.6
+PostTrainBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.284,,gpt,5.6
+PostTrainBench [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.317,,glm,5.3
+PostTrainBench Lite [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.388,,gpt,5.6
+ProgramBench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.708,,gpt,5.6
+ProgramBench (Almost Solved) [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.095,,glm,5.3
+ProgramBench (Almost@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.155,,deepseek-v,4.1
+QwenQoderBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.368,,qwen,3.8
+QwenSWEBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.634,,qwen,3.8
+Real-world tool use Toolathlon Verified (Pass@1) [Vendor report: latest_hf_qwen_qwen3.8-flash-next],Qwen3.7-Plus,older_generation,0.506,,qwen,3.8
+ResearchRubrics [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.64,,gpt,5.6
+RoboDojo Sim [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.276,,claude-fable,5.2
+RSI Index [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.417,,gpt,5.6
+SaaS-Bench [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.438,,gpt,5.6
+SciCode [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.56,,gemini,3.1
+SciCode [Vendor report: minimax_m2_5_model_card],Claude Opus 4.5,older_generation,0.5,,claude-opus,4.6
+SciCode [Vendor report: minimax_m2_5_model_card],MiniMax-M2.1,older_generation,0.41,,minimax-m,2.5
+SciCode [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.561,,gpt,5.6
+SciCode [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.414,,qwen,3.7
+SciCode [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.414,,qwen,3.7
+ScreenSpot-Pro (no tools) [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.769,,gpt,6.0
+SEC-Bench Pro [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.458,,gpt,5.6
+SEC-Bench Pro (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.309,,deepseek-v,4.1
+SEC-Bench Pro (Pass@1) [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.564,,deepseek-v,4.1
+SkillsBench [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.612,,qwen,3.8
+SpreadsheetBench 2 [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.291,,gpt,5.6
+SWE-bench Pro [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.551,,glm,5.1
+SWE-bench Pro [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.594,,gpt,5.6
+SWE-bench Pro [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.606,,qwen,3.8
+SWE-bench Pro (Public) (Single attempt) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.433,,gemini,3.1
+SWE-bench Verified (Single attempt) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.762,,gemini,3.1
+SWE-Marathon [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.14,,gpt,5.6
+SWE-Marathon 1.1 [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.194,,glm,5.3
+Terminal-Bench 2.0-Terminus [Vendor report: qwen_blog_qwen3.7],Qwen3.6-Plus,older_generation,0.616,,qwen,3.7
+Terminal-Bench 2.0-Terminus [Vendor report: qwen_blog_qwen3.7_plus],Qwen3.6-Plus,older_generation,0.616,,qwen,3.7
+Terminal-Bench 2.0 (Terminus-2) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.569,,gemini,3.1
+Terminal-Bench 2.0 (Terminus-2) [Vendor report: latest_hf_zai-org_glm-5.1],GLM-5,older_generation,0.562,,glm,5.1
+Terminal-Bench 2.1 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.827,,deepseek-v,4.1
+Terminal-Bench 2.1 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.879,,deepseek-v,4.1
+Terminal-Bench 2.1 [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.834,,gpt,5.6
+Terminal-Bench 2.1 [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.856,,gpt,5.6
+Terminal-Bench 2.1 [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.745,,qwen,3.8
+Terminal-Bench 2.1 [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.81,,glm,5.3
+Terminal-Bench 3.0 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.076,,deepseek-v,4.1
+Terminal-Bench 3.0 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.118,,deepseek-v,4.1
+Terminal-Bench 3.0 [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.046,,glm,5.3
+Terminal-Bench 4.0 [Vendor report: anthropic_claude_haiku_5_5],Claude Haiku 4.5,older_generation,0,,claude-haiku,5.5
+Terminal-Bench 4.0 [Vendor report: anthropic_claude_opus_5_5],GPT-5.6 Sol,older_generation,0.373,,gpt,6.0
+Terminal-Bench 4.0 [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.523,,claude-opus,5.5
+Terminal-Bench 4.0 [Vendor report: latest_anthropic_claude-sonnet-5-5],Claude Sonnet 5,older_generation,0.103,,claude-sonnet,5.5
+Terminal-Bench 4.0 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Flash,older_generation,0.07,,deepseek-v,4.1
+Terminal-Bench 4.0 [Vendor report: latest_hf_deepseek-ai_deepseek-v4.1-flash],DS-V4-Pro,older_generation,0.124,,deepseek-v,4.1
+Terminal-Bench 4.0 [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.445,,claude-fable,5.1
+Terminal-Bench 4.0 [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.373,,gpt,6.0
+Terminal-Bench-Science 0.1 [Vendor report: anthropic_claude_opus_5_5],GPT-5.6 Sol,older_generation,0.224,,gpt,6.0
+Terminal-Bench-Science 0.1 [Vendor report: anthropic_claude_opus_5_5],Claude Opus 5,older_generation,0.29,,claude-opus,5.5
+Terminal-Bench-Science 0.1 [Vendor report: latest_openai_gpt-6-astra],Claude Fable 5,older_generation,0.214,,claude-fable,5.1
+Terminal-Bench-Science 0.1 [Vendor report: latest_openai_gpt-6-astra],GPT-5.6 Sol,older_generation,0.224,,gpt,6.0
+Terminal-Bench-Science 0.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6 Astra,older_generation,0.681,,gpt,6.2
+Terminal-Bench-Science 0.1 [Vendor report: latest_openai_introducing-gpt-6-2-astra-sol],GPT-6.1 Sol,older_generation,0.57,,gpt,6.2
+Toolathlon [Vendor report: openai_gpt_5_6],GPT-5.5,older_generation,0.556,,gpt,5.6
+Toolathlon-Verified [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.735,,gpt,5.6
+Toolathlon Verified [Vendor report: zhipu_glm_5_3_model_card],GLM-5.2,older_generation,0.599,,glm,5.3
+Video-MME (w. sub) [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.893,,gpt,5.6
+WANDR (relaxed score) [Vendor report: anthropic_claude_fable_5_2],Claude Fable 5.1,older_generation,0.687,,claude-fable,5.2
+WideSearch [Vendor report: qwen_3_8_max_model_card],Qwen3.7-Max,older_generation,0.752,,qwen,3.8
+Work360 (Work360 overall aggregate (publisher report)) [Vendor report: qwen_blog_qwen4_max],Qwen3.8-Max,older_generation,0.4774,,qwen,4.0
+WorldVQA ForceAnswer [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.385,,gpt,5.6
+τ2-bench (Retail) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.853,,gemini,3.1
+τ2-bench (Telecom) [Vendor report: google_gemini_3_1_pro_card],Gemini 3 Pro,older_generation,0.98,,gemini,3.1
+τ³-Banking [Vendor report: moonshot_kimi_k3_card],GPT-5.5,older_generation,0.313,,gpt,5.6

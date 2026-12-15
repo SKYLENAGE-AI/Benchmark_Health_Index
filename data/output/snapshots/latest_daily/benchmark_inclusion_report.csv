@@ -1,0 +1,976 @@
+Benchmark,Disc_Valid_Count,Sat_Valid_Count,Impact_Evaluated_Count,Disc_Eligible,Sat_Eligible,Impact_Eligible,Included_In_Final,Exclusion_Reason
+AceBench,3,3,3,True,True,True,True,Included
+AdvancedIF,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AetherCode,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Agent Startup Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AGI-Eval,3,3,3,True,True,True,True,Included
+Aider Polyglot,21,21,21,True,True,True,True,Included
+AIME 2024,33,33,33,True,True,True,True,Included
+AIME 2025,62,62,62,True,True,True,True,Included
+AInstein Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AlignmentBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+All-Angles,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Alnstein-SWE-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AlpacaEval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AlpacaEval2.0,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AMC-2023,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AMC-2024,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AMO-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Android Daily,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AndroidWorld,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Apex,4,4,4,True,True,True,True,Included
+Apex Shortlist,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ARC-AGI,12,12,12,True,True,True,True,Included
+ARC-AGI-2,16,16,16,True,True,True,True,Included
+ARC-Challenge,3,3,3,True,True,True,True,Included
+ARC-Easy,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ArcAGI1-Image,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ArcAGI2-Image,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ArtifactsBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ASDiv,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AutoLogi,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BABE,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BankerToolBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BBEH,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BBH,11,11,11,True,True,True,True,Included
+BC-VL,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BetterChartQA,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Beyond AIME,6,6,6,True,True,True,True,Included
+BFCL multi-turn,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BFCL-v3,10,10,10,True,True,True,True,Included
+BigLaw Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BIOBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BioMysteryBench hard,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BioMysteryBench human solved,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BioPipelineBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BixBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Blink,6,6,6,True,True,True,True,Included
+Blueprint-Bench 2,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp Long Context 128k,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp Long Context 256k,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp-Plus,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp-ZH,12,12,12,True,True,True,True,Included
+BRUMO 2025,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+C-Eval,13,13,13,True,True,True,True,Included
+C-SimpleQA,17,17,17,True,True,True,True,Included
+C3,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Capture-the-Flags challenge tasks (Internal),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Backend Engineering (Pass@1),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Build Next.js (BSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Build React (BSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Build Svelte (BSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Build Vue (BSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend HTML (CSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend HTML (ISR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend React (CSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend React (ISR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend Vue (CSR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Frontend Vue (ISR),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Long-horizon Chained Tasks (Pass@1),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-Bench-V2 / Long-horizon Repo Exploration (Pass@1),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CC-OCR,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CCBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CCPM,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CELLO,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CF-Div2-Stepfun-cpp,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CFBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CFEval(no limited),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CGBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ChartQAPro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CharXiv-Descriptive,5,5,5,True,True,True,True,Included
+CharXiv-Reasoning,22,22,22,True,True,True,True,Included
+Claw-Eval,6,6,6,True,True,True,True,Included
+ClawEval-MM,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Claweval-v1.1,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CLI-bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CLUEWSC,7,7,7,True,True,True,True,Included
+CM17K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CMATH,3,3,3,True,True,True,True,Included
+CMMLU,10,10,10,True,True,True,True,Included
+CN-Middle-School-24,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CNMO 2024,4,4,4,True,True,True,True,Included
+Codeforces-Acc,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Codeforces-Rating(no limited),13,13,13,True,True,True,True,Included
+CodeSimpleQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+COLLIE,8,8,8,True,True,True,True,Included
+Complex Workfow,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ComplexFuncBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ContPhy,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CorpusQA 1M,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CountBench,6,6,6,True,True,True,True,Included
+Countix,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CountQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Creative Writing v3(no limited),6,6,6,True,True,True,True,Included
+CrossVid,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CRUX-I,3,3,3,True,True,True,True,Included
+CRUX-O,3,3,3,True,True,True,True,Included
+Customer Support Q&A,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CV-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DA-2K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DeepConsult,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DeepPlanning,3,3,3,True,True,True,True,Included
+DeepResearchBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DeepSearchQA,7,7,7,True,True,True,True,Included
+DeepSWE,28,28,28,True,True,True,True,Included
+DeR^2 Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DiscoX,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DRACO,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DROP,13,13,13,True,True,True,True,Included
+DUDE,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DynaMath,9,9,9,True,True,True,True,Included
+ECLeKTic,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Education,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Ego3D-Bench(Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EgoSchema,3,3,3,True,True,True,True,Included
+EgoTempo,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EIFBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EmbSpatialBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EMMA,3,3,3,True,True,True,True,Included
+Encyclo-K,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EQ-Bench(no limited),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ERQA,9,9,9,True,True,True,True,Included
+EvalPlus,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Expert-SWE (Internal),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ExploitBench (Cap7s),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FACTS Grounding,4,4,4,True,True,True,True,Included
+FActScore,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Finance Agent,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Finance Agent v1.1,5,5,5,True,True,True,True,Included
+FinSearchComp-global,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FinSearchComp-T3,3,3,3,True,True,True,True,Included
+FORTE,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FRAMES,5,5,5,True,True,True,True,Included
+Frontier Science Research,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FrontierCode (Diamond),36,36,36,True,True,True,True,Included
+FrontierMath,9,9,9,True,True,True,True,Included
+FrontierSci-olympiad,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FrontierSWE Dominance as of 26/6/16,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FSC-147,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FullStackBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GAIA(text only),3,3,3,True,True,True,True,Included
+GaoKao,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval,8,8,8,True,True,True,True,Included
+GDPval-AA Elo(no limited),12,12,12,True,True,True,True,Included
+GDPval-AA v2(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-MM,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-Stirrup(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-Stirrup ii,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GeneBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Global PIQA,7,7,7,True,True,True,True,Included
+GPQA,21,21,21,True,True,True,True,Included
+Graphwalks bfs 1mil,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Graphwalks bfs <128k,6,6,6,True,True,True,True,Included
+Graphwalks bfs>128k,4,4,4,True,True,True,True,Included
+Graphwalks parents 1mil,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Graphwalks parents <128k,5,5,5,True,True,True,True,Included
+Graphwalks parents>128k,4,4,4,True,True,True,True,Included
+GSM8K,10,10,10,True,True,True,True,Included
+Hallucination Leaderboard (Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Hallucination Rate (Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HalluLens LongWiki (Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HalluLens-NonExistentRefusal (Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HalluLens-PreciseWikiQA (Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Hallusion Bench,8,8,8,True,True,True,True,Included
+HealthBench,4,4,4,True,True,True,True,Included
+HealthBench Hard,3,3,3,True,True,True,True,Included
+HealthBench Hard Hallucinations (Lower-Better),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HealthBench Professional,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HellaSwag,4,4,4,True,True,True,True,Included
+HiddenMath-Hard,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HiPhO,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HLE-Verified,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HMMT Feb 2025,12,12,12,True,True,True,True,Included
+HMMT Feb 2026,9,9,9,True,True,True,True,Included
+HMMT Nov 2025,28,28,28,True,True,True,True,Included
+HumanEval+,7,7,7,True,True,True,True,Included
+HumanEval-X,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Hypersim,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+IFEval,27,27,27,True,True,True,True,Included
+IMO 2025,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+INCLUDE,8,8,8,True,True,True,True,Included
+Infographic VQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Information Extraction,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Information Processing,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+InfoVQA(test),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Intention Recognition,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Inverse IFEval,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Investment Banking Modeling Tasks (Internal),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+IOI 2025,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Kernel Bench L3,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+KernelBench Hard,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+KINA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+KOR-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Legal Agent Benchmark,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LingoQA,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveBench,6,6,6,True,True,True,True,Included
+LiveCodeBench-Pro(no limited),5,5,5,True,True,True,True,Included
+LiveCodeBench-V5,9,9,9,True,True,True,True,Included
+LiveSports-3K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveSQLBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LMArena(no limited),386,386,386,True,True,True,True,Included
+LOCA-Bench (256k),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LOFT(hard retrieval) 1M,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LOFT(hard retrieval) ≤128K,4,4,4,True,True,True,True,Included
+LogicVista,4,4,4,True,True,True,True,Included
+LongDocURL,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Longform Writing,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LongVideoBench,4,4,4,True,True,True,True,Included
+LPFQA,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MARS-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MATH-500,14,14,14,True,True,True,True,Included
+MathVerse_MINI,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MathArena Apex,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MathCanvas,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MathKangaroo,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MATHQA,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MathVerse,4,4,4,True,True,True,True,Included
+MaXIFE,4,4,4,True,True,True,True,Included
+MBPP+,9,9,9,True,True,True,True,Included
+McEval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MCP-Mark,6,6,6,True,True,True,True,Included
+MedXpertQA (Text),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Meeseeks-zh,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Minedojo Verified,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Minerva,3,3,3,True,True,True,True,Included
+MLE-Bench Lite,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MLVU,4,4,4,True,True,True,True,Included
+MM-BrowseComp,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MM-ClawBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMBench-cn v1.1,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMBench-en v1.1,5,5,5,True,True,True,True,Included
+MMBench-cn,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMBench-en,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMCU,3,3,3,True,True,True,True,Included
+MME-CC,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MME-reasoning,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMHal-Hallrate(Lower-Better),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMHal-Score,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMK12,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMLongBench-128K,3,3,3,True,True,True,True,Included
+MMLongBench-Doc,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMLU-Global,4,4,4,True,True,True,True,Included
+MMLU-ProX,8,8,8,True,True,True,True,Included
+MMLU-Redux,17,17,17,True,True,True,True,Included
+MMSearchPlus,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMSIBench,3,3,3,True,True,True,True,Included
+MMStar,12,12,12,True,True,True,True,Included
+MMT-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMVet,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMVP,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Morse-500,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MotionBench,4,4,4,True,True,True,True,Included
+MRCR-8needle,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR 128K,3,3,3,True,True,True,True,Included
+MRCR 1M,4,4,4,True,True,True,True,Included
+"MRCR-v2 (8-needle, 256k)",1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR-v2 128K,13,13,13,True,True,True,True,Included
+"MRCR-v2 (8-needle, 1M)",2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR-v2 1M,6,6,6,True,True,True,True,Included
+MTBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MTOB(full book) eng → kgv,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MTOB(full book) kgv → eng,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MTOB(half book) eng → kgv,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MTOB(half book) kgv → eng,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MTVQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MUIRBench,3,3,3,True,True,True,True,Included
+Multi-SWE-Bench,8,8,8,True,True,True,True,Included
+MultiChallenge,15,15,15,True,True,True,True,Included
+MultiIF,8,8,8,True,True,True,True,Included
+MultiPL-E,7,7,7,True,True,True,True,Included
+MUSR,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MVBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+NaturalQuestions,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+NOVA-63,4,4,4,True,True,True,True,Included
+Nuscene,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OCRBench,6,6,6,True,True,True,True,Included
+OCRBench_v2_CN,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OCRBench_v2_EN,3,3,3,True,True,True,True,Included
+OctoCodingbench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ODInW13,3,3,3,True,True,True,True,Included
+ODVBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OfficeQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OJBench,7,7,7,True,True,True,True,Included
+OIBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OlympiadBench,3,3,3,True,True,True,True,Included
+OlympiadBench-Math,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Omni-MATH,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OmniDocBench1.5 overall,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OmniMMI,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Online-Mind2Web,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 128K–256K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 16K–32K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 32K–64K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 4K–8K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 64K–128K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenAI MRCR v2 8-needle 8K–16K,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OpenRCA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OSWorld,17,17,17,True,True,True,True,Included
+OVBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OVOBench,3,3,3,True,True,True,True,Included
+PHYBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PhyX (mc-text-minimal),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PhyX (openended),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PinchBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PIQA,5,5,5,True,True,True,True,Included
+PMC-VQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Point-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PolyMATH,9,9,9,True,True,True,True,Included
+ProcBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ProfBench (Search),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+QwenClawBench,3,3,3,True,True,True,True,Included
+QwenSVG(no limited),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+QwenVision2Code(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+QwenWorldBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+QwenWebBench(no limited),3,3,3,True,True,True,True,Included
+Random Complex Tasks,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RealWorldQA,6,6,6,True,True,True,True,Included
+RefCOCO,3,3,3,True,True,True,True,Included
+RefSpatialBench,3,3,3,True,True,True,True,Included
+RepoQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RISE,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RULER @ 1M,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RW Search,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ScreenSpot-Pro,7,7,7,True,True,True,True,Included
+ScreenSpot_Desktop,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ScreenSpot_Mobile,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ScreenSpot_Web,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Seal-0,4,4,4,True,True,True,True,Included
+Search Arena(no limited),45,45,45,True,True,True,True,Included
+SecCodeBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SeePhys,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SFE,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SimpleQA,27,27,27,True,True,True,True,Included
+SimpleVQA,10,10,10,True,True,True,True,Included
+SLAKE,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SpreadSheetBench,6,6,6,True,True,True,True,Included
+StreamingBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SUNRGBD,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SuperGPQA,19,19,19,True,True,True,True,Included
+SURDS,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SVAMP,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SVG-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE Atlas-QnA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE Atlas-Test Writing,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Atlas,27,27,27,True,True,True,True,Included
+SWE-Bench Pro (Public),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Bench,63,63,63,True,True,True,True,Included
+SWE-Evo,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-fficiency,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Lancer(no limited),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Perf,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-rebench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Review,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SysBench,5,5,5,True,True,True,True,Included
+T-Eval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Tau1-bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Tau1-bench-Airline,15,15,15,True,True,True,True,Included
+Tau1-bench-Retail,15,15,15,True,True,True,True,Included
+Tau2-bench,16,16,16,True,True,True,True,Included
+Tau2-bench-Airline,12,12,12,True,True,True,True,Included
+Tau2-bench-Retail,18,18,18,True,True,True,True,Included
+Tau2-bench-Telecom,25,25,25,True,True,True,True,Included
+Tau3-bench,4,4,4,True,True,True,True,Included
+TempCompass,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Terminal-Bench,15,15,15,True,True,True,True,Included
+Terminal-Bench-V2,30,30,30,True,True,True,True,Included
+TextVQA(val),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TIR-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TOMATO,3,3,3,True,True,True,True,Included
+TreeBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TVBench,3,3,3,True,True,True,True,Included
+U-Artifacts,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+USAMO 2025,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+USAMO 2026,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+V*,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VCRBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Vending-Bench(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Vending-Bench 2(no limited),5,5,5,True,True,True,True,Included
+Vibe,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Vibe-Eval,4,4,4,True,True,True,True,Included
+Vibe-Pro,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VIBE-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Video-MME,11,11,11,True,True,True,True,Included
+Video-MMMU,13,13,13,True,True,True,True,Included
+VideoEval-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VideoHolmes,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VideoReasonBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VideoSimpleQA,3,3,3,True,True,True,True,Included
+VisFactor,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ViSpeak,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VisualPuzzle,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VisuLogic,3,3,3,True,True,True,True,Included
+VitaBench,7,7,7,True,True,True,True,Included
+ViVerBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VLADBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VLMsAreBiased,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VLMsAreBlind,3,3,3,True,True,True,True,Included
+VPCT,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WebArena,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WeMath,6,6,6,True,True,True,True,Included
+WinoGrande,4,4,4,True,True,True,True,Included
+WMT24++,4,4,4,True,True,True,True,Included
+Workspace Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WorldTravel multi-modal,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WorldTravel text,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WorldVQA,5,5,5,True,True,True,True,Included
+WritingBench,7,7,7,True,True,True,True,Included
+xbench-DeepSearch-2505,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+xbench-DeepSearch-2510,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+xDailyBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XLRS-Bench (macro),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XpertBench Edu,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XpertBench Fin,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XpertBench Humanities,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XpertBench Law,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XpertBench Research,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+YC-Bench(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ZebraLogic,11,11,11,True,True,True,True,Included
+ZeroBench,7,7,7,True,True,True,True,Included
+ZeroBench(sub),3,3,3,True,True,True,True,Included
+SWE-Bench Verified Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveCodeBench-V7,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AIME 2027,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HMMT Nov 2026,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FrontierMath Tier-2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GPQA-Super,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ARC-AGI-3,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Tau2-bench-Aviation,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MCP-Universe,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OSWorld-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Video-MMMU-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ZeroBench-v2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR-v3 1M,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Graphwalks v2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HealthBench Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Finance Agent v2.0,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-AA Elo-2(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-Bench Verified-V2,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveCodeBench-V7-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Terminal-Bench-V2.5,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AIME 2027 Preview,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HMMT Spring 2026,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FrontierMath Tier-3,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GPQA-Extended Hard,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ARC-AGI-2 Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Tau2-bench-Aviation-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MCP-Universe Pro,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OSWorld-V2 Lite,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Video-MMMU-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ZeroBench-V2,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR-v3 128K,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Graphwalks v2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HealthBench Pro,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Finance Agent v2.0,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-AA v3(no limited),1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Claw-Eval-V2,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+APEX-Agents-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DeepPlanning-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Vending-Bench 3(no limited),2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp-Hard,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Toolathlon-V2,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VitaBench-V2,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BEAM,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp Long,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BTBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CantoneseBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CAR-bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CellEval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CharXiv-Agentic,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ChemBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Claude-as-Judge,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ClockBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CookingWorld,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CoordBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DataBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DeepFakeBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DialSim,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DocFinQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DSBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EconEval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EmbodiedBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Emoji-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ErrBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+EvalPlus-Oracle,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ExcaliburBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FamBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Fiction LiveBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FinBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Flores-200,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FooBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FormulaBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Frontier-CS,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GDPval-Text,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GhostBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GiB-DATA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GPQA-Extended,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GradeSchoolMath-v3,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HalluLens,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HaluEval,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HellaSwag-Pro,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HumanEval-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HunyuanBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+IFEval-Hard,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+IF-X,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ImpossibleBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+InternOmniBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+JailbreakBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+JudgeBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LAW-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LegalBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveIdeaBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LogicBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LooGLE,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MATH-500-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MathOdyssey,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MBPP-Pro,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MedCalc-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MedQA-USMLE,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MiniF2F,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MM-InstructBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMStar-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Mobile-Agent-V3,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MoralBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Multi-Doc-Haystack,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MusicTheoryBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+NPHardEval,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+NumberBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OmniMath,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OmniDocBench1.5,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OppositeBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+OR-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PapyrusBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PersistBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PhyBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PI-Bench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PlanBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+PuzzleBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Qwen-Image-Eval,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RealBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RepoBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RiddleSense,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RPG-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SafeBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ScienceQA-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ScreenQA,5,5,5,True,True,True,True,Included
+SEAL-Code,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SimpleBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SimpleQA-Verified,4,4,4,True,True,True,True,Included
+SocialBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SolverBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SpecBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SportsBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+StepBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+SWE-smith,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TableBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TabFact,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TeleQnA,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TerminalQA,3,3,3,True,True,True,True,Included
+TextVQA-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TMATH,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TruthfulQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TVBench-Pro,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+UnitTestBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VideoMathQA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VidHalluc,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VineBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VisualPuzzles,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+VRP-Bench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WebLINX,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WikiMultiHop,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WildBench,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WorldBench,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Writing-Bench-Hard,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XCOPA,1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+XSum-Eval,2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+FrontierCode 1.1,8,8,8,True,True,True,True,Included
+Terminal-Bench 4.1,53,53,53,True,True,True,True,Included
+FrontierCode-AA 2.0,27,27,27,True,True,True,True,Included
+Terminal-Bench-AA 4.1,27,27,27,True,True,True,True,Included
+ProgramBench (Resolved; mini-SWE-agent),24,24,24,True,True,True,True,Included
+ProgramBench (Almost; mini-SWE-agent),24,24,24,True,True,True,True,Included
+BFCL v4 (Overall; FC),67,67,67,True,True,True,True,Included
+BFCL v4 (Overall; Prompt),34,34,34,True,True,True,True,Included
+ARC-AGI-3 (Standard),31,31,31,True,True,True,True,Included
+ARC-AGI-3 (Provider adapter),18,18,18,True,True,True,True,Included
+Code Arena (WebDev)(no limited),137,137,137,True,True,True,True,Included
+Vision Arena(no limited),158,158,158,True,True,True,True,Included
+"SWE-bench Verified official harness submission (percent resolved, report-best run per model)",41,41,41,True,True,True,True,Included
+"SWE-bench Multilingual official harness submission (percent resolved, report-best run per model)",14,14,14,True,True,True,True,Included
+SWE-rebench official leaderboard (cumulative resolvedRate over each row's task range),103,103,103,True,True,True,True,Included
+LiveCodeBench (official; 2023-05-01 to 2025-05-01),12,12,12,True,True,True,True,Included
+LiveCodeBench (official; 2024-10-01 to 2025-05-01),21,21,21,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (javascript)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (python)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Agentic Coding; task score 0-100 (typescript)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_completion)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Coding; task score 0-100 (code_generation)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (consecutive_events)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablejoin)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Data Analysis; task score 0-100 (tablereformat)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (paraphrase)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (simplify)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (story_generation)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; IF; task score 0-100 (summarize)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (connections)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (plot_unscrambling)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Language; task score 0-100 (typos)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (AMPS_Hard)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (integrals_with_game)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (math_comp)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Mathematics; task score 0-100 (olympiad)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (logic_with_navigation)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (spatial)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (theory_of_mind)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-1.0-2026-06-25; Reasoning; task score 0-100 (zebra_puzzle)),71,71,71,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Browser; mean task score 0-100 (browser)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Coding; mean task score 0-100 (coding)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Data Analysis; mean task score 0-100 (data_analysis)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Design; mean task score 0-100 (design)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Long Agentic; mean task score 0-100 (long_agentic)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Reasoning; mean task score 0-100 (reasoning)),45,45,45,True,True,True,True,Included
+LiveBench (livebench-2.0-20261106; Research; mean task score 0-100 (research)),45,45,45,True,True,True,True,Included
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false)",63,63,63,True,True,True,True,Included
+"HELM Capabilities (helm-v1.15.0; percent (%) | GPQA - COT correct; gpqa:subset=gpqa_main,use_chain_of_thought=true,use_few_shot=false,num_output_tokens=2048)",5,5,5,True,True,True,True,Included
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval),63,63,63,True,True,True,True,Included
+HELM Capabilities (helm-v1.15.0; percent (%) | IFEval - IFEval Strict Acc; ifeval:num_output_tokens=2048),5,5,5,True,True,True,True,Included
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false)",63,63,63,True,True,True,True,Included
+"HELM Capabilities (helm-v1.15.0; percent (%) | MMLU-Pro - COT correct; mmlu_pro:subset=all,use_chain_of_thought=true,use_few_shot=false,num_output_tokens=2048)",5,5,5,True,True,True,True,Included
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math),63,63,63,True,True,True,True,Included
+HELM Capabilities (helm-v1.15.0; percent (%) | Omni-MATH - Acc; omni_math:num_output_tokens=2048),5,5,5,True,True,True,True,Included
+HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2),63,63,63,True,True,True,True,Included
+"HELM Capabilities (helm-v1.15.0; percent (%) | WildBench - WB Score; wildbench:subset=v2,num_output_tokens=2048)",5,5,5,True,True,True,True,Included
+AA-LCR [Vendor report: shared],16,16,16,True,True,True,True,Included
+Agent's Last Exam (Pass rate) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Agent's Last Exam (Pass@1) [Vendor report: shared],7,7,7,True,True,True,True,Included
+Agents' Last Exam [Vendor report: shared],22,22,22,True,True,True,True,Included
+Agents' Last Exam v1.1 [Vendor report: shared],8,8,8,True,True,True,True,Included
+Agents' Last Exam v1.1 (Score) [Vendor report: shared],7,7,7,True,True,True,True,Included
+Agents' Last Exam (ALE-CLI) [Vendor report: shared],8,8,8,True,True,True,True,Included
+Agents' Last Exam (ALL) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Agents' Last Exam (CLI) [Vendor report: shared],5,5,5,True,True,True,True,Included
+AGIEval (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+AGIEval (EM) (3-5-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+AI2D [Vendor report: shared],5,5,5,True,True,True,True,Included
+AIME 2026 [Vendor report: shared],9,9,9,True,True,True,True,Included
+AIME 2026 (no tools) [Vendor report: shared],6,6,6,True,True,True,True,Included
+AIME25 [Vendor report: shared],7,7,7,True,True,True,True,Included
+AIME25 (no tools) [Vendor report: shared],3,3,3,True,True,True,True,Included
+AIME25 (with tools) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AndroidBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+APEX-Agents [Vendor report: shared],17,17,17,True,True,True,True,Included
+Apex Shortlist (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Apex (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+ARC-AGI-2 (ARC Prize Verified) [Vendor report: shared],5,5,5,True,True,True,True,Included
+ARC Challenge (10-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+Arena Hard [Vendor report: shared],6,6,6,True,True,True,True,Included
+Arena-Hard-V2 (Average) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Arena-Hard-V2 (Creative Writing) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Arena-Hard-V2 (Hard Prompt) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+AutomationBench [Vendor report: shared],20,20,20,True,True,True,True,Included
+AutomationBench 1.0.6 [Vendor report: shared],7,7,7,True,True,True,True,Included
+AutomationBench-AA [Vendor report: shared],3,3,3,True,True,True,True,Included
+AutomationBench (Pass@1) [Vendor report: shared],7,7,7,True,True,True,True,Included
+AutomationBench (Public) [Vendor report: shared],8,8,8,True,True,True,True,Included
+AutomationBench (Score) [Vendor report: shared],4,4,4,True,True,True,True,Included
+AutomationBench (v1.0.6) [Vendor report: shared],8,8,8,True,True,True,True,Included
+AutomationBench (Zapier) [Vendor report: shared],5,5,5,True,True,True,True,Included
+BabyVision [Vendor report: shared],5,5,5,True,True,True,True,Included
+BabyVision (with python) [Vendor report: shared],10,10,10,True,True,True,True,Included
+BabyVision (with tools) (Pass@1) [Vendor report: shared],4,4,4,True,True,True,True,Included
+BBEH (EM) (1-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+BBH (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+BBH (EM) (3-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+BenchCAD [Vendor report: shared],10,10,10,True,True,True,True,Included
+BenchCAD 2.1 Core [Vendor report: shared],6,6,6,True,True,True,True,Included
+BenchCAD (python tool) [Vendor report: shared],7,7,7,True,True,True,True,Included
+BFCL v4 [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Big Finance Bench [Vendor report: shared],5,5,5,True,True,True,True,Included
+BigBench Extra Hard [Vendor report: shared],6,6,6,True,True,True,True,Included
+"BigBench Hard (0-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+BigCodeBench (Pass@1) [Vendor report: shared],3,3,3,True,True,True,True,Included
+BigCodeBench (Pass@1) (3-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Blueprint-Bench 2 (Similarity score) [Vendor report: shared],5,5,5,True,True,True,True,Included
+BoolQ (2-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+BrowseComp [Vendor report: shared],22,22,22,True,True,True,True,Included
+BrowseComp (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+BrowseComp (Search + Python + Browse) [Vendor report: shared],5,5,5,True,True,True,True,Included
+BrowseComp (w/ Context Manage) [Vendor report: shared],7,7,7,True,True,True,True,Included
+C-Eval (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+C-Eval (EM) (5-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Capture-the-Flag Challenges [Vendor report: shared],4,4,4,True,True,True,True,Included
+Chartography [Vendor report: shared],10,10,10,True,True,True,True,Included
+Chartography (no tools) [Vendor report: shared],10,10,10,True,True,True,True,Included
+ChartoGraphy (with python) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Chartography (with tools) [Vendor report: shared],6,6,6,True,True,True,True,Included
+Chartography (with tools) (Pass@1) [Vendor report: shared],4,4,4,True,True,True,True,Included
+ChartQA [Vendor report: shared],9,9,9,True,True,True,True,Included
+CharXiv (RQ) [Vendor report: shared],5,5,5,True,True,True,True,Included
+CharXiv (RQ) (with python) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Chinese-SimpleQA (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Claw Eval (pass@3) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Claw Eval (pass^3) [Vendor report: shared],5,5,5,True,True,True,True,Included
+CLUEWSC (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+CMath (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+CMMLU (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+CorpFin v2 [Vendor report: shared],6,6,6,True,True,True,True,Included
+CorpusQA 1M (ACC) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CoWorkBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+CritPt [Vendor report: shared],6,6,6,True,True,True,True,Included
+CursorBench 4.0 [Vendor report: shared],6,6,6,True,True,True,True,Included
+CursorBench 4.1 (Score) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CVBench (EM) (4-shot) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+CWE-bench [Vendor report: shared],5,5,5,True,True,True,True,Included
+CWE-bench v1 [Vendor report: shared],4,4,4,True,True,True,True,Included
+CWE-Bench v2 [Vendor report: shared],3,3,3,True,True,True,True,Included
+CyberGym [Vendor report: shared],8,8,8,True,True,True,True,Included
+CyberGym (Pass@1) [Vendor report: shared],6,6,6,True,True,True,True,Included
+DeepSearchQA (accuracy) [Vendor report: shared],5,5,5,True,True,True,True,Included
+DeepSearchQA (F1) [Vendor report: shared],8,8,8,True,True,True,True,Included
+DeepSWE 1.1 [Vendor report: shared],23,23,23,True,True,True,True,Included
+DeepSWE 1.1 (Resolved) [Vendor report: shared],7,7,7,True,True,True,True,Included
+DocVQA [Vendor report: shared],7,7,7,True,True,True,True,Included
+DocVQA (LLM-Judge) (4-shot) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DocVQA (test) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+DROP (F1) [Vendor report: shared],3,3,3,True,True,True,True,Included
+DROP (F1) (1-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+East Asian [Vendor report: shared],5,5,5,True,True,True,True,Included
+European [Vendor report: shared],5,5,5,True,True,True,True,Included
+ExploitBench [Vendor report: shared],11,11,11,True,True,True,True,Included
+ExploitGym [Vendor report: shared],8,8,8,True,True,True,True,Included
+ExploitGym (Pass@1) [Vendor report: shared],6,6,6,True,True,True,True,Included
+FACTS Parametric (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Finance Agent v2 [Vendor report: shared],6,6,6,True,True,True,True,Included
+FrontierCode [Vendor report: shared],7,7,7,True,True,True,True,Included
+FrontierCode 1.1 (Extended) [Vendor report: shared],6,6,6,True,True,True,True,Included
+FrontierCode 1.1 (Main) [Vendor report: shared],9,9,9,True,True,True,True,Included
+FrontierCode 2.0 [Vendor report: shared],7,7,7,True,True,True,True,Included
+FrontierCode 2.0 (Main) [Vendor report: shared],3,3,3,True,True,True,True,Included
+FrontierMath Tier 1-3 (v2) [Vendor report: shared],7,7,7,True,True,True,True,Included
+FrontierMath Tier 4 (v2) [Vendor report: shared],8,8,8,True,True,True,True,Included
+FrontierSWE [Vendor report: shared],10,10,10,True,True,True,True,Included
+FrontierSWE 2 [Vendor report: shared],6,6,6,True,True,True,True,Included
+gdp.pdf [Vendor report: shared],7,7,7,True,True,True,True,Included
+GeneBench Pro [Vendor report: shared],7,7,7,True,True,True,True,Included
+GPQA Diamond [Vendor report: shared],47,47,47,True,True,True,True,Included
+GPQA Diamond (5-shot CoT ) [Vendor report: shared],5,5,5,True,True,True,True,Included
+GPQA Diamond (no tools) [Vendor report: shared],5,5,5,True,True,True,True,Included
+GPQA Diamond (Pass@1) [Vendor report: shared],9,9,9,True,True,True,True,Included
+GPQA Main (5-shot CoT) [Vendor report: shared],7,7,7,True,True,True,True,Included
+"GPQA (0-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+GPQA (no tools) [Vendor report: shared],3,3,3,True,True,True,True,Included
+GPQA (with tools) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+GraphWalks BFS 1mil f1 [Vendor report: shared],7,7,7,True,True,True,True,Included
+GraphWalks BFS 256k f1 [Vendor report: shared],7,7,7,True,True,True,True,Included
+"GraphWalks (256k to 1M, BFS (F1)) [Vendor report: shared]",7,7,7,True,True,True,True,Included
+"GraphWalks (Up to 128k, BFS (F1)) [Vendor report: shared]",4,4,4,True,True,True,True,Included
+"GSM8K (8-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+GSM8K (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+GSM8K (EM) (8-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Harvey Lab-AA [Vendor report: shared],6,6,6,True,True,True,True,Included
+Harvey-LAB-AA v1.1 [Vendor report: shared],6,6,6,True,True,True,True,Included
+Harvey's Legal Agent Benchmark [Vendor report: shared],4,4,4,True,True,True,True,Included
+HellaSwag (5-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+HellaSwag (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+HellaSwag (EM) (0-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+HLE-Diamond [Vendor report: shared],11,11,11,True,True,True,True,Included
+HLE-Full [Vendor report: shared],11,11,11,True,True,True,True,Included
+HLE-Full (with tools) [Vendor report: shared],11,11,11,True,True,True,True,Included
+HMMT 2026 Feb (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+HMMT 2026 (Feb) [Vendor report: shared],5,5,5,True,True,True,True,Included
+HMMT Feb. 2026 [Vendor report: shared],9,9,9,True,True,True,True,Included
+HMMT Nov. 2025 [Vendor report: shared],9,9,9,True,True,True,True,Included
+HumanEval [Vendor report: shared],5,5,5,True,True,True,True,Included
+HumanEval (Pass@1) [Vendor report: shared],3,3,3,True,True,True,True,Included
+HumanEval (Pass@1) (0-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Humanity's Last Exam [Vendor report: shared],14,14,14,True,True,True,True,Included
+Humanity's Last Exam with search [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+"Humanity's Last Exam (full set, text + MM) (no tools) [Vendor report: shared]",5,5,5,True,True,True,True,Included
+"Humanity's Last Exam (full set, text + MM) (Search (blocklist) + Code) [Vendor report: shared]",5,5,5,True,True,True,True,Included
+Humanity's Last Exam (no tools) [Vendor report: shared],20,20,20,True,True,True,True,Included
+Humanity's Last Exam (Pass@1) [Vendor report: shared],8,8,8,True,True,True,True,Included
+Humanity's Last Exam (with tools) [Vendor report: shared],27,27,27,True,True,True,True,Included
+Humanity's Last Exam (with tools) (Pass@1) [Vendor report: shared],8,8,8,True,True,True,True,Included
+IFBench [Vendor report: shared],7,7,7,True,True,True,True,Included
+IFBench (prompt) [Vendor report: shared],3,3,3,True,True,True,True,Included
+IMO-AnswerBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+IMO-AnswerBench (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Internal Data Science Tasks [Vendor report: shared],3,3,3,True,True,True,True,Included
+Internal Database Migration Tasks [Vendor report: shared],4,4,4,True,True,True,True,Included
+Internal Design Tasks [Vendor report: shared],3,3,3,True,True,True,True,Included
+JobBench [Vendor report: shared],6,6,6,True,True,True,True,Included
+KernelGen 1P [Vendor report: shared],4,4,4,True,True,True,True,Included
+Kimi Code Bench 2.0 [Vendor report: shared],6,6,6,True,True,True,True,Included
+LABBench 2 [Vendor report: shared],4,4,4,True,True,True,True,Included
+Legal Research Bench [Vendor report: shared],6,6,6,True,True,True,True,Included
+LifeSciBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+LifeVal [Vendor report: shared],4,4,4,True,True,True,True,Included
+LiveCodeBench v6 [Vendor report: shared],6,6,6,True,True,True,True,Included
+LiveCodeBench (10/01/2024-02/01/2025) [Vendor report: shared],4,4,4,True,True,True,True,Included
+LiveCodeBench (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+LiveCodeBench (v6 2025-08-2025-05) [Vendor report: shared],3,3,3,True,True,True,True,Included
+LiveCodeBench (v6) [Vendor report: shared],4,4,4,True,True,True,True,Included
+LongBench v2 [Vendor report: shared],4,4,4,True,True,True,True,Included
+LongBench-V2 (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+LongBench-V2 (EM) (1-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+LVBench [Vendor report: shared],6,6,6,True,True,True,True,Included
+MATH [Vendor report: shared],9,9,9,True,True,True,True,Included
+MATH-Vision [Vendor report: shared],6,6,6,True,True,True,True,Included
+"MATH (0-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+MATH (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MATH (EM) (4-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MathArena Apex (Pass@1) [Vendor report: shared],4,4,4,True,True,True,True,Included
+MathVision [Vendor report: shared],5,5,5,True,True,True,True,Included
+MathVision (with python) [Vendor report: shared],5,5,5,True,True,True,True,Included
+MathVista [Vendor report: shared],7,7,7,True,True,True,True,Included
+MBPP [Vendor report: shared],9,9,9,True,True,True,True,Included
+MCP Atlas [Vendor report: shared],13,13,13,True,True,True,True,Included
+MCP Atlas (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MCP Atlas (Public Set) [Vendor report: shared],9,9,9,True,True,True,True,Included
+MCPMark [Vendor report: shared],5,5,5,True,True,True,True,Included
+MCPMark-Verified [Vendor report: shared],5,5,5,True,True,True,True,Included
+MedXPertQA MM [Vendor report: shared],5,5,5,True,True,True,True,Included
+MGSM [Vendor report: shared],4,4,4,True,True,True,True,Included
+"MGSM (0-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+MGSM (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MGSM (EM) (8-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Middle Eastern [Vendor report: shared],5,5,5,True,True,True,True,Included
+MiniF2F pass@1 [Vendor report: shared],3,3,3,True,True,True,True,Included
+MiniF2F pass@32 [Vendor report: shared],3,3,3,True,True,True,True,Included
+MKA (Climb WSR accuracy) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MKA (Climb WSR) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MLS-Bench-Lite [Vendor report: shared],8,8,8,True,True,True,True,Included
+MMLU [Vendor report: shared],9,9,9,True,True,True,True,Included
+MMLU Pro [Vendor report: shared],17,17,17,True,True,True,True,Included
+"MMLU-Pro (0-shot, CoT) [Vendor report: shared]",6,6,6,True,True,True,True,Included
+MMLU Pro (5-shot CoT) [Vendor report: shared],7,7,7,True,True,True,True,Included
+MMLU-Pro (EM) [Vendor report: shared],5,5,5,True,True,True,True,Included
+MMLU-Pro (EM) (5-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MMLU-ProX (avg over langs) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMLU-Redux (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MMLU (5-shot) [Vendor report: shared],8,8,8,True,True,True,True,Included
+MMLU (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MMMLU [Vendor report: shared],11,11,11,True,True,True,True,Included
+MMMLU (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+MMMU [Vendor report: shared],9,9,9,True,True,True,True,Included
+MMMU-Pro [Vendor report: shared],19,19,19,True,True,True,True,Included
+MMMU-Pro (EM) (4-shot) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMMU-Pro (no tools) [Vendor report: shared],10,10,10,True,True,True,True,Included
+MMMU-Pro (with python) [Vendor report: shared],10,10,10,True,True,True,True,Included
+MMMU-Pro (with tools) [Vendor report: shared],4,4,4,True,True,True,True,Included
+MMMU-Pro^ [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MMVU [Vendor report: shared],4,4,4,True,True,True,True,Included
+MRCR 1M (MMR) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+MRCR v2 8 needle 128k (average) [Vendor report: shared],6,6,6,True,True,True,True,Included
+MRCR v2 (8-needle) (128k (average)) [Vendor report: shared],5,5,5,True,True,True,True,Included
+MRCR v2 (8-needle) (1M (pointwise)) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Multilingual MMLU (5-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+MultiLoKo (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+NanoGPT [Vendor report: shared],4,4,4,True,True,True,True,Included
+NL2Repo [Vendor report: shared],6,6,6,True,True,True,True,Included
+NL2Repo-Bench [Vendor report: shared],3,3,3,True,True,True,True,Included
+OfficeQA Pro [Vendor report: shared],6,6,6,True,True,True,True,Included
+OJBench (python) [Vendor report: shared],4,4,4,True,True,True,True,Included
+OmniDocBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+OpenAI MRCR v2 8-needle 256K-512K [Vendor report: shared],5,5,5,True,True,True,True,Included
+OpenAI MRCR v2 8-needle 512K-1M [Vendor report: shared],5,5,5,True,True,True,True,Included
+OpenBookQA (10-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+OSWorld 2.0 [Vendor report: shared],10,10,10,True,True,True,True,Included
+OSWorld-2.0 (Offline subset Partial score) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+"OSWorld 2.0 (v2026.08.08, offline set, partial score) [Vendor report: shared]",3,3,3,True,True,True,True,Included
+OSWorld 2.1 [Vendor report: shared],5,5,5,True,True,True,True,Included
+"OSWorld 2.1 (offline set, partial) [Vendor report: shared]",5,5,5,True,True,True,True,Included
+OSWorld 2.1 (Offline subset) [Vendor report: shared],11,11,11,True,True,True,True,Included
+OSWorld 2.1 (partial) [Vendor report: shared],5,5,5,True,True,True,True,Included
+OSWorld-Verified [Vendor report: shared],9,9,9,True,True,True,True,Included
+PaperBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+PerceptionBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+PIQA (5-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+PostTrainBench [Vendor report: shared],12,12,12,True,True,True,True,Included
+PostTrainBench Lite [Vendor report: shared],4,4,4,True,True,True,True,Included
+ProgramBench [Vendor report: shared],11,11,11,True,True,True,True,Included
+ProgramBench (Almost Solved) [Vendor report: shared],7,7,7,True,True,True,True,Included
+ProgramBench (Almost@1) [Vendor report: shared],6,6,6,True,True,True,True,Included
+QwenQoderBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+QwenSWEBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+Real-world tool use Toolathlon Verified (Pass@1) [Vendor report: shared],4,4,4,True,True,True,True,Included
+RefCOCO-avg (Acc@0.5) (0-shot) [Vendor report: shared],1,1,1,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Remote Labor Index (RLI) [Vendor report: shared],3,3,3,True,True,True,True,Included
+ResearchRubrics [Vendor report: shared],5,5,5,True,True,True,True,Included
+RiemannBench [Vendor report: shared],6,6,6,True,True,True,True,Included
+RoboDojo Sim [Vendor report: shared],4,4,4,True,True,True,True,Included
+RSI Index [Vendor report: shared],4,4,4,True,True,True,True,Included
+RULER-100@1M [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RULER-100@256k [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RULER-100@512k [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+RULER 128K [Vendor report: shared],4,4,4,True,True,True,True,Included
+RULER 32K [Vendor report: shared],4,4,4,True,True,True,True,Included
+SaaS-Bench [Vendor report: shared],4,4,4,True,True,True,True,Included
+Scale AI Multi Challenge [Vendor report: shared],3,3,3,True,True,True,True,Included
+SciCode [Vendor report: shared],16,16,16,True,True,True,True,Included
+SciCode (subtask) [Vendor report: shared],3,3,3,True,True,True,True,Included
+ScreenSpot-Pro (no tools) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SEC-Bench Pro [Vendor report: shared],10,10,10,True,True,True,True,Included
+SEC-Bench Pro (Pass@1) [Vendor report: shared],4,4,4,True,True,True,True,Included
+Simple-QA verified (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SimpleQA-Verified (EM) (25-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SimpleQA (TotalAcc) [Vendor report: shared],5,5,5,True,True,True,True,Included
+SkillsBench [Vendor report: shared],5,5,5,True,True,True,True,Included
+Social IQA (5-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+SpreadsheetBench 2 [Vendor report: shared],6,6,6,True,True,True,True,Included
+SuperGPQA (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SuperGPQA (EM) (5-shot) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SWE-bench Multilingual [Vendor report: shared],6,6,6,True,True,True,True,Included
+SWE-bench Pro [Vendor report: shared],21,21,21,True,True,True,True,Included
+SWE-bench Pro (Public) (Single attempt) [Vendor report: shared],4,4,4,True,True,True,True,Included
+SWE-bench Verified [Vendor report: shared],6,6,6,True,True,True,True,Included
+SWE-bench Verified (Single attempt) [Vendor report: shared],5,5,5,True,True,True,True,Included
+SWE-bench (OpenHands) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SWE-Marathon [Vendor report: shared],6,6,6,True,True,True,True,Included
+SWE Marathon 1.1 [Vendor report: shared],11,11,11,True,True,True,True,Included
+SWE-sweep [Vendor report: shared],8,8,8,True,True,True,True,Included
+SWE-sweep (Mini-SWE harness) [Vendor report: shared],3,3,3,True,True,True,True,Included
+SWE-sweep (Provider harness) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Tau2 (average over 3) [Vendor report: shared],6,6,6,True,True,True,True,Included
+TauBench V2 (Airline) [Vendor report: shared],3,3,3,True,True,True,True,Included
+TauBench V2 (Average) [Vendor report: shared],3,3,3,True,True,True,True,Included
+TauBench V2 (Retail) [Vendor report: shared],3,3,3,True,True,True,True,Included
+TauBench V2 (Telecom) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Terminal-Bench 2.0 [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Terminal-Bench 2.0 (Other best self-reported harness; (Codex)) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Terminal-Bench 2.0 (Terminus-2) [Vendor report: shared],13,13,13,True,True,True,True,Included
+Terminal-Bench 2.1 [Vendor report: shared],26,26,26,True,True,True,True,Included
+Terminal-Bench 3.0 [Vendor report: shared],10,10,10,True,True,True,True,Included
+Terminal-Bench 4.0 [Vendor report: shared],23,23,23,True,True,True,True,Included
+Terminal-Bench 4.0 (AA) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Terminal-Bench 4.1 (Cheating adjusted accuracy) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Terminal-Bench 4.1 (Cheating-adjusted) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Terminal-Bench-Science 0.1 [Vendor report: shared],18,18,18,True,True,True,True,Included
+Terminal-Bench-Science 0.1 (AA) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Terminal-Bench (hard subset) [Vendor report: shared],3,3,3,True,True,True,True,Included
+Toolathlon [Vendor report: shared],14,14,14,True,True,True,True,Included
+Toolathlon Verified [Vendor report: shared],15,15,15,True,True,True,True,Included
+Toolathlon (Pass@1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TriviaQA [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+TriviaQA (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+TruthfulQA (MC2) (10-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+TydiQA [Vendor report: shared],4,4,4,True,True,True,True,Included
+V* (with python) [Vendor report: shared],5,5,5,True,True,True,True,Included
+Vals Finance Agent v2 [Vendor report: shared],4,4,4,True,True,True,True,Included
+Vals Index v2.2 [Vendor report: shared],4,4,4,True,True,True,True,Included
+Vibe Code Bench [Vendor report: shared],4,4,4,True,True,True,True,Included
+Video-MME (w. sub) [Vendor report: shared],4,4,4,True,True,True,True,Included
+WANDR (relaxed score) [Vendor report: shared],3,3,3,True,True,True,True,Included
+WebExploitBench v1.2 [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+WideSearch [Vendor report: shared],4,4,4,True,True,True,True,Included
+WideSearch (item-f1) [Vendor report: shared],2,2,2,False,False,False,False,S_Disc valid score count < 3; S_Sat valid score count < 3; Impact evaluated model count < 3
+Winogrande (5-shot) [Vendor report: shared],6,6,6,True,True,True,True,Included
+WinoGrande (EM) [Vendor report: shared],3,3,3,True,True,True,True,Included
+WMT24++ (en-\>xx) [Vendor report: shared],3,3,3,True,True,True,True,Included
+WorldVQA ForceAnswer [Vendor report: shared],5,5,5,True,True,True,True,Included
+ZeroBench_main (with python) (pass@5) [Vendor report: shared],5,5,5,True,True,True,True,Included
+ZeroBench-main (with tools) (Pass@5) [Vendor report: shared],4,4,4,True,True,True,True,Included
+τ2-bench (Retail) [Vendor report: shared],5,5,5,True,True,True,True,Included
+τ2-bench (Telecom) [Vendor report: shared],5,5,5,True,True,True,True,Included
+τ³-Banking [Vendor report: shared],6,6,6,True,True,True,True,Included

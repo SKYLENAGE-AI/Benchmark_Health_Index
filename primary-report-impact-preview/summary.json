@@ -1,0 +1,19 @@
+{
+  "snapshot": "run-job-20261210T060353-33453",
+  "current_weights": {
+    "s_disc": 0.30245066306804136,
+    "s_sat": 0.32549293456952033,
+    "s_imp": 0.37205640236243825
+  },
+  "trial_weights": {
+    "S_Disc": 0.33683351060353106,
+    "S_Sat": 0.36183398912779946,
+    "S_Imp": 0.3013325002686694
+  },
+  "report_cells": 2533,
+  "primary_cells": 726,
+  "accepted_primary_sources": 39,
+  "current_main_rows": 207,
+  "trial_main_rows": 205,
+  "rank_changed": 196
+}

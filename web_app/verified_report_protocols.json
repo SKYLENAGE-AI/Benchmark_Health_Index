@@ -1,0 +1,114 @@
+[
+  {
+    "id": "vals-finance-agent-v2",
+    "label": "Finance Agent v2",
+    "dataset": "Vals Finance Agent v2 榜单评测",
+    "metric": "官方评测百分制得分",
+    "settings": "两份报告均注明成绩来自 Vals AI 的 Finance Agent v2；不纳入 Finance Agent v1 或未注明 Vals 来源的行。",
+    "unit": "percent",
+    "members": [
+      {
+        "source_id": "moonshot_kimi_k3_card",
+        "source_url": "https://huggingface.co/moonshotai/Kimi-K3/raw/main/README.md",
+        "raw_benchmark": "Finance Agent v2",
+        "condition": "",
+        "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3#model-performance",
+        "evidence": "Kimi K3 模型卡脚注明确列出 Finance Agent v2，并注明成绩引用 Vals AI。"
+      },
+      {
+        "source_id": "latest_gemini_gemini-4-argon",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+        "raw_benchmark": "Vals Finance Agent v2",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-argon",
+        "evidence": "Argon 评测方法明确注明 Vals Finance Agent v2 结果来自 Vals AI。"
+      }
+    ]
+  },
+  {
+    "id": "automationbench-zapier-657",
+    "label": "AutomationBench (Zapier; private set; Score)",
+    "dataset": "Zapier AutomationBench 657 道私有任务的结果",
+    "metric": "任务完成率",
+    "settings": "采用 Zapier 官方榜单同一私有题集的严格任务完成率；不并入 Anthropic 发布页单列的无回退运行。",
+    "unit": "percent",
+    "members": [
+      {
+        "source_id": "latest_gemini_gemini-4-argon",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+        "raw_benchmark": "AutomationBench",
+        "condition": "Score",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-argon",
+        "evidence": "评测方法明确写明使用私有集、取自官方 Zapier 榜单；Zapier Argon 结果页给出 657 任务分母。"
+      },
+      {
+        "source_id": "google_gemini_4_carbon_card",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+        "raw_benchmark": "AutomationBench",
+        "condition": "Zapier",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon",
+        "evidence": "Carbon 评测方法也明确注明私有集与 Zapier 官方榜单，Argon 等基准分数对得上。"
+      }
+    ]
+  },
+  {
+    "id": "chartography-surge-no-tools",
+    "label": "Chartography (no tools)",
+    "dataset": "Surge AI Chartography 正式榜单评测",
+    "metric": "Chartography 百分制得分",
+    "settings": "无工具，遵循 Surge 官方 Chartography 评分；不同于使用 Python 或其他工具的口径。",
+    "unit": "percent",
+    "members": [
+      {
+        "source_id": "google_gemini_4_carbon_card",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+        "raw_benchmark": "Chartography",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon",
+        "evidence": "Carbon 方法说明明确写不用工具，并遵循 Surge 官方榜单。"
+      },
+      {
+        "source_id": "latest_gemini_gemini-4-argon",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+        "raw_benchmark": "Chartography",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-argon",
+        "evidence": "Argon 方法说明明确写使用 Surge 官方榜单的无工具结果。"
+      },
+      {
+        "source_id": "latest_gemini_gemini-4-neon",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+        "raw_benchmark": "Chartography",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-neon",
+        "evidence": "Neon 方法说明明确列出两条无工具自测按 Surge 榜单规则、另一条取自 Surge 榜单。"
+      }
+    ]
+  },
+  {
+    "id": "hle-diamond-aa",
+    "label": "HLE-Diamond",
+    "dataset": "HLE-Diamond / Artificial Analysis 榜单",
+    "metric": "AA 公布的题集正确率",
+    "settings": "仅合并明确转引同一 Artificial Analysis 榜单的行；非 AA 自测或文本子集不纳入。",
+    "unit": "percent",
+    "members": [
+      {
+        "source_id": "latest_gemini_gemini-4-neon",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+        "raw_benchmark": "HLE-Diamond",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-neon",
+        "evidence": "Neon 评测方法明确据 Artificial Analysis 榜单报数。"
+      },
+      {
+        "source_id": "latest_gemini_gemini-4-hydrogen",
+        "source_url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+        "raw_benchmark": "HLE-Diamond",
+        "condition": "",
+        "evidence_url": "https://deepmind.google/models/evals-methodology/gemini-4-hydrogen",
+        "evidence": "Hydrogen 评测方法明确据 Artificial Analysis 榜单报数。"
+      }
+    ]
+  }
+]
