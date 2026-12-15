@@ -36,6 +36,14 @@ _MODEL_HEADERS = {"", "model", "models", "model name"}
 _SCORE_HEADERS = {"score", "score (%)", "accuracy", "accuracy (%)", "result", "%"}
 _SKIP_LABELS = {"", "–", "—", "-", "vendor", "release date", "model", "models", "metric", "benchmark", "average", "overall", "avg", "parameters", "context length", "tokens", "date"}
 _RATE = re.compile(r"(\d+(?:\.\d+)?|\.\d+)\s*(%)?(?:\s*[*†‡]+)?\Z")
+_DS_1214_CARD = 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md'
+_DS_1214_PARSER = 'ds-1214-osworld-v1'
+_DS_1214_OFFLINE = 'Offline subset; 82 tasks'
+_DS_1214_NOTE = re.compile(
+    r'On OSWorld V2\.1, scores marked with (?:<sup>\s*\*\s*</sup>|\*) are evaluated on the official '
+    r'offline subset \(82 tasks without internet access\)[^.;]*; unmarked scores are cited from their '
+    r'respective official reports\.', re.I)
+_DS_1214_OS_SCORE = re.compile(r'(\d+(?:\.\d+)?\s*%?)\s*(<sup>\s*\*\s*</sup>|\*)?', re.I)
 _ASTRA_63_PATH = '/index/introducing-gpt-6-3-astra'
 _SCORE_WITH_COST = re.compile(r'(\d+(?:\.\d+)?\s*%?)\s+(?:\$\d+(?:\.\d{2})?|[–—-])')
 # The subtitles describe task domains, not changes in evaluation protocol.
@@ -264,20 +272,21 @@ class _HTMLTables(HTMLParser):
         return result
 
 
-def _markdown_cells(line: str) -> list[str]:
+def _markdown_cells(line: str, *, keep_sup: bool = False) -> list[str]:
     line = line.strip().removeprefix("|").removesuffix("|")
     cells = re.split(r"(?<!\\)\|", line)
     result = []
     for cell in cells:
         cell = re.sub(r"!?\[([^]]*)\]\([^)]*\)", r"\1", cell)
-        cell = re.sub(r"<sup\b[^>]*>.*?</sup>", "", cell, flags=re.I)
+        if not keep_sup:
+            cell = re.sub(r"<sup\b[^>]*>.*?</sup>", "", cell, flags=re.I)
         cell = re.sub(r"<br\s*/?>", " ", cell, flags=re.I)
         cell = re.sub(r"</?(?:strong|b|em|i|code|u)\s*>", "", cell, flags=re.I)
         result.append(_label(unescape(cell.replace(r"\|", "|")).replace("**", "").replace("__", "").strip(" `")))
     return result
 
 
-def _markdown_tables(content: str) -> list[list[list[str]]]:
+def _markdown_tables(content: str, *, keep_sup: bool = False) -> list[list[list[str]]]:
     tables = []
     active: list[list[str]] | None = None
     previous: list[str] = []
@@ -293,7 +302,7 @@ def _markdown_tables(content: str) -> list[list[list[str]]]:
             continue
         if fence:
             continue
-        cells = _markdown_cells(line) if "|" in line else []
+        cells = _markdown_cells(line, keep_sup=keep_sup) if "|" in line else []
         if len(cells) > 1 and len(cells) == len(previous) and all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
             active = [previous]
             tables.append(active)
@@ -317,6 +326,11 @@ def _score(raw: str, benchmark: str, bare: set[str], fractions: set[str]) -> flo
     return None
 
 
+def _is_ds_1214(source: dict) -> bool:
+    return (source['vendor'] == 'DeepSeek'
+            and source['url'].replace('/resolve/main/', '/raw/main/') == _DS_1214_CARD)
+
+
 def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
     """Extract benchmark scores whose model, metric and numeric unit are known."""
     if source.get('format') == 'qwen_article':
@@ -327,10 +341,11 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
                 or not isinstance(article.get('content'), str)):
             raise ValueError('unexpected Qwen article response or identity')
         content = article['content']
+    ds_1214 = _is_ds_1214(source)
     parser = _HTMLTables(keep_header_sup=source.get("keep_header_sup", False))
     if source.get("format", "html") == "markdown":
-        # Published READMEs may also contain HTML tables.
-        tables = _markdown_tables(content)
+        # On the 1214 card the score superscripts identify a different task set.
+        tables = _markdown_tables(content, keep_sup=ds_1214)
     else:
         tables = []
     parser.feed(content)
@@ -353,6 +368,12 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
     if dynamic:
         qualifiers.update({q.casefold(): q for q in ("no tools", "with tools", "Offline subset", "partial", "(Codex)")})
     bare = {_key(x) for x in source.get("bare_percent", ())}
+    if ds_1214:
+        # Reviewed units on this card only. The short header and the full
+        # LiveBench name refer to the same dated build, not the 1017 model.
+        bare.update({'swe-sweep', 'thu-researchmath'})
+        # https://api-docs.deepseek.com/zh-cn/news/news261214/
+        models['ds-v4.1-flash-1214'] = {'name': 'DeepSeek-V4.1-Flash-1214', 'vendor': 'DeepSeek', 'date': '2026-12-14'}
     fractions = {_key(x) for x in source.get("fractions", ())}
     score_units = {_key(k): v for k, v in source.get('score_units', {}).items()}
     labels = _HEADERS | {_key(x) for x in source.get("benchmark_headers", ())}
@@ -382,6 +403,15 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
         unbounded = unit in {'elo', 'unbounded_index'}
         implicit_bare = {bench_key} if dynamic and not _AMBIGUOUS_SCALE.search(raw_bench) and _BARE_BENCHMARK.search(raw_bench) else set()
         condition = None
+        ds_osworld = ds_1214 and _benchmark_identity(raw_bench)[0] == 'osworld 2.1'
+        if ds_osworld:
+            if not (cell := _DS_1214_OS_SCORE.fullmatch(raw)):
+                raise ValueError('Unrecognized DeepSeek 1214 OSWorld score or footnote marker')
+            raw_override, raw = raw, cell[1].strip()
+            # The two reprints come from different reports. Neither their
+            # settings nor comparability with one another are established.
+            condition = (_DS_1214_OFFLINE if cell[2] else
+                         f'Cited from {raw_model} report; protocol unspecified')
         if unbounded:
             match = _RATE.fullmatch(raw)
             value = float(match[1]) if match and not match[2] and len(match[1]) <= 24 else None
@@ -410,6 +440,7 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
             "release_date": model.get("date", ""), "score": value,
             "raw_score": raw_override if raw_override is not None else raw, "condition": context,
             "score_unit": unit or 'percent',
+            **({'protocol': context, 'protocol_source': source['url']} if ds_osworld else {}),
             **({'protocol': 'Work360 overall aggregate (publisher report)'} if table == 'article-work360-overall' else {}),
             "source_id": source["id"], "publisher": source["vendor"], "source_url": source["url"],
             **({'payload_url': source['fetch_url']} if source.get('fetch_url') else {}),
@@ -462,6 +493,17 @@ def parse_report(content: str, source: dict[str, Any]) -> list[dict[str, Any]]:
                             if j != model_col and keys[j] not in _SCORE_HEADERS:
                                 record(benchmark, model, cells[model_col], cells[j], table, r, j + 1)
                 break
+    if ds_1214:
+        # Fail closed on a changed footnote, lost markup or incomplete table;
+        # collect_reports can still use a previously verified parse of this card.
+        osworld = [r for r in records if _benchmark_identity(r['raw_benchmark'])[0] == 'osworld 2.1']
+        columns = {r['raw_model'] for r in osworld}
+        if (not _DS_1214_NOTE.search(_label(content)) or len(osworld) != 6 or len(columns) != 6
+                or sum(r['condition'] == _DS_1214_OFFLINE for r in osworld) != 4):
+            raise ValueError('DeepSeek 1214 OSWorld split no longer matches the reviewed card')
+        for label in ('swe-sweep', 'thu-researchmath', 'terminal-bench 4.1', 'terminal-bench science 0.1'):
+            if {r['raw_model'] for r in records if _key(r['raw_benchmark']) == label} != columns:
+                raise ValueError(f'Incomplete DeepSeek 1214 comparison: {label}')
     if dynamic and urlsplit(source["url"]).hostname == "openai.com":
         _openai_chart_records(content, record)
     if source.get('article_path') == 'qwen4-max':
@@ -602,13 +644,19 @@ def collect_reports(sources: tuple[dict, ...] | None = None, cache_path: Path | 
                              "observations": observations}
                     if source.get("dynamic"):
                         entry["source"] = source
+                    if _is_ds_1214(source):
+                        entry['parser_version'] = _DS_1214_PARSER
                     status = "online"
             except (OSError, EOFError, ValueError, LookupError) as exc:
                 error = f"{type(exc).__name__}: {exc}"
         if entry is None:
             previous = old.get(source["id"])
             if isinstance(previous, dict) and previous.get("url") == source["url"] and previous.get("observations"):
-                status, entry = "cached", previous
+                # Older entries discarded the asterisks; the split cannot be reconstructed from them.
+                if _is_ds_1214(source) and previous.get('parser_version') != _DS_1214_PARSER:
+                    error = error or 'DeepSeek 1214 requires a fresh parse with OSWorld footnotes'
+                else:
+                    status, entry = "cached", previous
         return ({
             "id": source["id"], "status": status, "url": source["url"], "error": error,
             "latency_ms": round((time.monotonic() - started) * 1000, 1),

@@ -30,6 +30,7 @@ PRIMARY_MODELS = {
     'latest_hf_deepseek-ai_deepseek-v4-pro-0813': ['DeepSeek-V4-Pro-0813'],
     'latest_hf_deepseek-ai_deepseek-v4.1-flash': ['DS-V4.1-Flash', 'DeepSeek-V4.1-Flash-Base'],
     'latest_hf_deepseek-ai_deepseek-v4.1-flash-1017': ['DS-V4.1-Flash-1017'],
+    'latest_hf_deepseek-ai_deepseek-v4.1-flash-1214': ['DeepSeek-V4.1-Flash-1214', 'deepseek-v4.1-flash-1214'],
     'latest_hf_minimaxai_minimax-m3.1-flash': ['MiniMax M3.1 Flash'],
     'latest_hf_moonshotai_kimi-k2.7-code': ['Kimi K2.7 Code'],
     'latest_hf_moonshotai_kimi-k3.1-pro': ['Kimi-K3.1-Pro'],

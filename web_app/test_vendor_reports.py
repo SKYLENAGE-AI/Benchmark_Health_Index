@@ -212,6 +212,100 @@ class AstraScoreAndCostTests(unittest.TestCase):
         self.assertTrue(all(r['report_date'] == '2026-12-11' for r in selected))
 
 
+class DeepSeek1214Tests(unittest.TestCase):
+    spec = source('latest_hf_deepseek-ai_deepseek-v4.1-flash-1214', vendor='DeepSeek', dynamic=True,
+                  url='https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md')
+    card = md(
+        '| Benchmark | DS-V4.1-Flash-1214 | DS-V4.1-Flash-1017 | Minimax M4 | Kimi K3.1 Pro | GPT 6.2 Sol | Claude Opus 5.5 |',
+        '| :--- | :---: | :---: | :---: | :---: | :---: | :---: |',
+        '| Terminal-Bench 4.1 | 61.1 | 39.2 | 56.6 | 68.2 | 61.5 | 66.4 |',
+        '| Terminal-Bench Science 0.1 | 46.5 | 11.3 | 42.9 | 38.1 | 67.1 | 63.3 |',
+        '| SWE-sweep | 13.1 | 4.9 | 3.9 | 2.9 | 11.6 | 10.1 |',
+        '| OSWorld V2.1 | 83.3<sup>*</sup> | 74.9<sup>*</sup> | 80.0 | 79.6 | 75.5<sup>*</sup> | 87.2<sup>*</sup> |',
+        '| THU-ResearchMath | 65.7 | 42.7 | 44.3 | 53.9 | 86.2 | 81.3 |', '',
+        'On OSWorld V2.1, scores marked with <sup>*</sup> are evaluated on the official offline subset '
+        '(82 tasks without internet access) to prevent models from retrieving answers online; '
+        'unmarked scores are cited from their respective official reports.')
+
+    def test_report_matrix_and_primary_model(self):
+        from scripts.primary_report_impact_preview import primary_scores
+        from . import benchmark_family_coverage, benchmark_facts, benchmark_links, score_provenance
+
+        records = vendor_reports.parse_report(self.card, self.spec)
+        self.assertEqual(len(records), 30)
+        self.assertEqual(len({r['locator'] for r in records}), 30)
+        model = 'deepseek-v4.1-flash-1214'  # already present from LiveBench
+        suffix = f"{REPORT}{self.spec['id']}]"
+        old = 'OSWorld 2.1' + suffix
+        matrix, summary = vendor_reports.merge_into_matrix(
+            frame({'Vendor': {}, 'Release Date': {}, old: {model: '0.833'}}, models=[model]),
+            records, strict_protocols=True)
+        self.assertNotIn(old, matrix.Benchmark.values)
+        self.assertNotIn('DS-V4.1-Flash-1214', matrix.columns)
+        self.assertEqual(cell(matrix, 'SWE-sweep' + suffix, model), '0.131')
+        math = 'THU-ResearchMath' + suffix
+        self.assertEqual(cell(matrix, math, model), '0.657')
+        self.assertEqual(cell(matrix, math, 'Category'), 'Math & Formal Reasoning')
+        self.assertEqual(benchmark_links.benchmark_visibility(math), 'private')
+        self.assertEqual(benchmark_facts.get_benchmark_facts(math)['task_count']['value'], 65)
+        evidence = {'sources': [self.spec], 'rows': summary['evidence']}
+        _, ledger = score_provenance.build_score_provenance(matrix, evidence)
+        observed = benchmark_family_coverage.report_cells(ledger)
+        self.assertEqual(len(observed), 30)
+        own = primary_scores(evidence, observed)
+        self.assertEqual(len(own), 5)
+        self.assertEqual({r['matrix_model'] for r in own}, {model})
+        self.assertEqual({r['raw_model'] for r in own}, {'DS-V4.1-Flash-1214'})
+        self.assertEqual({r['model'] for r in records if r['release_date'] == '2026-12-14'}, {'DeepSeek-V4.1-Flash-1214'})
+
+    def test_osworld_footnotes_follow_cells_not_column_positions(self):
+        from . import benchmark_facts, benchmark_groups
+
+        # Permute both the model labels and their values, not the footnote.
+        card = self.card.replace('DS-V4.1-Flash-1017 | Minimax M4', 'Minimax M4 | DS-V4.1-Flash-1017')
+        card = card.replace('74.9<sup>*</sup> | 80.0', '80.0 | 74.9<sup>*</sup>')
+        records = vendor_reports.parse_report(card, self.spec)
+        _, summary = vendor_reports.merge_into_matrix(base_frame(), records, strict_protocols=True)
+        rows = {k: v for k, v in summary['evidence'].items() if benchmark_groups.family_key(k) == 'osworld 2.1'}
+        self.assertEqual(sorted(map(len, rows.values())), [1, 1, 4])
+        offline = next(k for k in rows if 'Offline subset' in k)
+        self.assertEqual(benchmark_facts.get_benchmark_facts(offline)['task_count']['value'], 82)
+        self.assertEqual({r['raw_model'] for r in rows[offline]},
+                         {'DS-V4.1-Flash-1214', 'DS-V4.1-Flash-1017', 'GPT 6.2 Sol', 'Claude Opus 5.5'})
+        ds = next(r for r in rows[offline] if '1214' in r['raw_model'])
+        self.assertEqual((ds['raw_score'], ds['value_written'], ds['locator']),
+                         ('83.3<sup>*</sup>', '0.833', 'table=1;row=5;column=2'))
+        self.assertEqual({r['raw_model'] for k in rows if 'Cited from' in k for r in rows[k]},
+                         {'Minimax M4', 'Kimi K3.1 Pro'})
+        for name in rows.keys() - {offline}:
+            self.assertIsNone(benchmark_facts.get_benchmark_facts(name)['task_count'])
+
+    def test_no_cross_report_inference(self):
+        other = dict(self.spec, url=self.spec['url'].replace('1214', '1017'))
+        records = vendor_reports.parse_report(self.card, other)
+        self.assertEqual(len(records), 18)
+        self.assertFalse(any(r['condition'] or r['release_date'] for r in records))
+        self.assertNotIn('THU-ResearchMath', {r['raw_benchmark'] for r in records})
+
+    def test_changed_card_uses_only_footnote_aware_cache(self):
+        with temp_cache() as path:
+            legacy = {'url': self.spec['url'], 'observed_at': '2026-12-15',
+                      'observations': [observation('OSWorld 2.1')]}
+            vendor_reports.write_json(path, {'version': vendor_reports.CACHE_VERSION,
+                                             'reports': {self.spec['id']: legacy}})
+            records, _ = vendor_reports.collect_reports((self.spec,), path, online=False)
+            self.assertEqual(records, [])
+            with patch.object(vendor_reports, '_fetch_text', return_value=self.card):
+                fresh, [status] = vendor_reports.collect_reports((self.spec,), path)
+                self.assertEqual((status['status'], len(fresh)), ('online', 30))
+            for broken in (self.card.replace('82 tasks', '99 tasks'), self.card.replace('<sup>*</sup>', ''),
+                           self.card.replace('13.1', '131'), self.card.replace('83.3<sup>*</sup>', '83.3†')):
+                with patch.object(vendor_reports, '_fetch_text', return_value=broken):
+                    fallback, [status] = vendor_reports.collect_reports((self.spec,), path)
+                self.assertEqual((status['status'], len(fallback)), ('cached', 30))
+                self.assertEqual(sum('Offline subset' in r['condition'] for r in fallback), 4)
+
+
 class UnknownLabelTests(unittest.TestCase):
     def _scores(self, *rows: list[str], models: dict | None = None) -> dict:
         report = html_table(["Eval", "Acme One", "Acme Two"], *rows)

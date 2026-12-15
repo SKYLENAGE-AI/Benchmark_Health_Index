@@ -296,7 +296,8 @@ def _link(url):
 def benchmark_visibility(name):
     """Explicit publisher-internal labels; missing URLs alone prove nothing."""
     label = _key(name)
-    if label in {'harvey lab aa', 'harvey lab aa v1.1', 'corpfin v2', 'mka(climb wsr)', 'mka(climb wsr accuracy)'}:
+    if label in {'harvey lab aa', 'harvey lab aa v1.1', 'corpfin v2', 'mka(climb wsr)', 'mka(climb wsr accuracy)',
+                 'thu researchmath'}:
         return 'private'
     if label in {'nanogpt', 'kernelgen 1p', 'qwenswebench', 'qwenqoderbench', 'coworkbench',
                  'kimi code bench 2.0', 'qwenreactbench', 'qwenwebbench', 'lifeval'} or re.search(r'(?:^internal\b|\(internal\))', label):

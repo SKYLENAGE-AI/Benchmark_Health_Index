@@ -1,5 +1,16 @@
 [
   {
+    "names": ["THU-ResearchMath"],
+    "description": "清华大学的非公开数学基准，考察模型解决研究级数学问题的能力。",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214#introduction",
+    "task_count": {
+      "value": 65,
+      "unit": "problems",
+      "scope": "DeepSeek 1214 模型卡披露的私有题集规模，不代表每个模型的实际运行次数。",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214#introduction"
+    }
+  },
+  {
     "names": [
       "NanoGPT"
     ],

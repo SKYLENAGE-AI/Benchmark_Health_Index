@@ -702,6 +702,7 @@ CATEGORY_IDENTITY: dict[str, str] = {
     "qwenclawbench": "Agent & Tool Use",  # QwenClawBench official repo
     "qwenwebbench": "Coding & Software Eng",  # Qwen 3.6 report: front-end code generation
     "minerva": "Math & Formal Reasoning",  # quantitative reasoning
+    "thu researchmath": "Math & Formal Reasoning",  # Tsinghua University research problems
     "muirbench": "Multimodal & Vision",  # multi-image understanding
     "agi eval": "General & Instruction",  # human-centric exams across disciplines
     "sysbench": "General & Instruction",  # ICLR paper: following system messages
